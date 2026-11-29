@@ -5276,4 +5276,70 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "isHistorical": false,
     "createdAt": "2026-11-28T00:00:00Z"
   },
+,
+  {
+    "id": "cs-price-217",
+    "productId": "cs-087",
+    "price": 1799,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Kza Meeza direct page — exact Sonifer SF-6130 2000W; EGP 1,799 discounted from 1,987, price includes VAT, In Stock, Add to Cart, 2-year warranty; checked 2026-11-29. Prior 2,730 EGP observation was from WooW, a different seller; no same-seller baseline.",
+    "sourceUrl": "https://www.kzameeza.com/en/product/home-essentials/garden-outdoor/barbecue-outdoor-dining/barbecues-smokers/freestanding-grills/electric-grill-barbecues/sonifer-electric-grill-2000-watt-black-sf-6130",
+    "priceDate": "2026-11-29",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-29T16:00:00+02:00"
+  },
+  {
+    "id": "cs-price-218",
+    "productId": "cs-086",
+    "price": 4729,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Elghazawy direct product page — exact Braun MQ50220MWH 5-in-1, 1000W, White, Raya warranty; EGP 4,729, Add to Cart; price unchanged from 21 Nov observation; VAT not stated; checked 2026-11-29.",
+    "sourceUrl": "https://elghazawy.com/en/product/38074270300758/Braun%2BMultiQuick%2B5%2B1000W%2B5-in-1%2BHand%2BBlender%2BMQ50220MWH%2BTurbo%2BChopper%2B-%2BWhite%2B%28Al%2BRaya%2BWarranty%29",
+    "priceDate": "2026-11-29",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-29T16:00:00+02:00"
+  },
+  {
+    "id": "cs-price-219",
+    "productId": "cs-064",
+    "price": 45,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Elghazawy direct product page — exact Panasonic PBUM08073-EX, 7W warm yellow light; EGP 45, Add to Cart shown; VAT and stock quantity not stated; checked 2026-11-29.",
+    "sourceUrl": "https://www.elghazawy.com/public/en/product/38074270232134/Panasonic-Allose-LED-Bulb%2C-7-Watt%2C-Yellow-Light%2C-PBUM08073-EX",
+    "priceDate": "2026-11-29",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-29T16:00:00+02:00"
+  },
+  {
+    "id": "cs-price-220",
+    "productId": "cs-090",
+    "price": 50,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Elghazawy direct product page — exact Panasonic PBUM15043-EX, 4W yellow light; EGP 50, Add to Cart shown; VAT and stock quantity not stated; checked 2026-11-29.",
+    "sourceUrl": "https://elghazawy.com/en/product/38074270232144/Panasonic%2BCandle%2BLED%2BAllows%2BLamp%2C%2B4%2BWatt%2C%2BYellow%2BLight%2C%2BPBUM15043-EX",
+    "priceDate": "2026-11-29",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-29T16:00:00+02:00"
+  },
+  {
+    "id": "cs-price-221",
+    "productId": "cs-089",
+    "price": 15000,
+    "currency": "EGP",
+    "priceType": "Unverified Market Price",
+    "source": "EL-ALFY direct product page — exact BRIVA Blender Pro 2000/SKU 87854, EGP 15,000 displayed but Out of Stock; historical listing only, VAT and warranty not stated; rechecked 2026-11-29.",
+    "sourceUrl": "https://elalfyeg.com/ar/product/blender-pro-2000/",
+    "priceDate": "2026-11-29",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-11-29T16:00:00+02:00"
+  }
 ];
