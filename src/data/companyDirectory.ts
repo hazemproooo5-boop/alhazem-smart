@@ -467,5 +467,25 @@ export const wholesaleMarketDirectory = [
     "description": "منطقة تاريخية للورش والحرف والمنتجات المعدنية والزخرفية والهدايا ضمن الموسكي. لم يثبت أنها سوق جملة عام للأجهزة المنزلية أو أدوات الطهي؛ لا توصى بها لتوريد هذه الفئات دون مصدر حديث يحدد التاجر والنشاط المطلوب.",
     "source": "Daily News Egypt 21 May 2013: https://www.dailynewsegypt.com/2013/05/21/time-has-stood-still-in-the-workshops-of-old-cairo/ ؛ UN-Habitat Greater Cairo Urban Development Strategy: https://unhabitat.org/sites/default/files/documents/2019-05/greater_cairo_urban_development_strategy.pdf ؛ Yellow Pages Egypt: https://www.yellowpages.com.eg/ar/profile/رحمة-التجارية/187334",
     "verificationStatus": "Unverified"
+  },
+  {
+    "id": "max-plast-manufacturer",
+    "name": "Al Rabeh Plastic Industries / Max Plast",
+    "kind": "مصنّع منتجات بلاستيكية منزلية ومستلزمات مطبخ",
+    "url": "https://www.max-plast.com/",
+    "submittedUrl": "https://www.max-plast.com/",
+    "source": "Max Plast official website — company footer/About statement and Kitchen & Food Storage collection",
+    "verificationStatus": "Partially Verified",
+    "note": "الموقع الرسمي يعرّف الشركة باسم Al Rabeh Plastic Industries Company، ويذكر أنها تعمل تحت علامة Max Plast منذ 1970، كما يعرض مجموعات أدوات المطبخ وحفظ الطعام. بيانات التعريف والتاريخ مأخوذة من تصريح الشركة نفسها؛ يلزم سجل تجاري مستقل قبل اعتماد الكيان القانوني أو شهادات سلامة المواد."
+  },
+  {
+    "id": "mark-plast-manufacturer",
+    "name": "MarkPlast",
+    "kind": "مصنّع منتجات بلاستيكية منزلية وأدوات مطبخ وألعاب",
+    "url": "https://markplastegy.com/pages/about-us",
+    "submittedUrl": "https://markplastegy.com/",
+    "source": "MarkPlast official website — About Us",
+    "verificationStatus": "Partially Verified",
+    "note": "الموقع الرسمي يعرّف MarkPlast كشركة تصنيع منتجات منزلية بلاستيكية وكهربائية وألعاب، ويذكر التأسيس عام 1991 والمقر في المنطقة الصناعية الثانية بمدينة برج العرب بالإسكندرية، مصر. هذه إفادة الشركة المنشورة؛ يلزم سجل تجاري مستقل للتحقق القانوني."
   }
 ] as const;
