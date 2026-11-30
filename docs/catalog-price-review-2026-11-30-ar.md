@@ -38,7 +38,16 @@
 - أضيفت السجلات `cs-price-222` إلى `cs-price-227` دون حذف أو استبدال السجلات السابقة.
 - دفتر الأسعار الجديد: 230 سجلًا.
 - تقرير الدورة وCSV السعرية وملفات جرد المنتجات مؤرخة 30 نوفمبر.
-- Audit coverage وType check وBuild وCI على هذا الفرع ينتظران التشغيل/النتيجة؛ لا إعلان عن النشر الإنتاجي قبل نجاحها ودمج PR.
+- نجحت Audit coverage وType check وBuild في مساري Platform verification وVerify AlHazem Vite على PR. نجح مسار Deploy workflow لكنه لم ينفذ النشر الفعلي لأن PR لم يُدمج.
+
+## نتائج Audit coverage — 30 نوفمبر
+- 93 منتجاً؛ 230 سجل سعر؛ 230 معرفاً فريداً.
+- 0 معرفات أسعار مكررة؛ 0 معرفات منتجات مكررة؛ 0 سجلات أسعار orphan.
+- 0 تواريخ سعر غير صالحة؛ 0 تواريخ مستقبلية.
+- 89 فجوة في metadata السعر (مصدر/رابط مباشر أو اكتمال التوثيق)، وهي فجوات تاريخية/هيكلية وليست 89 سعراً حالياً.
+- 16 مرجع ماركة ناقصاً: cs-066/home، cs-067/nuvira، cs-068/saflon، cs-069/aboud، cs-071/neoflam، cs-072/saflon، cs-073/saflon، cs-074/top-chef، cs-075/top-chef، cs-076/top-chef، cs-077/cookin، cs-079/fresh، cs-083/fresh، cs-085/home، cs-086/braun، cs-089/briva.
+- 2 نقص في المواصفات: prod-1 (AUX ASW-H12A4 يحتاج لاحقة الموديل) وprod-3 (Bosch HBG676BS1 يحتاج النسخة الإقليمية وE-Nr الكامل).
+- ملف Audit artifact: https://github.com/hazemproooo5-boop/alhazem-smart/actions/runs/46366905385/artifacts/15352402799
 
 ## ملفات هذه الدورة
 - `catalog-price-ledger-2026-11-30.csv`
