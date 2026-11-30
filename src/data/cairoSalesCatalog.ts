@@ -4570,13 +4570,15 @@ export const cairoSalesCookwareProducts: Product[] = [
     "description": "سجل Nuvira لقدر جرانيت 20 سم؛ موقع Nuvira Egypt الرسمي يعرض فئة Nuvira Pro وقدراً جرانيت ضمن المجموعة، لكنه لا يعرض الباركود 6223013812406 أو مقاس 20 سم في صفحة المصدر، لذلك تبقى مطابقة SKU غير مكتملة.",
     "specifications": {"السعر الأصلي بالقائمة":"999 EGP","العلامة":"Nuvira / Nuvira Pro","النوع":"قدر جرانيت","المقاس في السجل":"20 سم","الباركود في السجل":"6223013812406","قيد المطابقة":"الباركود والمقاس غير ظاهرين في المصدر الرسمي المشار إليه"},
     "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://nuvira-eg.com/collections?category=9",
-    "sourceType": "Official",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/novira-pro-non-stick-granite-cooking-pot-20-cm-candy-rose-6223013812406.html",
+    "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/142941-large_default/novira-pro-non-stick-granite-cooking-pot-20-cm-candy-rose-6223013812406.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/novira-pro-non-stick-granite-cooking-pot-20-cm-candy-rose-6223013812406.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-068",
@@ -4594,13 +4596,15 @@ export const cairoSalesCookwareProducts: Product[] = [
     },
     "sourceCandidateUrl": "https://elghazawy.com/en/product/38074270308777/Saflon%2BPower%2BLine%2B12-Piece%2BGranite%2BCookware%2BSet%2BSquare-Shaped%2Bwith%2BStainless%2BSteel%2BHandles%2B-%2BGray",
     "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://elghazawy.com/en/product/38074270308777/Saflon%2BPower%2BLine%2B12-Piece%2BGranite%2BCookware%2BSet%2BSquare-Shaped%2Bwith%2BStainless%2BSteel%2BHandles%2B-%2BGray",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-granite-cookware-set-12-pcs-grey-8697450170920.html",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-18",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/138004-large_default/saflon-granite-cookware-set-12-pcs-grey-8697450170920.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-granite-cookware-set-12-pcs-grey-8697450170920.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-069",
@@ -4614,13 +4618,15 @@ export const cairoSalesCookwareProducts: Product[] = [
     "description": "حلة عبود استانلس مقاس 38 سم؛ صفحة Cairo Sales على Qarenly تعرض الاسم والباركود 6223005010117 وسعراً ظاهراً 2,999 جنيه وحالة متوفر وقت الفحص. لم يُعتمد السعر أو التوفر في الكتالوج دون تحقق مباشر من البائع.",
     "specifications": {"السعر الأصلي بالقائمة":"3,260 EGP — غير معتمد","العلامة":"Aboud","الخامة":"Stainless Steel بحسب صفحة البائع","المقاس":"38 سم","EAN-13":"6223005010117","سعر المصدر الظاهر":"2,999 EGP — غير معتمد","حالة المصدر":"متوفر لدى Cairo Sales على Qarenly وقت الفحص"},
     "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://qarenly.com/ar/store/cairosales",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/aboud-stainless-steel-pot-size-38cm-6223005010117.html",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/132127-home_default/aboud-stainless-steel-pot-size-38cm-6223005010117.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/aboud-stainless-steel-pot-size-38cm-6223005010117.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-070",
@@ -4657,13 +4663,15 @@ export const cairoSalesCookwareProducts: Product[] = [
     "description": "قالب Neoflam Springform مقاس 24 سم؛ صفحة Tulipe Egypt تطابق الباركود 6901649163245 وتعرض طلاءً غير لاصق ومقاس 24 سم. السعر والتوفر المعروضان يحتاجان إعادة تحقق مباشرة قبل اعتماد السعر الحالي.",
     "specifications": {"السعر الأصلي بالقائمة":"666 EGP — غير معتمد","العلامة":"Neoflam","الموديل/الباركود":"6901649163245","النوع":"Springform pan / قالب كيك بقاعدة قابلة للفك","المقاس":"24 سم","اللون":"رمادي","الطلاء":"Premium non-stick","العناية":"غسيل يدوي"},
     "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://tulipe.com/eg_en/springform-pan-24cm.html",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/neoflam-springform-pan-24cm-6901649163245.html",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/111215-cart_default/neoflam-springform-pan-24cm-6901649163245.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/neoflam-springform-pan-24cm-6901649163245.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-072",
@@ -4677,13 +4685,15 @@ export const cairoSalesCookwareProducts: Product[] = [
     "description": "حلة Saflon Powerline Granite مربعة مقاس 26 سم أسود؛ صفحة Cairo Sales على Qarenly تطابق الموديل S-6649 وتعرض سعراً 2,779 جنيه وحالة متوفر وقت الفحص. السعر والتوفر لا يُعتمدان قبل التحقق المباشر من البائع.",
     "specifications": {"السعر الأصلي بالقائمة":"3,194 EGP — غير معتمد","الموديل":"S-6649","السلسلة":"Powerline","النوع":"حلة جرانيت مربعة","المقاس":"26 سم","اللون":"أسود","سعر المصدر الظاهر":"2,779 EGP — غير معتمد"},
     "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://qarenly.com/en/store/cairosales",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.html",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/54496-large_default/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-073",
@@ -4697,13 +4707,15 @@ export const cairoSalesCookwareProducts: Product[] = [
     "description": "مقلاة كريب Saflon دائرية 28 سم بلون Chocolate؛ صفحة Cairo Sales على Qarenly تطابق الموديل S-3396 وتعرض سعراً 989 جنيه وحالة متوفر وقت الفحص. السعر والتوفر يحتاجان تأكيداً مباشراً.",
     "specifications": {"السعر الأصلي بالقائمة":"1,137 EGP — غير معتمد","الموديل":"S-3396","النوع":"Crepe Frypan","المقاس":"28 سم","الشكل":"دائري","اللون":"Chocolate","سعر المصدر الظاهر":"989 EGP — غير معتمد"},
     "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://qarenly.com/en/store/cairosales",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.html",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/54284-large_default/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-074",
@@ -4743,13 +4755,15 @@ export const cairoSalesCookwareProducts: Product[] = [
     },
     "sourceCandidateUrl": "https://www.noon.com/egypt-en/home-and-kitchen/kitchen-and-dining/bakeware/bakeware-pans-moulds/top_chef/",
     "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/top-chef-granit-oblong-tray-size-35-grey-6223008052930.html",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/120279-large_default/top-chef-granit-oblong-tray-size-35-grey-6223008052930.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/top-chef-granit-oblong-tray-size-35-grey-6223008052930.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-076",
@@ -4791,7 +4805,9 @@ export const cairoSalesCookwareProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/121766-large_default/cookin-aboud-granite-grill-bio-size-28-cm-black-6223011170331.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/cookin-aboud-granite-grill-bio-size-28-cm-black-6223011170331.html",
+    "imageVerifiedDate": "2026-12-01"
   }
 
 ];
@@ -5231,7 +5247,9 @@ export const cairoSalesSmallApplianceProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-26",
-    "imageUrl": ""
+    "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/674730/1774875600/674730_main.jpg?im=Resize=400",
+    "imageSourceUrl": "https://www.carrefouregypt.com/mafegy/en/blender/mienta-hand-blender-hb111938a-450w/p/674730",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-089",
@@ -5288,7 +5306,9 @@ export const cairoSalesSmallApplianceProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-18",
     "updatedAt": "2026-11-24",
-    "imageUrl": ""
+    "imageUrl": "https://elghazawy.b-cdn.net/95283/1.webp",
+    "imageSourceUrl": "https://elghazawy.com/ar/product/38074270232144/Panasonic+Candle+LED+Allows+Lamp%2C+4+Watt%2C+Yellow+Light%2C+PBUM15043-EX",
+    "imageVerifiedDate": "2026-12-01"
   }
 ];
 export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
