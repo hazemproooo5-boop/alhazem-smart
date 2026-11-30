@@ -109,11 +109,11 @@ export const cairoSalesBrands: Brand[] = [
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "officialUrl": "https://zahranstores.com/en",
+    "logo": "https://cdn.supercommerce.io/zahran/uploads/logo-1697295897.png",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "rosa",
@@ -269,11 +269,11 @@ export const cairoSalesBrands: Brand[] = [
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "officialUrl": "https://woodandmoreeg.com/",
+    "logo": "https://woodandmoreeg.com/cdn/shop/files/logo-table-02-scaled_22d2dad9-fd35-4d7a-a3ea-c486cbd2be55.webp?v=1771271783&width=440",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "prima-nova",
@@ -285,11 +285,11 @@ export const cairoSalesBrands: Brand[] = [
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "officialUrl": "https://www.primanova.com.tr/",
+    "logo": "https://www.primanova.com.tr/theme/v5-primanova/assets/banners/logo.png",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "metaltex",
@@ -317,11 +317,11 @@ export const cairoSalesBrands: Brand[] = [
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "officialUrl": "https://sonifer.com/",
+    "logo": "https://sonifer.com/wp-content/uploads/2024/07/logo.png",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "panasonic",
@@ -375,9 +375,9 @@ export const cairoSalesBrands: Brand[] = [
     "description": "اسم العلامة كما ورد في كتالوج Cairo Sales. يوجد سجل منشور لدى جهاز تنمية التجارة الداخلية لعلامة SEVLUN/سفلون في الفئة 21 لأواني الطهي؛ لا يُفترض أن هذا يثبت التطابق القانوني مع كل كتابة Saflon أو بلد المنشأ. يلزم استكمال مطابقة الهوية قبل رفع الحالة.",
     "technology": "أواني طهي — وفق سجلات المنتجات",
     "categories": ["Cookware", "Kitchen"],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "officialUrl": "https://www.saflon.com/",
+    "logo": "https://www.saflon.com/images/logo.png?ver=2.1",
+    "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
   },
