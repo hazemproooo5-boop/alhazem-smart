@@ -81,7 +81,7 @@ export const cairoSalesBrands: Brand[] = [
     "logo": "",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "korkmaz",
