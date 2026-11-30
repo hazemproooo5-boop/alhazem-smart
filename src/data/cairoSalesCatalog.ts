@@ -46,10 +46,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.beko.com",
-    "logo": "",
+    "logo": "https://www.beko.com/content/dam/bekoglobal/hq/beko-brands/Beko_logo_white.png",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "toshiba",
@@ -62,10 +62,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.toshiba-lifestyle.com",
-    "logo": "",
+    "logo": "https://web-res.midea.com/content/dam/toshiba-aem/system/Toshiba-logo-2x.png/jcr:content/renditions/Toshiba-logo-2x.webp",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "mienta",
@@ -94,10 +94,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.korkmazstore.com.tr",
-    "logo": "",
+    "logo": "https://www.korkmazstore.com.tr/Data/EditorFiles/korkmaz-logo.svg",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "zahran",
@@ -142,10 +142,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://magefesa.com",
-    "logo": "",
+    "logo": "https://magefesa.com/wp-content/uploads/2021/02/logotipo-juguetes-magefesa-1.png",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "tefal",
@@ -222,10 +222,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.sony.com",
-    "logo": "",
+    "logo": "https://www.sony.com/en/template/2023/img/logo.svg",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "jbl",
@@ -238,10 +238,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.jbl.com",
-    "logo": "",
+    "logo": "https://www.jbl.com/on/demandware.static/-/Library-Sites-SharedLibrary-JB/default/dwccb555cf/images/jbl-logo.svg",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "weber",
@@ -254,10 +254,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.weber.com",
-    "logo": "",
+    "logo": "https://amer.weber.com/cdn/shop/files/weber-logo.svg?format=webp&v=1776363158&width=600",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "wood-more",
@@ -302,10 +302,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.metaltex.com",
-    "logo": "",
+    "logo": "https://www.metaltex.com/wp-content/uploads/2021/10/METALTEX_Marchio-res3.png",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "sonifer",
@@ -334,10 +334,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.panasonic.com",
-    "logo": "",
+    "logo": "https://www.panasonic.com/content/dam/panasonic/jp/ja/common/panasonic-plogo.svg",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "home",
@@ -488,7 +488,7 @@ export const cairoSalesBrands: Brand[] = [
     "technology": "إلكترونيات وأجهزة منزلية",
     "categories": ["TV", "Audio", "Appliances", "Kitchen", "AC"],
     "officialUrl": "https://www.lg.com/EG_EN/",
-    "logo": "",
+    "logo": "https://www.lg.com/content/dam/lge/common/logo/logo-lg-100-44.svg",
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
@@ -516,7 +516,7 @@ export const cairoSalesBrands: Brand[] = [
     "technology": "أجهزة منزلية وأجهزة مطبخ",
     "categories": ["Appliances", "Kitchen", "Cookware"],
     "officialUrl": "https://www.bosch-home.com/eg/en",
-    "logo": "",
+    "logo": "https://www.bosch-home.com/marketing-app/_next/static/media/bosch.777c3df3.svg",
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
