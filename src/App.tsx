@@ -12,7 +12,7 @@ import { catalogMonitoringProducts, catalogProducts } from './services/catalogSe
 
 const categoryLabels: Record<string, string> = {
   ac: 'التكييف', appliances: 'الأجهزة المنزلية', kitchen: 'أجهزة المطبخ', household: 'أجهزة المنزل',
-  lighting: 'الإضاءة', cookware: 'أواني الطهي', 'small-appliances': 'الأجهزة المنزلية الصغيرة',
+  lighting: 'الإضاءة', cookware: 'أواني الطهي', 'small-appliances': 'الأجهزة المنزلية الصغيرة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ',
   tv: 'التلفزيونات', audio: 'الصوتيات', water: 'تنقية المياه', heating: 'التدفئة',
 };
 const categoryIds = Array.from(new Set([...catalogProducts, ...catalogMonitoringProducts].map((product) => product.categoryId))).sort();
@@ -571,7 +571,7 @@ function CatalogCenterPage() {
   const [term, setTerm] = useState('');
   const [catalogParams] = useSearchParams();
   const [category, setCategory] = useState(catalogParams.get('category') ?? 'all');
-  const categoryNames: Record<string, string> = { ac: 'التكييف', tv: 'التلفزيونات', audio: 'الصوتيات', cookware: 'أواني الطهي', kitchen: 'أجهزة المطبخ', home: 'المنزل', appliances: 'الأجهزة المنزلية', 'small-appliances': 'الأجهزة الصغيرة', lighting: 'الإضاءة' };
+  const categoryNames: Record<string, string> = { ac: 'التكييف', tv: 'التلفزيونات', audio: 'الصوتيات', cookware: 'أواني الطهي', kitchen: 'أجهزة المطبخ', home: 'المنزل', appliances: 'الأجهزة المنزلية', 'small-appliances': 'الأجهزة الصغيرة', lighting: 'الإضاءة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ' };
   const categories = Array.from(new Set([...catalogMonitoringProducts, ...catalogProducts].map((p) => p.categoryId))).sort();
   const normalizedQuery = normalizeCatalogTerm(term);
   const queryTerms = normalizedQuery.split(/\\s+/).filter(Boolean);
