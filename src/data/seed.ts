@@ -170,7 +170,12 @@ export const products: Product[] = [
     published: true,
     createdAt: '2026-05-15',
     updatedAt: '2026-05-15',
-    imageUrl: 'https://images.samsung.com/is/image/samsung/p6pim/uk/ww90t554daw-s1/gallery/uk-washer-ww90t554dae-ww90t554daw-s1-543006062?$Q90_684_547_JPG
+    imageUrl: 'https://images.samsung.com/is/image/samsung/p6pim/uk/ww90t554daw-s1/gallery/uk-washer-ww90t554dae-ww90t554daw-s1-543006062',
+    imageSourceUrl: 'https://www.samsung.com/uk/business/washers-and-dryers/washing-machines/front-load-9kg-white-ww90t554daw-s1/',
+    imageVerifiedDate: '2026-12-01',
+  },
+  {
+    id: 'prod-3',
     name: 'Bosch Built-in Oven',
     slug: 'bosch-built-in-oven',
     brandId: 'bosch',
