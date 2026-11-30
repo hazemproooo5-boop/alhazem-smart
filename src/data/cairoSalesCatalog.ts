@@ -362,7 +362,7 @@ export const cairoSalesBrands: Brand[] = [
     "technology": "أواني طهي جرانيت",
     "categories": ["Cookware", "Kitchen"],
     "officialUrl": "https://nuvira-eg.com/",
-    "logo": "",
+    "logo": "https://nuvira-eg.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo.2bs6dcsw3v02x.png&w=360&q=80",
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
@@ -390,7 +390,7 @@ export const cairoSalesBrands: Brand[] = [
     "technology": "أواني طهي",
     "categories": ["Cookware", "Kitchen"],
     "officialUrl": "https://shop-aboud.com/",
-    "logo": "",
+    "logo": "https://shop-aboud.com/wp-content/uploads/2021/09/logo.png",
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
@@ -404,7 +404,7 @@ export const cairoSalesBrands: Brand[] = [
     "technology": "أواني طهي ومواد تخزين وأدوات مطبخ",
     "categories": ["Cookware", "Kitchen"],
     "officialUrl": "https://neoflamegypt.com/",
-    "logo": "",
+    "logo": "https://neoflamegypt.com/wp-content/uploads/2026/10/neoflam_logo_white.png",
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
@@ -446,7 +446,7 @@ export const cairoSalesBrands: Brand[] = [
     "technology": "أجهزة منزلية وكهربائية",
     "categories": ["Appliances", "Kitchen", "Home"],
     "officialUrl": "https://fresh.com.eg/en/about",
-    "logo": "",
+    "logo": "https://fresh.com.eg/img/logo.svg",
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
@@ -460,7 +460,7 @@ export const cairoSalesBrands: Brand[] = [
     "technology": "أجهزة منزلية صغيرة وتحضير الطعام",
     "categories": ["Appliances", "Kitchen"],
     "officialUrl": "https://www.braunhousehold.com/en-eg",
-    "logo": "",
+    "logo": "https://dam.delonghi.com/600x600/assets/201985",
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
@@ -550,7 +550,7 @@ export const cairoSalesBrands: Brand[] = [
     "Home"
   ],
   "officialUrl": "https://markplastegy.com/",
-  "logo": "",
+  "logo": "https://markplastegy.com/cdn/shop/files/Markplast_logo_2.png?v=1712659010&width=600",
   "sourceStatus": "Documented",
   "createdAt": "2026-12-01T00:00:00Z",
   "updatedAt": "2026-12-01T00:00:00Z"
