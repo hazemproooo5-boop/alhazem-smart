@@ -162,7 +162,7 @@ const futurePriceDates = datedPriceRecords
   .map(item => ({ ...item, issue: 'future-date' }));
 
 
-const normalizeKey = value => String(value || '').normalize('NFKC').trim().toLocaleLowerCase().replace(/[\\s\\-_]+/g, '');
+const normalizeKey = value => String(value || '').normalize('NFKC').trim().toLocaleLowerCase().replace(/[\s\-_]+/g, '');
 const groupBy = (items, keyFn) => {
   const groups = new Map();
   for (const item of items) {
@@ -180,7 +180,7 @@ const duplicateBrandModelPairs = productModelGroups.map(([key, products]) => ({
   key, brandId: products[0].brandId, model: products[0].model,
   products: products.map(({ id, name, categoryId }) => ({ id, name, categoryId })),
 }));
-const brandsWithoutOfficialReference = parseObjects(brandIdSection[1]).map(block => ({
+const brandsWithoutOfficialReference = parseObjects(`const brandRecords = [${brandIdSection[1]}];`).map(block => ({
   id: read(block, 'id'), name: read(block, 'name'), officialUrl: read(block, 'officialUrl'),
   logo: read(block, 'logo'), sourceStatus: read(block, 'sourceStatus'),
 })).filter(brand => !brand.officialUrl || !brand.logo);
