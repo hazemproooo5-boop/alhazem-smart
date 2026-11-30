@@ -326,36 +326,6 @@ export const comparisonData = {
   category: 'ac',
   state: 'ready',
 };
-,
-    imageSourceUrl: 'https://www.samsung.com/uk/business/washers-and-dryers/washing-machines/front-load-9kg-white-ww90t554daw-s1/',
-    imageVerifiedDate: '2026-12-01',
-  },
-  {
-    id: 'prod-3',
-    name: 'Bosch Built-in Oven',
-    slug: 'bosch-built-in-oven',
-    brandId: 'bosch',
-    manufacturerId: 'bosch-man',
-    categoryId: 'kitchen',
-    model: 'HBG676BS1',
-    sku: 'HBG676BS1',
-    description: 'فرن Bosch مدمج من عائلة HBG676BS1؛ رقم E-Nr الكامل والنسخة الإقليمية غير مثبتين، لذلك لا تعتمد السعة والوظائف أو صورة نسخة إقليمية محددة قبل مطابقة بطاقة الجهاز.',
-    specifications: {},
-
-    availability: 'يحتاج تأكيد التوفر لدى البائع',
-    officialProductUrl: 'https://www.bosch-home.com/',
-    sourceUrl: 'https://www.bosch-home.com/',
-    sourceType: 'Official',
-    verificationStatus: 'Unverified',
-    published: true,
-    createdAt: '2026-05-15',
-    updatedAt: '2026-05-15',
-    imageUrl: '',
-  },
-  ...cairoSalesProducts,
-  ...cairoSalesCookwareProducts,
-  ...cairoSalesSmallApplianceProducts,
-];
 
 export const prices: PriceRecord[] = [
   {
