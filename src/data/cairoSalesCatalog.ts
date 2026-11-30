@@ -418,7 +418,7 @@ export const cairoSalesBrands: Brand[] = [
     "technology": "أواني طهي غير لاصقة",
     "categories": ["Cookware", "Kitchen"],
     "officialUrl": "https://elzenouki.com/ez-topchef/",
-    "logo": "",
+    "logo": "https://topchef-eg.com/images/thumbs/0000102_logo.png",
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
