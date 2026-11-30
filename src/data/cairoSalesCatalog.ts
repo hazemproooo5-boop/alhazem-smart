@@ -3677,6 +3677,85 @@ export const cairoSalesPrices: PriceRecord[] = [
     "isHistorical": false,
     "createdAt": "2026-11-28T00:00:00+02:00"
   },
+,
+  {
+    "id": "cs-price-222",
+    "productId": "cs-025",
+    "price": 2999,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Raya Shop direct page — exact Toshiba F-ASE60EG(K), EGP 2,999, Add to Cart, 5-year warranty, delivery 3–5 days inside Cairo/Giza and 5–7 days elsewhere; checked 2026-11-30. VAT not stated.",
+    "sourceUrl": "https://www.rayashop.com/en/toshiba-stand-fan-with-remote-control-18-inch-black-f-ase60eg-k",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T00:00:00Z"
+  },
+  {
+    "id": "cs-price-223",
+    "productId": "cs-026",
+    "price": 2799,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Raya Shop direct page — exact Toshiba F-ASE50EG(K), EGP 2,799, Add to Cart, free shipping and 2-year warranty; checked 2026-11-30. VAT not stated.",
+    "sourceUrl": "https://www.rayashop.com/en/toshiba-stand-fan-18-inch-black-f-ase50eg-k",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T00:00:00Z"
+  },
+  {
+    "id": "cs-price-224",
+    "productId": "cs-080",
+    "price": 1299,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Carrefour Egypt direct product page — exact Mienta HM13729A, EGP 1,299 including VAT, 28% offer and delivery Tuesday 12–4 PM displayed; checked 2026-11-30.",
+    "sourceUrl": "https://www.carrefouregypt.com/mafegy/en/blender/mienta-hand-mixer-hm13729a-500w/p/654377",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T00:00:00Z"
+  },
+  {
+    "id": "cs-price-225",
+    "productId": "cs-088",
+    "price": 899,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Carrefour Egypt direct product page — exact Mienta HB111938A, EGP 899 including VAT, delivery today 8–11 PM displayed; checked 2026-11-30.",
+    "sourceUrl": "https://www.carrefouregypt.com/mafegy/ar/blender/mienta-hand-blender-hb111938a-450w/p/674730",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T00:00:00Z"
+  },
+  {
+    "id": "cs-price-226",
+    "productId": "cs-076",
+    "price": 1308,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Jumia Egypt direct page — exact Top Chef 35 cm Black, model T-6223008052909 / GTIN 06223008052909; EGP 1,308, 3 units left, Add to Cart, seller top chef Elzenouk, 3-year warranty; checked 2026-11-30. Page delivery date shown as 29 Nov (past) and is not relied upon.",
+    "sourceUrl": "https://www.jumia.com.eg/ar/top-chef-oblong-tray-size-35-black-130365593.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T00:00:00Z"
+  },
+  {
+    "id": "cs-price-227",
+    "productId": "cs-015",
+    "price": 187999,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Azmy Co Egypt direct product page — exact Samsung 100M90H, EGP 187,999, In Stock, Add to Cart, free delivery and agent warranty indicators; checked 2026-11-30. The page's delivery date reads Sunday 29 Nov (past) and is not relied upon.",
+    "sourceUrl": "https://azmyco.com/en/products/TVs/SAMSUNG-MINI-LED-4K-M90H-100-INCH-SMART-100M90H-2514/",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T00:00:00Z"
+  }
 ];
 
 
