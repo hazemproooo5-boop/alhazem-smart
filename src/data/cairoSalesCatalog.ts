@@ -432,7 +432,7 @@ export const cairoSalesBrands: Brand[] = [
     "technology": "أواني طهي جرانيت وغير لاصقة",
     "categories": ["Cookware", "Kitchen"],
     "officialUrl": "https://shop-aboud.com/",
-    "logo": "",
+    "logo": "https://shop-aboud.com/wp-content/uploads/2021/09/logo.png",
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
@@ -502,7 +502,7 @@ export const cairoSalesBrands: Brand[] = [
     "technology": "إلكترونيات وأجهزة منزلية",
     "categories": ["TV", "Audio", "Appliances", "Kitchen", "Mobile"],
     "officialUrl": "https://www.samsung.com/eg/",
-    "logo": "",
+    "logo": "https://resources.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/app_ico.png",
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
