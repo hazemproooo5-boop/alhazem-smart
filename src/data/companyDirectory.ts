@@ -471,6 +471,7 @@ export const wholesaleMarketDirectory = [
   {
     "id": "max-plast-manufacturer",
     "name": "Al Rabeh Plastic Industries / Max Plast",
+    "description": "شركة Al Rabeh Plastic Industries تعمل تحت علامة Max Plast في تصنيع المنتجات البلاستيكية المنزلية وأدوات المطبخ؛ موقعها الرسمي يذكر تأسيسها عام 1970.",
     "kind": "مصنّع منتجات بلاستيكية منزلية ومستلزمات مطبخ",
     "url": "https://www.max-plast.com/",
     "submittedUrl": "https://www.max-plast.com/",
@@ -481,6 +482,7 @@ export const wholesaleMarketDirectory = [
   {
     "id": "mark-plast-manufacturer",
     "name": "MarkPlast",
+    "description": "MarkPlast شركة تصنيع مصرية للمنتجات المنزلية البلاستيكية والكهربائية والألعاب؛ موقعها الرسمي يذكر تأسيسها عام 1991 ومقرها في المنطقة الصناعية الثانية بمدينة برج العرب، الإسكندرية.",
     "kind": "مصنّع منتجات بلاستيكية منزلية وأدوات مطبخ وألعاب",
     "url": "https://markplastegy.com/pages/about-us",
     "submittedUrl": "https://markplastegy.com/",
