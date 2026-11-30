@@ -120,16 +120,16 @@ export const cairoSalesBrands: Brand[] = [
     "name": "Rosa",
     "slug": "rosa",
     "country": "غير محدد",
-    "description": "ماركة مدرجة ضمن قائمة Cairo Sales المقدمة؛ بيانات الماركة تحتاج مراجعة مستقلة.",
+    "description": "Rosa porcelain products are listed by Fathy Mahmoud, an Egyptian porcelain manufacturer and retailer; the Rosa collection page is a product source, not proof that the Rosa trademark owner is identical to the retailer.",
     "technology": "غير محدد",
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
+    "officialUrl": "https://fathymahmoud.com/product-category/hotels-restaurants/rosa-ellipse/",
     "logo": "",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "magefesa",
@@ -200,16 +200,16 @@ export const cairoSalesBrands: Brand[] = [
     "name": "Alma",
     "slug": "alma",
     "country": "غير محدد",
-    "description": "ماركة مدرجة ضمن قائمة Cairo Sales المقدمة؛ بيانات الماركة تحتاج مراجعة مستقلة.",
+    "description": "Alma Cookware's official site identifies an Egyptian cookware company with cast-iron and stainless-steel product lines; the exact product SKU and warranty still require per-item verification.",
     "technology": "غير محدد",
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
+    "officialUrl": "https://alma-cookware.com/",
     "logo": "",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "sony",
@@ -470,10 +470,10 @@ export const cairoSalesBrands: Brand[] = [
     "name": "BRIVA",
     "slug": "briva",
     "country": "غير محدد",
-    "description": "صفحة EL-ALFY تعلن نفسها وكيلاً رسمياً لـ BRIVA في مصر وتعرض أجهزة القهوة والمطابخ وخدمة ما بعد البيع. الرابط دليل وكيل محلي وليس موقع المصنع العالمي؛ لذلك لم يُسجل كعنوان رسمي للمصنّع.",
+    "description": "BRIVA manufacturer's official website lists household espresso machines and grinders. The Egyptian service and warranty are handled separately by the local agent; this manufacturer link does not verify local warranty.",
     "technology": "أجهزة القهوة والمطبخ",
     "categories": ["Appliances", "Kitchen"],
-    "officialUrl": "",
+    "officialUrl": "https://briva-haus.de/en/products/",
     "logo": "",
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
