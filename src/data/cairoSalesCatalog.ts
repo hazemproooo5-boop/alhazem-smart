@@ -8,16 +8,16 @@ export const cairoSalesBrands: Brand[] = [
     "name": "OKKA",
     "slug": "okka",
     "country": "تركيا",
-    "description": "ماركة مدرجة ضمن قائمة Cairo Sales المقدمة؛ بيانات الماركة تحتاج مراجعة مستقلة.",
+    "description": "Arzum OKKA is a Turkish coffee-machine product line developed by Arzum; Arzum's official corporate history identifies OKKA as its own product brand. Local Egypt warranty and service are separate from this manufacturer reference.",
     "technology": "غير محدد",
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "https://www.okka.com.tr",
+    "officialUrl": "https://www.arzum.com.tr/en",
     "logo": "",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "tornado",
