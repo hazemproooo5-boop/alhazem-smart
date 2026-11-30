@@ -506,6 +506,20 @@ export const cairoSalesBrands: Brand[] = [
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "bosch",
+    "name": "Bosch",
+    "slug": "bosch",
+    "country": "ألمانيا",
+    "description": "موقع Bosch Home Appliances Egypt الرسمي يعرض الأجهزة المنزلية والطهي والخبز وإعداد الطعام والقلايات الهوائية، مع متجر وخدمة محلية ومركز اتصال. بلد منشأ كل موديل وضمانه يحتاجان مطابقة منفصلة.",
+    "technology": "أجهزة منزلية وأجهزة مطبخ",
+    "categories": ["Appliances", "Kitchen", "Cookware"],
+    "officialUrl": "https://www.bosch-home.com/eg/en",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
   }
 ];
 export const cairoSalesProducts: Product[] = [
