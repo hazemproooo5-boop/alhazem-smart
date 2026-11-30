@@ -1504,7 +1504,9 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": "",
+    "imageUrl": "https://ehabcenter.com/wp-content/uploads/2023/05/Tefal-Tempo-Flame-Round-Oven-Tray-Set-Size-2630-Red-4300001043-1-600x600.jpg",
+  "imageSourceUrl": "https://ehabcenter.com/product/tefal-tempo-flame-round-oven-tray-set-size-2630-red-4300001043/",
+  "imageVerifiedDate": "2026-12-01",
     "imageCandidateUrl": "https://i.ebayimg.com/images/g/05kAAOSwiFlmT11w/s-l1200.jpg"
   },
   {
@@ -1528,7 +1530,9 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-18",
-    "imageUrl": ""
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h5e/h70/13216010141726/509110_main.jpg?im=Resize=376",
+  "imageSourceUrl": "https://www.carrefouregypt.com/mafegy/en/oven-tray/neoflam-cake-pan-springform-28-cm/p/509110",
+  "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-038",
@@ -2031,7 +2035,9 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://www.tmall.com.tr/idea/ip/12/myassets/products/940/dikdortgen-celik-cop-kovasi-40-litre-inox-m-e92-30-06-30286.jpeg?revision=1774948885",
+  "imageSourceUrl": "https://www.tmall.com.tr/urun/dikdortgen-celik-cop-kovasi-40-litre-inox-m-e92-30-06-14970",
+  "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-060",
@@ -2051,7 +2057,9 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cdn.myikas.com/images/76e271c6-a28e-4589-a7fd-b8183212a35f/b3d07581-a638-4096-9c2e-4606e95b2d4c/3840/pslnmzszgc5-urun-sahneleme.webp",
+  "imageSourceUrl": "https://akayev.com.tr/primanova-paslanmaz-celik-bombe-kapakli-cop-kovasi-40-litre-inox",
+  "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-061",
@@ -2071,7 +2079,9 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://app.metaltex.com/img/405825003_CL-1.png",
+  "imageSourceUrl": "https://app.metaltex.com/INT-en/products/405825003/related",
+  "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-062",
@@ -2114,7 +2124,9 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-26",
-    "imageUrl": ""
+    "imageUrl": "https://elghazawy.b-cdn.net/95282/5ad08989-f932-42e3-bd78-aad0cbae541e_555.jpg",
+  "imageSourceUrl": "https://elghazawy.com/ar/product/38074270232146/Panasonic%2BCandle%2BLED%2BAllows%2BLamp%2C%2B4%2BWatt%2C%2BWhite%2BLight%2C%2BPBUM15047-EX",
+  "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-064",
