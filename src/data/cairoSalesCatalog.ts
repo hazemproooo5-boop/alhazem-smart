@@ -47,7 +47,7 @@ export const cairoSalesBrands: Brand[] = [
     ],
     "officialUrl": "https://www.beko.com",
     "logo": "https://www.beko.com/content/dam/bekoglobal/hq/beko-brands/Beko_logo_white.png",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
   },
@@ -63,7 +63,7 @@ export const cairoSalesBrands: Brand[] = [
     ],
     "officialUrl": "https://www.toshiba-lifestyle.com",
     "logo": "https://web-res.midea.com/content/dam/toshiba-aem/system/Toshiba-logo-2x.png/jcr:content/renditions/Toshiba-logo-2x.webp",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
   },
@@ -95,7 +95,7 @@ export const cairoSalesBrands: Brand[] = [
     ],
     "officialUrl": "https://www.korkmazstore.com.tr",
     "logo": "https://www.korkmazstore.com.tr/Data/EditorFiles/korkmaz-logo.svg",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
   },
@@ -143,7 +143,7 @@ export const cairoSalesBrands: Brand[] = [
     ],
     "officialUrl": "https://magefesa.com",
     "logo": "https://magefesa.com/wp-content/uploads/2021/02/logotipo-juguetes-magefesa-1.png",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
   },
@@ -223,7 +223,7 @@ export const cairoSalesBrands: Brand[] = [
     ],
     "officialUrl": "https://www.sony.com",
     "logo": "https://www.sony.com/en/template/2023/img/logo.svg",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
   },
@@ -239,7 +239,7 @@ export const cairoSalesBrands: Brand[] = [
     ],
     "officialUrl": "https://www.jbl.com",
     "logo": "https://www.jbl.com/on/demandware.static/-/Library-Sites-SharedLibrary-JB/default/dwccb555cf/images/jbl-logo.svg",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
   },
@@ -255,7 +255,7 @@ export const cairoSalesBrands: Brand[] = [
     ],
     "officialUrl": "https://www.weber.com",
     "logo": "https://amer.weber.com/cdn/shop/files/weber-logo.svg?format=webp&v=1776363158&width=600",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
   },
@@ -303,7 +303,7 @@ export const cairoSalesBrands: Brand[] = [
     ],
     "officialUrl": "https://www.metaltex.com",
     "logo": "https://www.metaltex.com/wp-content/uploads/2021/10/METALTEX_Marchio-res3.png",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
   },
@@ -335,7 +335,7 @@ export const cairoSalesBrands: Brand[] = [
     ],
     "officialUrl": "https://www.panasonic.com",
     "logo": "https://www.panasonic.com/content/dam/panasonic/jp/ja/common/panasonic-plogo.svg",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
   },
