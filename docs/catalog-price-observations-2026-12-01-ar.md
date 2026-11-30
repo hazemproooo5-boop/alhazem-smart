@@ -1,0 +1,27 @@
+# سجل الأسعار المرصودة الجديدة — 1 ديسمبر 2026
+
+أضيفت 12 ملاحظة سعرية جديدة مرتبطة بصفحات منتجات محددة. الأسعار أدناه بالجنيه المصري، ولا تمثل ضماناً باستمرار السعر بعد تاريخ الرصد.
+
+| المنتج | السعر المرصود | نوع السجل | حالة المخزون عند الرصد | المصدر |
+|---|---:|---|---|---|
+| MarkPlast طقم علب توابل 12 قطعة | 395 | تاريخي | Sold Out | https://markplastegy.com/products/12-pieces-acrylic-spices-containers |
+| MarkPlast وعاء خلط بغطاء 2.2 لتر | 96 | تاريخي | مؤشرات متعارضة: Sold Out وOnly 15 left | https://markplastegy.com/products/mixing-bowl-with-lid |
+| MarkPlast وعاء أكريليك 23×16×9 سم | 65 | تاريخي | Sold Out | https://markplastegy.com/products/acrylic-bowl |
+| MarkPlast وعاء سكر LE PARIS 350 مل | 65 | تاريخي | مؤشرات متعارضة: Sold Out وOnly 20 left | https://markplastegy.com/products/le-paris-sugar-bowl |
+| Nuvira Pro قدر جرانيت 20 سم | 1,145 | رصد سعر متجر | In Stock | https://cairosales.com/en/cookware-tableware/novira-pro-non-stick-granite-cooking-pot-20-cm-candy-rose-6223013812406.html |
+| Saflon طقم جرانيت 12 قطعة | 17,699 | رصد سعر متجر | In Stock | https://cairosales.com/en/cookware-tableware/saflon-granite-cookware-set-12-pcs-grey-8697450170920.html |
+| Aboud حلة استانلس 38 سم | 2,999 | رصد سعر متجر | In Stock | https://cairosales.com/en/cookware-tableware/aboud-stainless-steel-pot-size-38cm-6223005010117.html |
+| Neoflam Springform 24 سم | 599 | رصد سعر متجر | In Stock | https://cairosales.com/en/cookware-tableware/neoflam-springform-pan-24cm-6901649163245.html |
+| Saflon Powerline S-6649 | 2,779 | رصد سعر متجر | In Stock | https://cairosales.com/en/cookware-tableware/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.html |
+| Saflon Crepe S-3396 | 989 | تاريخي | لم يتأكد التوفر في الرصد | https://cairosales.com/en/cookware-tableware/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.html |
+| Mienta HB111938A | 899 | تاريخي | السعر ظاهر لدى Carrefour، دون تأكيد كمية المخزون | https://www.carrefouregypt.com/mafegy/en/blender/mienta-hand-blender-hb111938a-450w/p/674730 |
+| Panasonic PBUM15043-EX | 50 | تاريخي | السعر ظاهر في نتيجة المنتج، دون تأكيد كمية المخزون | https://elghazawy.com/ar/product/38074270232144/Panasonic+Candle+LED+Allows+Lamp%2C+4+Watt%2C+Yellow+Light%2C+PBUM15043-EX |
+
+## ضوابط إدخال الأسعار
+
+- أضيفت الأسعار إلى سجلات التاريخ مع رابط المصدر وتاريخ الرصد.
+- خمس أسعار Cairo Sales كانت معروضة بحالة In Stock في نتائج صفحة المنتج، وسجلت Partially Verified لأنها أسعار بائع وليست ضمان سعر مصنع.
+- الأسعار الثلاثة الأخرى (Saflon Crepe وMienta وPanasonic) حُفظت تاريخياً لعدم وضوح المخزون عند الرصد.
+- أسعار MarkPlast الأربعة حُفظت تاريخياً بسبب نفاد المخزون أو تعارض مؤشرات المخزون.
+- لم تُعدّل أو تُستبدل أسعار قديمة غير موثقة، ولم تُنسب الأسعار إلى المصنع إذا كان المصدر متجراً.
+- تواريخ السجلات مخزنة وفق يوم UTC الموافق 30 نوفمبر 2026، وهو 1 ديسمبر 2026 بالتوقيت المحلي للقاهرة وقت الرصد.
