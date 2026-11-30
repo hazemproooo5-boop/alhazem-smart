@@ -1084,7 +1084,9 @@ export const cairoSalesProducts: Product[] = [
   "published": true,
   "createdAt": "2026-11-15",
   "updatedAt": "2026-11-20",
-  "imageUrl": "",
+  "imageUrl": "https://arzumegypt.com/wp-content/uploads/2025/07/7.jpg",
+    "imageSourceUrl": "https://arzumegypt.com/product/arzum-okka-rich-pro-2/",
+    "imageVerifiedDate": "2026-12-01",
   "sourceCandidateUrl": "https://arzumegypt.com/ar/product/arzum-okka-turkish-coffee-machine-2/"
 },
   {
@@ -1396,16 +1398,18 @@ export const cairoSalesProducts: Product[] = [
     "categoryId": "cookware",
     "model": "D-248395",
     "sku": "D-248395",
-    "description": "طقم عشاء Rosa من البورسلين 30 قطعة؛ صفحة CBH Stores تعرض مجموعة Rosa من 30 قطعة باسم Decala 18578 ورقم SKU 1011142200005. كود D-248395 في قائمة Cairo Sales غير ظاهر في المصدر، لذلك الرابط مرجع لنفس الفئة والعدد وليس مطابقة SKU مؤكدة.",
-    "specifications": {"النوع": "Porcelain Dinner Set","عدد القطع": "30","المكونات": "6 أطباق كبيرة + 6 أطباق صغيرة + 6 أطباق متوسطة + 6 أطباق صغيرة/أوعية + 6 مجات وفق صفحة البائع","الموديل في سجل القائمة": "D-248395","الموديل في صفحة CBH": "Decala 18578","SKU البائع": "1011142200005","قيد المطابقة": "رمز D-248395 غير ظاهر في المصدر"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://www.cbhstores.com/en/product/30-piece-rosa-porcelain-dinner-set",
-    "sourceType": "Unverified Market",
-    "verificationStatus": "Unverified",
+    "description": "طقم عشاء Rosa من البورسلين 30 قطعة، رقم سجل القائمة D-248395. صفحة Cairo Sales تطابق الاسم والمرجع وتذكر الموديل ROSA-248395، ويتكون من 6 أطباق كبيرة و6 أطباق متوسطة و6 بولات شوربة و6 أطباق غويطة و6 مجات، وهو مناسب لغسالة الأطباق والميكروويف وفق وصف الصفحة.",
+    "specifications": {"النوع":"Porcelain Dinner Set","عدد القطع":"30","الموديل في سجل القائمة":"D-248395","الموديل لدى Cairo Sales":"ROSA-248395","المكونات":"6 أطباق كبيرة + 6 أطباق متوسطة + 6 بولات شوربة + 6 أطباق غويطة + 6 مجات","العناية":"مناسب لغسالة الأطباق والميكروويف وفق صفحة المصدر"},
+    "availability": "صفحة Cairo Sales تعرض طلب إشعار عند التوفر وقت التحقق 1 ديسمبر 2026؛ لا يعرض كمتاح حاليًا.",
+    "sourceUrl": "https://cairosales.com/ar/cookware-tableware/rosa-dinner-set-30-pieces-porcelain-248395.html",
+    "sourceType": "Retailer",
+    "verificationStatus": "Partially Verified",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/111993-large_default/rosa-dinner-set-30-pieces-porcelain-248395.jpg",
+    "imageSourceUrl": "https://cairosales.com/ar/cookware-tableware/rosa-dinner-set-30-pieces-porcelain-248395.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-033",
@@ -1549,13 +1553,15 @@ export const cairoSalesProducts: Product[] = [
     },
     "sourceCandidateUrl": "https://www.jumia.com.eg/slp/cake-stand-wooden",
     "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "",
-    "sourceType": "Unverified Market",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/evelin-round-wooden-cake-plate-with-acrylic-cover-e-14794.html",
+    "sourceType": "Retailer",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/109439-home_default/evelin-round-wooden-cake-plate-with-acrylic-cover-e-14794.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/evelin-round-wooden-cake-plate-with-acrylic-cover-e-14794.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-039",
@@ -1569,13 +1575,15 @@ export const cairoSalesProducts: Product[] = [
     "description": "مقلاة Alma من الحديد الزهر مقاس 15 سم؛ صفحة متجر Cairo Sales على Qarenly تعرض الاسم والباركود 6224003222045، وتعرض 639 جنيه ومتاحة وقت الفحص. السعر والتوفر المعروضان لم يُعتمدا كسعر حالي للكتالوج، ويحتاجان تأكيداً من البائع المباشر.",
     "specifications": {"السعر الأصلي بالقائمة":"710 EGP — غير معتمد","العلامة":"Alma","النوع":"Cast Iron Skillet","المقاس":"15 سم","EAN-13":"6224003222045","سعر المصدر الظاهر":"639 EGP — غير معتمد","حالة المصدر":"متوفر على صفحة Cairo Sales وقت الفحص"},
     "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://qarenly.com/ar/store/cairosales",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/alma-cast-iron-skillet-size-15-cm-6224003222045.html",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/113670-home_default/alma-cast-iron-skillet-size-15-cm-6224003222045.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/alma-cast-iron-skillet-size-15-cm-6224003222045.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-040",
