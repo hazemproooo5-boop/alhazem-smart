@@ -4486,10 +4486,10 @@ export const cairoSalesPrices: PriceRecord[] = [
     "priceType": "Official Price",
     "source": "MarkPlast official product page; displayed price LE 395.00; page showed Sold Out on 2026-12-01, retained as historical observation.",
     "sourceUrl": "https://markplastegy.com/products/12-pieces-acrylic-spices-containers",
-    "priceDate": "2026-12-01",
+    "priceDate": "2026-11-30",
     "verificationStatus": "Partially Verified",
     "isHistorical": true,
-    "createdAt": "2026-12-01T00:00:00Z"
+    "createdAt": "2026-11-30T22:57:00Z"
   },
   {
     "id": "cs-price-229",
@@ -4499,10 +4499,10 @@ export const cairoSalesPrices: PriceRecord[] = [
     "priceType": "Official Price",
     "source": "MarkPlast official product page; displayed price LE 96.00; stock indicators conflicted (Sold Out and Only 15 left), retained as historical observation.",
     "sourceUrl": "https://markplastegy.com/products/mixing-bowl-with-lid",
-    "priceDate": "2026-12-01",
+    "priceDate": "2026-11-30",
     "verificationStatus": "Partially Verified",
     "isHistorical": true,
-    "createdAt": "2026-12-01T00:00:00Z"
+    "createdAt": "2026-11-30T22:57:00Z"
   },
   {
     "id": "cs-price-230",
@@ -4512,10 +4512,10 @@ export const cairoSalesPrices: PriceRecord[] = [
     "priceType": "Official Price",
     "source": "MarkPlast official product page; displayed price LE 65.00; page showed Sold Out on 2026-12-01, retained as historical observation.",
     "sourceUrl": "https://markplastegy.com/products/acrylic-bowl",
-    "priceDate": "2026-12-01",
+    "priceDate": "2026-11-30",
     "verificationStatus": "Partially Verified",
     "isHistorical": true,
-    "createdAt": "2026-12-01T00:00:00Z"
+    "createdAt": "2026-11-30T22:57:00Z"
   },
   {
     "id": "cs-price-231",
@@ -4525,10 +4525,10 @@ export const cairoSalesPrices: PriceRecord[] = [
     "priceType": "Official Price",
     "source": "MarkPlast official product page; displayed price LE 65.00; stock indicators conflicted (Sold Out and Only 20 left), retained as historical observation.",
     "sourceUrl": "https://markplastegy.com/products/le-paris-sugar-bowl",
-    "priceDate": "2026-12-01",
+    "priceDate": "2026-11-30",
     "verificationStatus": "Partially Verified",
     "isHistorical": true,
-    "createdAt": "2026-12-01T00:00:00Z"
+    "createdAt": "2026-11-30T22:57:00Z"
   }
 ];
 
