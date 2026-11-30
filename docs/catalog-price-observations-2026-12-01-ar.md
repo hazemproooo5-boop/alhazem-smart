@@ -15,13 +15,20 @@
 | Saflon Powerline S-6649 | 2,779 | رصد سعر متجر | In Stock | https://cairosales.com/en/cookware-tableware/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.html |
 | Saflon Crepe S-3396 | 2,349 | رصد سعر متجر | Last items in stock | https://cairosales.com/en/cookware-tableware/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.html |
 | Mienta HB111938A | 899 | تاريخي | السعر ظاهر لدى Carrefour، دون تأكيد كمية المخزون | https://www.carrefouregypt.com/mafegy/en/blender/mienta-hand-blender-hb111938a-450w/p/674730 |
-| Panasonic PBUM15043-EX | 50 | تاريخي | السعر ظاهر في نتيجة المنتج، دون تأكيد كمية المخزون | https://elghazawy.com/ar/product/38074270232144/Panasonic+Candle+LED+Allows+Lamp%2C+4+Watt%2C+Yellow+Light%2C+PBUM15043-EX |\n| Top Chef صينية جرانيت 35 سم | 1,484 | رصد سعر متجر | Last items in stock | https://cairosales.com/en/cookware-tableware/top-chef-granit-oblong-tray-size-35-grey-6223008052930.html |\n| Cookin Aboud جريل جرانيت 28 سم | 765 | رصد سعر متجر | Last items in stock | https://cairosales.com/en/cookware-tableware/cookin-aboud-granite-grill-bio-size-28-cm-black-6223011170331.html |
+| Panasonic PBUM15043-EX | 50 | تاريخي | السعر ظاهر في نتيجة المنتج، دون تأكيد كمية المخزون | https://elghazawy.com/ar/product/38074270232144/Panasonic+Candle+LED+Allows+Lamp%2C+4+Watt%2C+Yellow+Light%2C+PBUM15043-EX |
+| Top Chef صينية جرانيت 35 سم | 1,484 | رصد سعر متجر | Last items in stock | https://cairosales.com/en/cookware-tableware/top-chef-granit-oblong-tray-size-35-grey-6223008052930.html |
+| Cookin Aboud جريل جرانيت 28 سم | 765 | رصد سعر متجر | Last items in stock | https://cairosales.com/en/cookware-tableware/cookin-aboud-granite-grill-bio-size-28-cm-black-6223011170331.html |
 
-## إجمالي تاريخ الأسعار\n\nبعد إضافة هذه الدفعة أصبح سجل الأسعار الموحد 244 سجلاً. ما زالت 89 فجوة في بيانات مصدر/توثيق الأسعار القديمة، ومعظمها سجلات منقولة من قائمة أسعار بتاريخ 15 نوفمبر 2026 دون رابط مباشر. لم تُربط بهذه السجلات صفحات أحدث لأن ذلك قد يوحي خطأً بأن السعر التاريخي ما زال سارياً.\n\n## ضوابط إدخال الأسعار
+## إجمالي تاريخ الأسعار
+
+بعد إضافة هذه الدفعة أصبح سجل الأسعار الموحد 244 سجلاً. ما زالت 89 فجوة في بيانات مصدر/توثيق الأسعار القديمة، ومعظمها سجلات منقولة من قائمة أسعار بتاريخ 15 نوفمبر 2026 دون رابط مباشر. لم تُربط بهذه السجلات صفحات أحدث لأن ذلك قد يوحي خطأً بأن السعر التاريخي ما زال سارياً.
+
+## ضوابط إدخال الأسعار
 
 - أضيفت الأسعار إلى سجلات التاريخ مع رابط المصدر وتاريخ الرصد.
 - ثمانية أسعار Cairo Sales كانت معروضة بحالة In Stock أو Last items in stock في صفحات المنتج، وسجلت Partially Verified لأنها أسعار بائع وليست ضمان سعر مصنع.
 - السعران الآخران لـMienta وPanasonic حُفظا تاريخياً لعدم وضوح المخزون عند الرصد.
 - أسعار MarkPlast الأربعة حُفظت تاريخياً بسبب نفاد المخزون أو تعارض مؤشرات المخزون.
 - لم تُعدّل أو تُستبدل أسعار قديمة غير موثقة، ولم تُنسب الأسعار إلى المصنع إذا كان المصدر متجراً.
-- سجل Saflon Crepe S-3396 تم تحديثه من رصد أولي غير مؤكد إلى 2,349 جنيه مع حالة Last items in stock بعد إعادة التحقق من الصفحة المطابقة للموديل.\n- تواريخ السجلات مخزنة وفق يوم UTC الموافق 30 نوفمبر 2026، وهو 1 ديسمبر 2026 بالتوقيت المحلي للقاهرة وقت الرصد.
+- سجل Saflon Crepe S-3396 تم تحديثه من رصد أولي غير مؤكد إلى 2,349 جنيه مع حالة Last items in stock بعد إعادة التحقق من الصفحة المطابقة للموديل.
+- تواريخ السجلات مخزنة وفق يوم UTC الموافق 30 نوفمبر 2026، وهو 1 ديسمبر 2026 بالتوقيت المحلي للقاهرة وقت الرصد.
