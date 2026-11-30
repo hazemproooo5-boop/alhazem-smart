@@ -871,7 +871,7 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": "",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/ro/qe83s85haexxh/gallery/ro-oled-s85h-qe83s85haexxh-552048057?$1164_776_PNG$",
     "imageCandidateUrl": "https://images.samsung.com/is/image/samsung/p6pim/sa/qa83s85haexsa/gallery/sa-oled-s85h-qa83s85haexsa-553190333?%241164_776_PNG%24=",
     "imageSourceUrl": "https://www.samsung.com/sa/tvs/oled-tv/s85h-83-inch-4k-smart-tv-qa83s85haexsa/",
     "officialProductUrl": "https://www.samsung.com/ro/tvs/oled-tv/s85h-83-inch-4k-smart-tv-qe83s85haexxh/",
@@ -944,7 +944,7 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-15",
-    "imageUrl": "",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/eg/ua98u9000huxeg/gallery/eg-uhd-u9000h-ua98u9000huxeg-555173302?$1164_776_PNG$",
     "imageCandidateUrl": "https://hnsgsfp.imgix.net/9/images/detailed/170/Samsung_Crystal_UHD_U9000H_4K_AI_2026_Smart_TV_-_Black_03.JPG?auto=format%2Ccompress&bg=0FFF&fit=fill&h=901&w=1536",
     "imageSourceUrl": "https://www.harveynorman.com.my/tv-and-audio/tvs-en-2/tvs-en-3/samsung-98-inch-crystal-uhd-u9000h-4k-ai-2026-smart-tv-black-ua98u9000h.html"
   },
@@ -1977,7 +1977,7 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://woodandmoreeg.com/cdn/shop/files/Ric_Chair.png?v=1794303827&width=1445"
   },
   {
     "id": "cs-059",
