@@ -128,9 +128,9 @@ export const products: Product[] = [
     brandId: 'aux',
     manufacturerId: 'aux-man',
     categoryId: 'ac',
-    model: 'ASW-H12A4 — يلزم تحديد لاحقة الموديل قبل اعتماد المواصفات',
+    model: 'ASW-H12A4',
     sku: 'AUX-H12A4',
-    description: 'بيانات الموديل غير مكتملة؛ يلزم تصوير بطاقة الجهاز أو فاتورة المورد لتحديد اللاحقة الفنية ومطابقة المواصفات قبل النشر.',
+    description: 'الموديل الأساسي ASW-H12A4 معروف، لكن لاحقة النسخة الفنية (مثل LIR1/FMDI/HS2R) غير مثبتة من بطاقة الجهاز أو فاتورة المورد؛ لذلك لا تعتمد المواصفات أو الصورة التجارية لنسخة بعينها قبل مطابقة الملصق المحلي.',
     specifications: {},
 
     availability: 'يحتاج تأكيد التوفر لدى الشركة',
@@ -170,7 +170,160 @@ export const products: Product[] = [
     published: true,
     createdAt: '2026-05-15',
     updatedAt: '2026-05-15',
+    imageUrl: 'https://images.samsung.com/is/image/samsung/p6pim/uk/ww90t554daw-s1/gallery/uk-washer-ww90t554dae-ww90t554daw-s1-543006062?$Q90_684_547_JPG
+    name: 'Bosch Built-in Oven',
+    slug: 'bosch-built-in-oven',
+    brandId: 'bosch',
+    manufacturerId: 'bosch-man',
+    categoryId: 'kitchen',
+    model: 'HBG676BS1',
+    sku: 'HBG676BS1',
+    description: 'فرن Bosch مدمج من عائلة HBG676BS1؛ رقم E-Nr الكامل والنسخة الإقليمية غير مثبتين، لذلك لا تعتمد السعة والوظائف أو صورة نسخة إقليمية محددة قبل مطابقة بطاقة الجهاز.',
+    specifications: {},
+
+    availability: 'يحتاج تأكيد التوفر لدى البائع',
+    officialProductUrl: 'https://www.bosch-home.com/',
+    sourceUrl: 'https://www.bosch-home.com/',
+    sourceType: 'Official',
+    verificationStatus: 'Unverified',
+    published: true,
+    createdAt: '2026-05-15',
+    updatedAt: '2026-05-15',
     imageUrl: '',
+  },
+  ...cairoSalesProducts,
+  ...cairoSalesCookwareProducts,
+  ...cairoSalesSmallApplianceProducts,
+];
+
+export const prices: PriceRecord[] = [
+  {
+    id: 'price-1',
+    productId: 'prod-1',
+    price: 18900,
+    currency: 'EGP',
+    priceType: 'Official Price',
+    source: 'AUX Official Catalog',
+    sourceUrl: 'https://www.aux.com',
+    priceDate: '2026-05-15',
+    verificationStatus: 'Unverified',
+    isHistorical: true,
+    createdAt: '2026-05-15T00:00:00Z',
+  },
+  {
+    id: 'price-2',
+    productId: 'prod-2',
+    price: 26800,
+    currency: 'EGP',
+    priceType: 'Al Hazem Price',
+    source: 'AL HAZEM SMART',
+    sourceUrl: 'https://hazemproooo5-boop.github.io/alhazem-smart/',
+    priceDate: '2026-05-15',
+    verificationStatus: 'Unverified',
+    isHistorical: true,
+    createdAt: '2026-05-15T00:00:00Z',
+  },
+  {
+    id: 'price-3',
+    productId: 'prod-3',
+    price: 22400,
+    currency: 'EGP',
+    priceType: 'Trusted Market Price',
+    source: 'مصدر سوق محلي غير محدد — يحتاج استبدالاً بمصدر قابل للتحقق',
+    sourceUrl: 'https://hazemproooo5-boop.github.io/alhazem-smart/',
+    priceDate: '2026-05-14',
+    verificationStatus: 'Unverified',
+    isHistorical: true,
+    createdAt: '2026-05-14T00:00:00Z',
+  },
+  ...cairoSalesPrices,
+  ...cairoSalesCookwarePrices,
+  ...cairoSalesSmallAppliancePrices,
+];
+
+export const news: NewsItem[] = [
+  {
+    id: 'n-1',
+    title: 'دليل شراء مكيفات 2026',
+    summary: 'مقارنة بين inverter وnon-inverter والتحكم الذكي.',
+    source: 'Official AC Guide',
+    date: '2026-05-10',
+    verificationStatus: 'Unverified',
+    category: 'News',
+    published: true,
+    createdAt: '2026-05-10',
+  },
+  {
+    id: 'n-2',
+    title: 'كيف تقلل استهلاك الكهرباء في المنزل؟',
+    summary: 'نصائح عملية لخفض الفاتورة مع الحفاظ على الراحة.',
+    source: 'Energy Efficiency Authority',
+    date: '2026-04-22',
+    verificationStatus: 'Unverified',
+    category: 'Tip',
+    published: true,
+    createdAt: '2026-04-22',
+  },
+];
+
+export const tips: Tip[] = [
+  {
+    id: 't-1',
+    title: 'اختيار الثلاجة المناسبة لغرفة الطعام',
+    body: 'اختر السعة بمعيار عدد الأفراد ومساحة المطبخ وقرب نقاط الخدمة.',
+    category: 'Kitchen',
+    source: 'Brand Manual',
+    date: '2026-05-01',
+    verificationStatus: 'Unverified',
+    published: true,
+    createdAt: '2026-05-01',
+  },
+];
+
+export const suppliers: Supplier[] = [
+  {
+    id: 'sp-1',
+    name: 'مصدر HVAC',
+    category: 'AC',
+    status: 'سجل تجريبي — غير موثق',
+    phone: '',
+    email: '',
+    verified: false,
+    createdAt: '2026-05-15T00:00:00Z',
+  },
+];
+
+export const offers = [
+  { id: 'o-1', title: 'خصم الصيف على مكيفات AUX', description: 'خصم حتى 12% على وحدات 1.5-2 طن', status: 'Unverified' },
+  { id: 'o-2', title: 'عرض تجهيز مطبخ', description: 'خصم على الثلاجات والغسالات مع تركيب', status: 'Unverified' },
+];
+
+export const academyItems = [
+  { id: 'a-1', title: 'أساسيات اختيار AC', summary: 'تقييم مساحة الغرفة وكمية الإضاءة ومصادر الحرارة' },
+  { id: 'a-2', title: 'دليل شراء الغسالة', summary: 'السعة والموارد وكفاءة الطاقة' },
+];
+
+export const competitions = [
+  { id: 'c-1', title: 'مسابقة العائلة الذكية', conditions: 'مشاركة عبر تسجيل الدخول والاشتراك', prize: 'مكافأة نقدية + أجهزة', deadline: '2026-06-30' },
+];
+
+export const auditLog = [
+  { id: 'audit-1', event: 'Seeded catalog import', user: 'System', timestamp: '2026-05-15', action: 'Create' },
+  { id: 'audit-2', event: 'Price verification', user: 'Editor', timestamp: '2026-05-15', action: 'Verify' },
+];
+
+export const faqs = [
+  { id: 'f-1', question: 'هل الأسعار متغيرة خلال الموسم؟', answer: 'نعم، وقد يتم تحديث الأسعار بناءً على مصدر الإصدار الرسمي أو السوق الموثق.' },
+  { id: 'f-2', question: 'هل يمكن الاستشارة قبل الشراء؟', answer: 'نعم، يمكن حجز استشارة مجانية أو معاينة فنية.' },
+];
+
+export const comparisonData = {
+  category: 'ac',
+  state: 'ready',
+};
+,
+    imageSourceUrl: 'https://www.samsung.com/uk/business/washers-and-dryers/washing-machines/front-load-9kg-white-ww90t554daw-s1/',
+    imageVerifiedDate: '2026-12-01',
   },
   {
     id: 'prod-3',
@@ -179,9 +332,9 @@ export const products: Product[] = [
     brandId: 'bosch',
     manufacturerId: 'bosch-man',
     categoryId: 'kitchen',
-    model: 'HBG676BS1 — يلزم تأكيد النسخة الإقليمية وE-Nr الكامل',
+    model: 'HBG676BS1',
     sku: 'HBG676BS1',
-    description: 'فرن Bosch مدمج؛ يلزم مطابقة رقم E-Nr الكامل والنسخة الإقليمية قبل اعتماد السعة والوظائف والصورة.',
+    description: 'فرن Bosch مدمج من عائلة HBG676BS1؛ رقم E-Nr الكامل والنسخة الإقليمية غير مثبتين، لذلك لا تعتمد السعة والوظائف أو صورة نسخة إقليمية محددة قبل مطابقة بطاقة الجهاز.',
     specifications: {},
 
     availability: 'يحتاج تأكيد التوفر لدى البائع',
