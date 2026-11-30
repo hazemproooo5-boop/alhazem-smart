@@ -4970,7 +4970,85 @@ export const cairoSalesCookwarePrices: PriceRecord[] = [
     "isHistorical": false,
     "createdAt": "2026-11-23T00:00:00+02:00"
   }
-
+,
+  {
+    "id": "cs-price-232",
+    "productId": "cs-067",
+    "price": 1145,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for NUVIRA-6223013812406; displayed EGP 1,145 (12% discount) and In Stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/novira-pro-non-stick-granite-cooking-pot-20-cm-candy-rose-6223013812406.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-233",
+    "productId": "cs-068",
+    "price": 17699,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Saflon 12-piece set EAN 8697450170920; displayed EGP 17,699 (13% discount) and In Stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-granite-cookware-set-12-pcs-grey-8697450170920.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-234",
+    "productId": "cs-069",
+    "price": 2999,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Aboud stainless steel pot EAN 6223005010117; displayed EGP 2,999 (8% discount) and In Stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/aboud-stainless-steel-pot-size-38cm-6223005010117.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-235",
+    "productId": "cs-071",
+    "price": 599,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Neoflam springform pan EAN 6901649163245; displayed EGP 599 (10% discount) and In Stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/neoflam-springform-pan-24cm-6901649163245.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-236",
+    "productId": "cs-072",
+    "price": 2779,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Saflon Powerline S-6649; displayed EGP 2,779 (13% discount) and In Stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-237",
+    "productId": "cs-073",
+    "price": 989,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Saflon S-3396 displays EGP 989; availability was not independently confirmed in the capture, retained as historical observation.",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-11-30T22:57:00Z"
+  }
 ];
 
 
@@ -6213,5 +6291,31 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "verificationStatus": "Partially Verified",
     "isHistorical": true,
     "createdAt": "2026-11-29T16:00:00+02:00"
+  },
+  {
+    "id": "cs-price-238",
+    "productId": "cs-088",
+    "price": 899,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Carrefour Egypt exact product page for Mienta HB111938A displays EGP 899 including VAT; stock was not explicitly confirmed, retained as historical observation.",
+    "sourceUrl": "https://www.carrefouregypt.com/mafegy/en/blender/mienta-hand-blender-hb111938a-450w/p/674730",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-239",
+    "productId": "cs-090",
+    "price": 50,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Elghazawy exact product page for Panasonic PBUM15043-EX yellow candle LED; displayed price EGP 50 in indexed product result, stock was not explicitly confirmed, retained as historical observation.",
+    "sourceUrl": "https://elghazawy.com/ar/product/38074270232144/Panasonic+Candle+LED+Allows+Lamp%2C+4+Watt%2C+Yellow+Light%2C+PBUM15043-EX",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-11-30T22:57:00Z"
   }
 ];
