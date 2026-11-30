@@ -3677,7 +3677,6 @@ export const cairoSalesPrices: PriceRecord[] = [
     "isHistorical": false,
     "createdAt": "2026-11-28T00:00:00+02:00"
   },
-,
   {
     "id": "cs-price-222",
     "productId": "cs-025",
