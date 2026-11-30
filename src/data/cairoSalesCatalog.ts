@@ -478,6 +478,34 @@ export const cairoSalesBrands: Brand[] = [
     "sourceStatus": "Documented",
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "lg",
+    "name": "LG",
+    "slug": "lg",
+    "country": "كوريا الجنوبية",
+    "description": "موقع LG Egypt الرسمي يعرض التلفزيونات والأجهزة المنزلية والتكييف وأجهزة الطهي، كما يدرج دعم المنتجات والضمان المحلي. يجب مطابقة بلد منشأ وضمان كل موديل بشكل مستقل.",
+    "technology": "إلكترونيات وأجهزة منزلية",
+    "categories": ["TV", "Audio", "Appliances", "Kitchen", "AC"],
+    "officialUrl": "https://www.lg.com/EG_EN/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "samsung",
+    "name": "Samsung",
+    "slug": "samsung",
+    "country": "كوريا الجنوبية",
+    "description": "موقع Samsung Egypt الرسمي يعرض التلفزيونات والأجهزة المنزلية والصوتيات والأجهزة المحمولة وخدمات الدعم والضمان المحلية. لا تُستنتج مطابقة أو بلد منشأ كل موديل من سجل العلامة.",
+    "technology": "إلكترونيات وأجهزة منزلية",
+    "categories": ["TV", "Audio", "Appliances", "Kitchen", "Mobile"],
+    "officialUrl": "https://www.samsung.com/eg/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
   }
 ];
 export const cairoSalesProducts: Product[] = [
