@@ -4675,6 +4675,33 @@ export const cairoSalesPrices: PriceRecord[] = [
 
 // Twelve cookware items transcribed from the user's current-page list.
 // Prices and discounts are retained as supplied and are not independently verified.
+
+  {
+    "id": "cs-price-251",
+    "productId": "cs-001",
+    "price": 86449,
+    "currency": "EGP",
+    "priceType": "Unverified Market Price",
+    "source": "Cairo Sales — original list price embedded in prior product note; historical, unverified, no direct source URL",
+    "sourceUrl": "",
+    "priceDate": "2026-11-15",
+    "verificationStatus": "Unverified",
+    "isHistorical": true,
+    "createdAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "cs-price-252",
+    "productId": "cs-003",
+    "price": 70932,
+    "currency": "EGP",
+    "priceType": "Unverified Market Price",
+    "source": "Cairo Sales — original list price embedded in prior product note; historical, unverified, no direct source URL",
+    "sourceUrl": "",
+    "priceDate": "2026-11-15",
+    "verificationStatus": "Unverified",
+    "isHistorical": true,
+    "createdAt": "2026-12-01T00:00:00Z"
+  },
 export const cairoSalesCookwareProducts: Product[] = [
   {
     "id": "cs-066",
@@ -4949,33 +4976,6 @@ export const cairoSalesCookwareProducts: Product[] = [
 
 ];
 
-
-  {
-    "id": "cs-price-251",
-    "productId": "cs-001",
-    "price": 86449,
-    "currency": "EGP",
-    "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — original list price embedded in prior product note; historical, unverified, no direct source URL",
-    "sourceUrl": "",
-    "priceDate": "2026-11-15",
-    "verificationStatus": "Unverified",
-    "isHistorical": true,
-    "createdAt": "2026-12-01T00:00:00Z"
-  },
-  {
-    "id": "cs-price-252",
-    "productId": "cs-003",
-    "price": 70932,
-    "currency": "EGP",
-    "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — original list price embedded in prior product note; historical, unverified, no direct source URL",
-    "sourceUrl": "",
-    "priceDate": "2026-11-15",
-    "verificationStatus": "Unverified",
-    "isHistorical": true,
-    "createdAt": "2026-12-01T00:00:00Z"
-  },
 export const cairoSalesCookwarePrices: PriceRecord[] = [
   {
     "id": "cs-price-066",
