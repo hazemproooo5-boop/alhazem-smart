@@ -555,6 +555,289 @@ export const cairoSalesBrands: Brand[] = [
   "createdAt": "2026-12-01T00:00:00Z",
   "updatedAt": "2026-12-01T00:00:00Z"
 }
+"id": "aksa",
+    "name": "AKSA",
+    "slug": "aksa",
+    "country": "غير محدد",
+    "description": "The direct official AKSA page identifies generator and energy systems products; this reference does not establish home-appliance catalog coverage.",
+    "technology": "غير محدد",
+    "categories": ["Electrical"],
+    "officialUrl": "https://aksa.com.tr/tr",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "alahram-cookware",
+    "name": "Alahram Cookware",
+    "slug": "alahram-cookware",
+    "country": "مصر",
+    "description": "Official website candidate retained; direct page returned 403 during review, so page content and logo are not verified.",
+    "technology": "غير محدد",
+    "categories": ["Cookware","Kitchen"],
+    "officialUrl": "https://alahramcookware.com/",
+    "logo": "",
+    "sourceStatus": "Monitoring",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "amir",
+    "name": "AMIR",
+    "slug": "amir",
+    "country": "مصر",
+    "description": "The official AMIR Light page identifies emergency lighting and light products; the reference does not establish home-appliance coverage.",
+    "technology": "غير محدد",
+    "categories": ["Lighting"],
+    "officialUrl": "https://amirlight.com/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "apc",
+    "name": "APC",
+    "slug": "apc",
+    "country": "غير محدد",
+    "description": "APC by Schneider Electric official brand page identifies power protection solutions; no local warranty inference.",
+    "technology": "غير محدد",
+    "categories": ["Electrical"],
+    "officialUrl": "https://www.se.com/us/en/brands/apc/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "apple",
+    "name": "APPLE",
+    "slug": "apple",
+    "country": "غير محدد",
+    "description": "Official Apple site reference for electronics; individual products, availability and warranty require separate verification.",
+    "technology": "غير محدد",
+    "categories": ["Electronics"],
+    "officialUrl": "https://www.apple.com/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "araree",
+    "name": "Araree",
+    "slug": "araree",
+    "country": "غير محدد",
+    "description": "Official Araree site identifies mobile-accessory products; this brand reference does not verify individual SKUs.",
+    "technology": "غير محدد",
+    "categories": ["Accessories"],
+    "officialUrl": "https://araree.com/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "ariete",
+    "name": "Ariete",
+    "slug": "ariete",
+    "country": "إيطاليا",
+    "description": "Official Ariete site identifies small kitchen and home appliances.",
+    "technology": "غير محدد",
+    "categories": ["Appliances","Kitchen"],
+    "officialUrl": "https://www.ariete.net/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "ariika",
+    "name": "Ariika",
+    "slug": "ariika",
+    "country": "مصر",
+    "description": "Official Ariika site identifies home furnishing and furniture products.",
+    "technology": "غير محدد",
+    "categories": ["Home","Furniture"],
+    "officialUrl": "https://ariika.com/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "ariston",
+    "name": "Ariston",
+    "slug": "ariston",
+    "country": "غير محدد",
+    "description": "Official Ariston manufacturer site; local Egypt service and warranty remain separate.",
+    "technology": "غير محدد",
+    "categories": ["Appliances","Water Heating"],
+    "officialUrl": "https://www.ariston.com/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "armadillo",
+    "name": "Armadillo",
+    "slug": "armadillo",
+    "country": "مصر",
+    "description": "Official Armadillo Egypt about page identifies the brand and local home-appliance offering; product-specific warranty remains separate.",
+    "technology": "غير محدد",
+    "categories": ["Appliances","Home"],
+    "officialUrl": "https://armadillo-eg.com/en/about-us",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "arzum",
+    "name": "Arzum",
+    "slug": "arzum",
+    "country": "تركيا",
+    "description": "Official Arzum site identifies small-appliance and coffee-machine product lines.",
+    "technology": "غير محدد",
+    "categories": ["Appliances","Kitchen"],
+    "officialUrl": "https://www.arzum.com.tr/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "atlantic",
+    "name": "Atlantic",
+    "slug": "atlantic",
+    "country": "غير محدد",
+    "description": "Official regional Atlantic site identifies water-heating products; this regional page does not establish Egypt warranty.",
+    "technology": "غير محدد",
+    "categories": ["Water Heating"],
+    "officialUrl": "https://atlantic.ua/ru/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "aura-ac",
+    "name": "AURA AC",
+    "slug": "aura-ac",
+    "country": "مصر",
+    "description": "Official AURA Egypt site directly identifies AURA AC products and service information.",
+    "technology": "غير محدد",
+    "categories": ["AC"],
+    "officialUrl": "https://aura-egypt.com/en",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "slug": "aurora",
+    "country": "مصر",
+    "description": "Official Aurora Egypt site identifies solar water heaters, gas boilers and central-heating products.",
+    "technology": "غير محدد",
+    "categories": ["Water Heating","Heating"],
+    "officialUrl": "https://aurora-eg.com/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "avent",
+    "name": "AVENT",
+    "slug": "avent",
+    "country": "غير محدد",
+    "description": "Philips Egypt official site reference for the Philips Avent product line; individual products and local warranty remain separate.",
+    "technology": "غير محدد",
+    "categories": ["Baby Products"],
+    "officialUrl": "https://www.philips.com.eg/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "acropol",
+    "name": "Acropol",
+    "slug": "acropol",
+    "country": "غير محدد",
+    "description": "No direct official source verified during this pass; name retained and no manufacturer identity inferred.",
+    "technology": "غير محدد",
+    "categories": ["Appliances"],
+    "officialUrl": "",
+    "logo": "",
+    "sourceStatus": "Monitoring",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "benz",
+    "name": "BENZ",
+    "slug": "benz",
+    "country": "غير محدد",
+    "description": "Ambiguous brand name; no direct official source verified during this pass and no identity inferred.",
+    "technology": "غير محدد",
+    "categories": ["Appliances"],
+    "officialUrl": "",
+    "logo": "",
+    "sourceStatus": "Monitoring",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "bergen",
+    "name": "Bergen",
+    "slug": "bergen",
+    "country": "غير محدد",
+    "description": "Ambiguous brand name; no direct official source verified during this pass and no identity inferred.",
+    "technology": "غير محدد",
+    "categories": ["Appliances"],
+    "officialUrl": "",
+    "logo": "",
+    "sourceStatus": "Monitoring",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+
+  {
+    "id": "aura",
+    "name": "Aura",
+    "slug": "aura",
+    "country": "غير محدد",
+    "description": "Distinct directory name from AURA AC; no direct official source verified for Aura as a separate brand during this pass. No identity merge inferred.",
+    "technology": "غير محدد",
+    "categories": ["Appliances"],
+    "officialUrl": "",
+    "logo": "",
+    "sourceStatus": "Monitoring",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
 ];
 export const cairoSalesProducts: Product[] = [
   {
@@ -4658,290 +4941,7 @@ export const cairoSalesPrices: PriceRecord[] = [
 // Prices and discounts are retained as supplied and are not independently verified.
 
   {
-    "id": "aksa",
-    "name": "AKSA",
-    "slug": "aksa",
-    "country": "غير محدد",
-    "description": "The direct official AKSA page identifies generator and energy systems products; this reference does not establish home-appliance catalog coverage.",
-    "technology": "غير محدد",
-    "categories": ["Electrical"],
-    "officialUrl": "https://aksa.com.tr/tr",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "alahram-cookware",
-    "name": "Alahram Cookware",
-    "slug": "alahram-cookware",
-    "country": "مصر",
-    "description": "Official website candidate retained; direct page returned 403 during review, so page content and logo are not verified.",
-    "technology": "غير محدد",
-    "categories": ["Cookware","Kitchen"],
-    "officialUrl": "https://alahramcookware.com/",
-    "logo": "",
-    "sourceStatus": "Monitoring",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "amir",
-    "name": "AMIR",
-    "slug": "amir",
-    "country": "مصر",
-    "description": "The official AMIR Light page identifies emergency lighting and light products; the reference does not establish home-appliance coverage.",
-    "technology": "غير محدد",
-    "categories": ["Lighting"],
-    "officialUrl": "https://amirlight.com/",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "apc",
-    "name": "APC",
-    "slug": "apc",
-    "country": "غير محدد",
-    "description": "APC by Schneider Electric official brand page identifies power protection solutions; no local warranty inference.",
-    "technology": "غير محدد",
-    "categories": ["Electrical"],
-    "officialUrl": "https://www.se.com/us/en/brands/apc/",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "apple",
-    "name": "APPLE",
-    "slug": "apple",
-    "country": "غير محدد",
-    "description": "Official Apple site reference for electronics; individual products, availability and warranty require separate verification.",
-    "technology": "غير محدد",
-    "categories": ["Electronics"],
-    "officialUrl": "https://www.apple.com/",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "araree",
-    "name": "Araree",
-    "slug": "araree",
-    "country": "غير محدد",
-    "description": "Official Araree site identifies mobile-accessory products; this brand reference does not verify individual SKUs.",
-    "technology": "غير محدد",
-    "categories": ["Accessories"],
-    "officialUrl": "https://araree.com/",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "ariete",
-    "name": "Ariete",
-    "slug": "ariete",
-    "country": "إيطاليا",
-    "description": "Official Ariete site identifies small kitchen and home appliances.",
-    "technology": "غير محدد",
-    "categories": ["Appliances","Kitchen"],
-    "officialUrl": "https://www.ariete.net/",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "ariika",
-    "name": "Ariika",
-    "slug": "ariika",
-    "country": "مصر",
-    "description": "Official Ariika site identifies home furnishing and furniture products.",
-    "technology": "غير محدد",
-    "categories": ["Home","Furniture"],
-    "officialUrl": "https://ariika.com/",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "ariston",
-    "name": "Ariston",
-    "slug": "ariston",
-    "country": "غير محدد",
-    "description": "Official Ariston manufacturer site; local Egypt service and warranty remain separate.",
-    "technology": "غير محدد",
-    "categories": ["Appliances","Water Heating"],
-    "officialUrl": "https://www.ariston.com/",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "armadillo",
-    "name": "Armadillo",
-    "slug": "armadillo",
-    "country": "مصر",
-    "description": "Official Armadillo Egypt about page identifies the brand and local home-appliance offering; product-specific warranty remains separate.",
-    "technology": "غير محدد",
-    "categories": ["Appliances","Home"],
-    "officialUrl": "https://armadillo-eg.com/en/about-us",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "arzum",
-    "name": "Arzum",
-    "slug": "arzum",
-    "country": "تركيا",
-    "description": "Official Arzum site identifies small-appliance and coffee-machine product lines.",
-    "technology": "غير محدد",
-    "categories": ["Appliances","Kitchen"],
-    "officialUrl": "https://www.arzum.com.tr/",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "atlantic",
-    "name": "Atlantic",
-    "slug": "atlantic",
-    "country": "غير محدد",
-    "description": "Official regional Atlantic site identifies water-heating products; this regional page does not establish Egypt warranty.",
-    "technology": "غير محدد",
-    "categories": ["Water Heating"],
-    "officialUrl": "https://atlantic.ua/ru/",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "aura-ac",
-    "name": "AURA AC",
-    "slug": "aura-ac",
-    "country": "مصر",
-    "description": "Official AURA Egypt site directly identifies AURA AC products and service information.",
-    "technology": "غير محدد",
-    "categories": ["AC"],
-    "officialUrl": "https://aura-egypt.com/en",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "aurora",
-    "name": "Aurora",
-    "slug": "aurora",
-    "country": "مصر",
-    "description": "Official Aurora Egypt site identifies solar water heaters, gas boilers and central-heating products.",
-    "technology": "غير محدد",
-    "categories": ["Water Heating","Heating"],
-    "officialUrl": "https://aurora-eg.com/",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "avent",
-    "name": "AVENT",
-    "slug": "avent",
-    "country": "غير محدد",
-    "description": "Philips Egypt official site reference for the Philips Avent product line; individual products and local warranty remain separate.",
-    "technology": "غير محدد",
-    "categories": ["Baby Products"],
-    "officialUrl": "https://www.philips.com.eg/",
-    "logo": "",
-    "sourceStatus": "Documented",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "acropol",
-    "name": "Acropol",
-    "slug": "acropol",
-    "country": "غير محدد",
-    "description": "No direct official source verified during this pass; name retained and no manufacturer identity inferred.",
-    "technology": "غير محدد",
-    "categories": ["Appliances"],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "benz",
-    "name": "BENZ",
-    "slug": "benz",
-    "country": "غير محدد",
-    "description": "Ambiguous brand name; no direct official source verified during this pass and no identity inferred.",
-    "technology": "غير محدد",
-    "categories": ["Appliances"],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "bergen",
-    "name": "Bergen",
-    "slug": "bergen",
-    "country": "غير محدد",
-    "description": "Ambiguous brand name; no direct official source verified during this pass and no identity inferred.",
-    "technology": "غير محدد",
-    "categories": ["Appliances"],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-
-  {
-    "id": "aura",
-    "name": "Aura",
-    "slug": "aura",
-    "country": "غير محدد",
-    "description": "Distinct directory name from AURA AC; no direct official source verified for Aura as a separate brand during this pass. No identity merge inferred.",
-    "technology": "غير محدد",
-    "categories": ["Appliances"],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
-    "createdAt": "2026-12-01T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
-  },
-export const cairoSalesCookwareProducts: Product[] = [
+    export const cairoSalesCookwareProducts: Product[] = [
   {
     "id": "cs-066",
     "name": "جهاز طهي الأرز المنزلي هوم (500 واط، 1.5 لتر)",
