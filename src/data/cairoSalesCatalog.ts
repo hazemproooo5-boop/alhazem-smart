@@ -4670,11 +4670,6 @@ export const cairoSalesPrices: PriceRecord[] = [
     "isHistorical": false,
     "createdAt": "2026-12-01T00:00:00Z"
   }
-];
-
-
-// Twelve cookware items transcribed from the user's current-page list.
-// Prices and discounts are retained as supplied and are not independently verified.
 
   {
     "id": "cs-price-251",
@@ -4702,7 +4697,14 @@ export const cairoSalesPrices: PriceRecord[] = [
     "isHistorical": true,
     "createdAt": "2026-12-01T00:00:00Z"
   },
-export const cairoSalesCookwareProducts: Product[] = [
+];
+
+
+// Twelve cookware items transcribed from the user's current-page list.
+// Prices and discounts are retained as supplied and are not independently verified.
+
+  {
+    export const cairoSalesCookwareProducts: Product[] = [
   {
     "id": "cs-066",
     "name": "جهاز طهي الأرز المنزلي هوم (500 واط، 1.5 لتر)",
