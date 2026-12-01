@@ -91,6 +91,8 @@ const rows = [
     verificationStatus: readSeed(block, 'verificationStatus') || 'Missing',
     sourceUrl: readSeed(block, 'sourceUrl'),
     imageUrl: readSeed(block, 'imageUrl'),
+    imageSourceUrl: readSeed(block, 'imageSourceUrl'),
+    imageVerifiedDate: readSeed(block, 'imageVerifiedDate'),
     availability: readSeed(block, 'availability'),
     published: /published:\s*true/.test(block),
     hasSpecifications: /specifications:\s*\{\s*['\"]/.test(block),
@@ -104,6 +106,8 @@ const rows = [
   verificationStatus: read(block, 'verificationStatus') || 'Missing',
   sourceUrl: read(block, 'sourceUrl'),
   imageUrl: read(block, 'imageUrl'),
+  imageSourceUrl: read(block, 'imageSourceUrl'),
+  imageVerifiedDate: read(block, 'imageVerifiedDate'),
   availability: read(block, 'availability'),
   published: /"published"\s*:\s*true/.test(block),
   hasSpecifications: /"specifications"\s*:\s*\{\s*"/.test(block),
@@ -184,6 +188,23 @@ const brandsWithoutOfficialReference = parseObjects(`const brandRecords = [${bra
   id: read(block, 'id'), name: read(block, 'name'), officialUrl: read(block, 'officialUrl'),
   logo: read(block, 'logo'), sourceStatus: read(block, 'sourceStatus'),
 })).filter(brand => !brand.officialUrl || !brand.logo);
+const coreBrandMetadataRecords = [...coreBrandSection[1].matchAll(/\{\s*id:\s*'[^']+'[\s\S]*?\n  \},/g)].map(match => ({
+  id: readSeed(match[0], 'id'), name: readSeed(match[0], 'name'), officialUrl: readSeed(match[0], 'officialUrl'),
+  logo: readSeed(match[0], 'logo'), sourceStatus: readSeed(match[0], 'sourceStatus'),
+}));
+const importedBrandMetadataRecords = parseObjects(`const brandRecords = [${brandIdSection[1]}];`).map(block => ({
+  id: read(block, 'id'), name: read(block, 'name'), officialUrl: read(block, 'officialUrl'),
+  logo: read(block, 'logo'), sourceStatus: read(block, 'sourceStatus'),
+}));
+const fullBrandMetadataRecords = [...coreBrandMetadataRecords, ...importedBrandMetadataRecords];
+const normalizeBrandName = value => String(value || '').normalize('NFKC').trim().toLocaleLowerCase().replace(/[\\s\\-_]+/g, '');
+const brandMetadataByName = new Map(fullBrandMetadataRecords.map(record => [normalizeBrandName(record.name), record]));
+const brandDirectoryReferenceGaps = brandNames.map(name => {
+  const record = brandMetadataByName.get(normalizeBrandName(name));
+  return { name, officialUrl: record?.officialUrl || '', logo: record?.logo || '', sourceStatus: record?.sourceStatus || 'Monitoring' };
+}).filter(brand => !brand.officialUrl || !brand.logo);
+const imageSourceMetadataGaps = rows.filter(row => row.imageUrl && (!row.imageSourceUrl || !row.imageVerifiedDate))
+  .map(({ id, name, imageUrl, imageSourceUrl, imageVerifiedDate }) => ({ id, name, imageUrl, imageSourceUrl, imageVerifiedDate }));
 const productsMissingCoreFields = rows.filter(row => !row.name || !row.brandId || !row.categoryId);
 const categoryCoverage = Object.entries(counts('categoryId')).map(([categoryId, productCount]) => ({ categoryId, productCount }));
 
@@ -197,6 +218,16 @@ const summary = {
   duplicateBrandNames,
   duplicateBrandModelPairs,
   brandsWithoutOfficialReference,
+  brandDirectoryReferenceGaps,
+  brandDirectoryReferenceGapCount: brandDirectoryReferenceGaps.length,
+  brandMetadataCoverage: {
+    directoryNames: brandNames.length,
+    uniqueDirectoryNames: unique(brandNames).size,
+    namesWithoutOfficialReference: brandDirectoryReferenceGaps.length,
+    fullMetadataRecords: fullBrandMetadataRecords.length,
+  },
+  imageSourceMetadataGaps,
+  imageSourceMetadataGapCount: imageSourceMetadataGaps.length,
   productsMissingCoreFields,
   categoryCoverage,
   orphanPriceProductIds,
@@ -237,12 +268,13 @@ const summary = {
     missingImage: rows.filter(row => !row.imageUrl).map(({ id, name, model }) => ({ id, name, model })),
     missingAvailability: rows.filter(row => !row.availability || /يحتاج تأكيد|غير متوفر|غير متاح|غير مؤكد|غير محدد/i.test(row.availability)).map(({ id, name, model, availability }) => ({ id, name, model, availability })),
     missingSpecifications: rows.filter(row => !row.hasSpecifications).map(({ id, name, model }) => ({ id, name, model })),
+    imageSourceMetadataGaps,
   },
 };
 const outDir = 'reports';
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, 'catalog-audit-summary.json'), JSON.stringify(summary, null, 2) + '\n');
-const columns = ['id','name','brandId','categoryId','model','verificationStatus','sourceUrl','imageUrl','availability','published','hasSpecifications'];
+const columns = ['id','name','brandId','categoryId','model','verificationStatus','sourceUrl','imageUrl','imageSourceUrl','imageVerifiedDate','availability','published','hasSpecifications'];
 const csv = [columns.join(','), ...rows.map(row => columns.map(key => '"' + String(row[key] ?? '').replaceAll('"','""') + '"').join(','))].join('\n');
 fs.writeFileSync(path.join(outDir, 'catalog-audit.csv'), csv + '\n');
 const writeCsv = (filename, columns, data) => {
@@ -254,12 +286,14 @@ const writeCsv = (filename, columns, data) => {
 };
 writeCsv('catalog-model-collisions.csv', ['brandId','model','products'], duplicateBrandModelPairs);
 writeCsv('catalog-brand-reference-gaps.csv', ['id','name','officialUrl','logo','sourceStatus'], brandsWithoutOfficialReference);
+writeCsv('catalog-brand-directory-reference-gaps.csv', ['name','officialUrl','logo','sourceStatus'], brandDirectoryReferenceGaps);
+writeCsv('catalog-image-source-metadata-gaps.csv', ['id','name','imageUrl','imageSourceUrl','imageVerifiedDate'], imageSourceMetadataGaps);
 writeCsv('catalog-category-coverage.csv', ['categoryId','productCount'], categoryCoverage);
 writeCsv('catalog-missing-core-fields.csv', ['id','name','brandId','categoryId'], productsMissingCoreFields);
 writeCsv('catalog-missing-brand-references.csv', ['id','name','brandId'], missingBrandReferences);
 writeCsv('catalog-price-metadata-gaps.csv', ['id','source','sourceUrl','priceDate'], priceMetadataGaps);
 writeCsv('catalog-invalid-price-dates.csv', ['id','priceDate','issue'], [...invalidPriceDates, ...futurePriceDates]);
 console.log(JSON.stringify(summary, null, 2));
-if (duplicatePriceIds.length || duplicateProductIds.length || orphanPriceProductIds.length || productsMissingCoreFields.length) {
-  throw new Error(`Catalog integrity failure: duplicate price IDs [${duplicatePriceIds.join(', ')}], duplicate product IDs [${duplicateProductIds.join(', ')}], orphan price product IDs [${orphanPriceProductIds.join(', ')}], missing core fields [${productsMissingCoreFields.map(row => row.id).join(', ')}]`);
+if (duplicatePriceIds.length || duplicateProductIds.length || orphanPriceProductIds.length || productsMissingCoreFields.length || imageSourceMetadataGaps.length) {
+  throw new Error(`Catalog integrity failure: duplicate price IDs [${duplicatePriceIds.join(', ')}], duplicate product IDs [${duplicateProductIds.join(', ')}], orphan price product IDs [${orphanPriceProductIds.join(', ')}], missing core fields [${productsMissingCoreFields.map(row => row.id).join(', ')}], image-source metadata gaps [${imageSourceMetadataGaps.map(row => row.id).join(', ')}]`);
 }

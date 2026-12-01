@@ -1,6 +1,6 @@
 # سجل إثبات صور المنتجات — 1 ديسمبر 2026
 
-تمت إضافة/تصحيح صور 13 منتجاً في هذه الدفعة، بعد مطابقة اسم المنتج أو الموديل أو الباركود مع صفحة المصدر. الصور ليست مولدة وليست صوراً عامة.
+تم تصحيح/إضافة صور 23 منتجاً قائماً في هذه الدفعة بعد مطابقة اسم المنتج أو الموديل أو الباركود مع صفحة المصدر. كما أضيفت 16 بطاقة جديدة (cs-091 إلى cs-106) ولكل منها صورة ومصدر الصورة وتاريخ التحقق. الصور ليست مولدة وليست صوراً عامة.
 
 | المنتج | الموديل/المرجع | صفحة المصدر | صورة المنتج |
 |---|---|---|---|
@@ -17,7 +17,17 @@
 | Rosa طقم عشاء 30 قطعة | D-248395 / ROSA-248395 | https://cairosales.com/ar/cookware-tableware/rosa-dinner-set-30-pieces-porcelain-248395.html | https://cairosales.com/111993-large_default/rosa-dinner-set-30-pieces-porcelain-248395.jpg |
 | Evelin طبق كيك خشبي مع غطاء | E-14794 | https://cairosales.com/en/cookware-tableware/evelin-round-wooden-cake-plate-with-acrylic-cover-e-14794.html | https://cairosales.com/109439-home_default/evelin-round-wooden-cake-plate-with-acrylic-cover-e-14794.jpg |
 | Alma مقلاة حديد زهر 15 سم | 6224003222045 | https://cairosales.com/en/cookware-tableware/alma-cast-iron-skillet-size-15-cm-6224003222045.html | https://cairosales.com/113670-home_default/alma-cast-iron-skillet-size-15-cm-6224003222045.jpg |
+| Nuvira Pro قدر جرانيت 20 سم | NUVIRA-6223013812406 | https://cairosales.com/en/cookware-tableware/novira-pro-non-stick-granite-cooking-pot-20-cm-candy-rose-6223013812406.html | https://cairosales.com/142941-large_default/novira-pro-non-stick-granite-cooking-pot-20-cm-candy-rose-6223013812406.jpg |
+| Saflon طقم جرانيت 12 قطعة | 8697450170920 | https://cairosales.com/en/cookware-tableware/saflon-granite-cookware-set-12-pcs-grey-8697450170920.html | https://cairosales.com/138004-large_default/saflon-granite-cookware-set-12-pcs-grey-8697450170920.jpg |
+| Aboud حلة استانلس 38 سم | 6223005010117 | https://cairosales.com/en/cookware-tableware/aboud-stainless-steel-pot-size-38cm-6223005010117.html | https://cairosales.com/132127-home_default/aboud-stainless-steel-pot-size-38cm-6223005010117.jpg |
+| Neoflam Springform 24 سم | 6901649163245 | https://cairosales.com/en/cookware-tableware/neoflam-springform-pan-24cm-6901649163245.html | https://cairosales.com/111215-cart_default/neoflam-springform-pan-24cm-6901649163245.jpg |
+| Saflon Powerline S-6649 | S-6649 | https://cairosales.com/en/cookware-tableware/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.html | https://cairosales.com/54496-large_default/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.jpg |
+| Saflon Crepe S-3396 | S-3396 | https://cairosales.com/en/cookware-tableware/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.html | https://cairosales.com/54284-large_default/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.jpg |
+| Top Chef صينية 35 سم | T-6223008052930 | https://cairosales.com/en/cookware-tableware/top-chef-granit-oblong-tray-size-35-grey-6223008052930.html | https://cairosales.com/120279-large_default/top-chef-granit-oblong-tray-size-35-grey-6223008052930.jpg |
+| Cookin Aboud جريل 28 سم | 6223011170331 | https://cairosales.com/en/cookware-tableware/cookin-aboud-granite-grill-bio-size-28-cm-black-6223011170331.html | https://cairosales.com/121766-large_default/cookin-aboud-granite-grill-bio-size-28-cm-black-6223011170331.jpg |
+| Mienta HB111938A | HB111938A | https://www.carrefouregypt.com/mafegy/en/blender/mienta-hand-blender-hb111938a-450w/p/674730 | https://cdn.mafrservices.com/pim-content/EGY/media/product/674730/1774875600/674730_main.jpg?im=Resize=400 |
+| Panasonic PBUM15043-EX | PBUM15043-EX | https://elghazawy.com/ar/product/38074270232144/Panasonic+Candle+LED+Allows+Lamp%2C+4+Watt%2C+Yellow+Light%2C+PBUM15043-EX | https://elghazawy.b-cdn.net/95283/1.webp |
 
 ## نتيجة فحص الكتالوج
 
-في لقطة الفرع الحالية، جميع المنتجات الـ81 لها `imageUrl`، ولا توجد صور مفقودة. لكل صورة جديدة حُفظ `imageSourceUrl` و`imageVerifiedDate`. لا يعني ذلك أن اختبار العرض البصري على نسخة Base44 المنشورة قد تم؛ ذلك ينتظر الدمج والنشر واختبار الموقع.
+في لقطة الفرع الحالية، جميع 106 منتجات Cairo Sales لها `imageUrl`. بقيت صورتان مفقودتان في السجلات التأسيسية AUX وBosch لعدم حسم النسخة الفنية. تم تصحيح مصدر الصورة وتاريخ التحقق لـ23 صورة قائمة، وإضافة 16 بطاقة جديدة لها `imageUrl` و`imageSourceUrl` و`imageVerifiedDate`. كما تم حفظ مصدر وتاريخ صورة Samsung prod-2 مع بقاء التحقق المحلي للموديل والضمان غير محسوم. لا يعني ذلك اختبار العرض البصري على نسخة Base44 المنشورة؛ ذلك ينتظر الدمج والنشر واختبار الموقع.
