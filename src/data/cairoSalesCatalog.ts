@@ -4926,6 +4926,21 @@ export const cairoSalesPrices: PriceRecord[] = [
     "createdAt": "2026-12-01T00:00:00Z",
     "updatedAt": "2026-12-01T00:00:00Z"
   },
+
+  {
+    "id": "aura",
+    "name": "Aura",
+    "slug": "aura",
+    "country": "غير محدد",
+    "description": "Distinct directory name from AURA AC; no direct official source verified for Aura as a separate brand during this pass. No identity merge inferred.",
+    "technology": "غير محدد",
+    "categories": ["Appliances"],
+    "officialUrl": "",
+    "logo": "",
+    "sourceStatus": "Monitoring",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
 export const cairoSalesCookwareProducts: Product[] = [
   {
     "id": "cs-066",
