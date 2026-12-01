@@ -8,16 +8,16 @@ export const cairoSalesBrands: Brand[] = [
     "name": "OKKA",
     "slug": "okka",
     "country": "تركيا",
-    "description": "ماركة مدرجة ضمن قائمة Cairo Sales المقدمة؛ بيانات الماركة تحتاج مراجعة مستقلة.",
+    "description": "Arzum OKKA is a Turkish coffee-machine product line developed by Arzum; Arzum's official corporate history identifies OKKA as its own product brand. Local Egypt warranty and service are separate from this manufacturer reference.",
     "technology": "غير محدد",
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "https://www.okka.com.tr",
+    "officialUrl": "https://www.arzum.com.tr/en",
     "logo": "",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "tornado",
@@ -46,10 +46,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.beko.com",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "logo": "https://www.beko.com/content/dam/bekoglobal/hq/beko-brands/Beko_logo_white.png",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "toshiba",
@@ -62,10 +62,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.toshiba-lifestyle.com",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "logo": "https://web-res.midea.com/content/dam/toshiba-aem/system/Toshiba-logo-2x.png/jcr:content/renditions/Toshiba-logo-2x.webp",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "mienta",
@@ -81,7 +81,7 @@ export const cairoSalesBrands: Brand[] = [
     "logo": "",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "korkmaz",
@@ -94,10 +94,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.korkmazstore.com.tr",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "logo": "https://www.korkmazstore.com.tr/Data/EditorFiles/korkmaz-logo.svg",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "zahran",
@@ -109,27 +109,27 @@ export const cairoSalesBrands: Brand[] = [
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "officialUrl": "https://zahranstores.com/en",
+    "logo": "https://cdn.supercommerce.io/zahran/uploads/logo-1697295897.png",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "rosa",
     "name": "Rosa",
     "slug": "rosa",
     "country": "غير محدد",
-    "description": "ماركة مدرجة ضمن قائمة Cairo Sales المقدمة؛ بيانات الماركة تحتاج مراجعة مستقلة.",
+    "description": "Rosa porcelain products are listed by Fathy Mahmoud, an Egyptian porcelain manufacturer and retailer; the Rosa collection page is a product source, not proof that the Rosa trademark owner is identical to the retailer.",
     "technology": "غير محدد",
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
+    "officialUrl": "https://fathymahmoud.com/product-category/hotels-restaurants/rosa-ellipse/",
     "logo": "",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "magefesa",
@@ -142,10 +142,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://magefesa.com",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "logo": "https://magefesa.com/wp-content/uploads/2021/02/logotipo-juguetes-magefesa-1.png",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "tefal",
@@ -200,16 +200,16 @@ export const cairoSalesBrands: Brand[] = [
     "name": "Alma",
     "slug": "alma",
     "country": "غير محدد",
-    "description": "ماركة مدرجة ضمن قائمة Cairo Sales المقدمة؛ بيانات الماركة تحتاج مراجعة مستقلة.",
+    "description": "Alma Cookware's official site identifies an Egyptian cookware company with cast-iron and stainless-steel product lines; the exact product SKU and warranty still require per-item verification.",
     "technology": "غير محدد",
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
+    "officialUrl": "https://alma-cookware.com/",
     "logo": "",
-    "sourceStatus": "Monitoring",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "sony",
@@ -222,10 +222,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.sony.com",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "logo": "https://www.sony.com/en/template/2023/img/logo.svg",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "jbl",
@@ -238,10 +238,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.jbl.com",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "logo": "https://www.jbl.com/on/demandware.static/-/Library-Sites-SharedLibrary-JB/default/dwccb555cf/images/jbl-logo.svg",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "weber",
@@ -254,10 +254,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.weber.com",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "logo": "https://amer.weber.com/cdn/shop/files/weber-logo.svg?format=webp&v=1776363158&width=600",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "wood-more",
@@ -269,11 +269,11 @@ export const cairoSalesBrands: Brand[] = [
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "officialUrl": "https://woodandmoreeg.com/",
+    "logo": "https://woodandmoreeg.com/cdn/shop/files/logo-table-02-scaled_22d2dad9-fd35-4d7a-a3ea-c486cbd2be55.webp?v=1771271783&width=440",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "prima-nova",
@@ -285,11 +285,11 @@ export const cairoSalesBrands: Brand[] = [
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "officialUrl": "https://www.primanova.com.tr/",
+    "logo": "https://www.primanova.com.tr/theme/v5-primanova/assets/banners/logo.png",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "metaltex",
@@ -302,10 +302,10 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.metaltex.com",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "logo": "https://www.metaltex.com/wp-content/uploads/2021/10/METALTEX_Marchio-res3.png",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "sonifer",
@@ -317,11 +317,11 @@ export const cairoSalesBrands: Brand[] = [
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "officialUrl": "https://sonifer.com/",
+    "logo": "https://sonifer.com/wp-content/uploads/2024/07/logo.png",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-01T00:00:00Z"
   },
   {
     "id": "panasonic",
@@ -334,11 +334,227 @@ export const cairoSalesBrands: Brand[] = [
       "Appliances"
     ],
     "officialUrl": "https://www.panasonic.com",
+    "logo": "https://www.panasonic.com/content/dam/panasonic/jp/ja/common/panasonic-plogo.svg",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-11-15T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "home",
+    "name": "Home",
+    "slug": "home",
+    "country": "غير محدد",
+    "description": "علامة واردة في سجل المنتج Home JR2201. لم يُعثر في مصادر هذه الدورة على موقع رسمي مستقل للعلامة؛ صفحة المنتج لدى البائع لا تثبت هوية المصنع أو بلد المنشأ.",
+    "technology": "أجهزة منزلية صغيرة — وفق سجل المنتج",
+    "categories": ["Appliances", "Kitchen"],
+    "officialUrl": "",
     "logo": "",
     "sourceStatus": "Monitoring",
-    "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
-  }
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "nuvira",
+    "name": "Nuvira",
+    "slug": "nuvira",
+    "country": "مصر",
+    "description": "موقع Nuvira Egypt يعرّف العلامة كأواني طهي مصرية ويعرض مجموعات جرانيت ومنتجات وأدوات مطبخ. وجود صفحة العلامة موثق؛ لا يعني ذلك مطابقة كل SKU في الكتالوج.",
+    "technology": "أواني طهي جرانيت",
+    "categories": ["Cookware", "Kitchen"],
+    "officialUrl": "https://nuvira-eg.com/",
+    "logo": "https://nuvira-eg.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo.2bs6dcsw3v02x.png&w=360&q=80",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "saflon",
+    "name": "Saflon",
+    "slug": "saflon",
+    "country": "غير محدد",
+    "description": "اسم العلامة كما ورد في كتالوج Cairo Sales. يوجد سجل منشور لدى جهاز تنمية التجارة الداخلية لعلامة SEVLUN/سفلون في الفئة 21 لأواني الطهي؛ لا يُفترض أن هذا يثبت التطابق القانوني مع كل كتابة Saflon أو بلد المنشأ. يلزم استكمال مطابقة الهوية قبل رفع الحالة.",
+    "technology": "أواني طهي — وفق سجلات المنتجات",
+    "categories": ["Cookware", "Kitchen"],
+    "officialUrl": "https://www.saflon.com/",
+    "logo": "https://www.saflon.com/images/logo.png?ver=2.1",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "aboud",
+    "name": "Aboud",
+    "slug": "aboud",
+    "country": "مصر",
+    "description": "متجر Cookin Aboud يعرّف نشاطه في أواني الطهي ويعرض بيانات اتصال وعنواناً صناعياً بمدينة العاشر من رمضان. صفحة المتجر مصدر أولي للمنتجات المعروضة، لكنها لا تكفي وحدها لإثبات كيان المصنع القانوني.",
+    "technology": "أواني طهي",
+    "categories": ["Cookware", "Kitchen"],
+    "officialUrl": "https://shop-aboud.com/",
+    "logo": "https://shop-aboud.com/wp-content/uploads/2021/09/logo.png",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "neoflam",
+    "name": "Neoflam",
+    "slug": "neoflam",
+    "country": "غير محدد",
+    "description": "موقع Neoflam Egypt يعرض أواني الطهي وأدوات المطبخ والتخزين والخبز. مصدر العلامة محلي موثق؛ بلد المنشأ لكل صنف يجب أن يُطابق من صفحة المنتج أو العبوة.",
+    "technology": "أواني طهي ومواد تخزين وأدوات مطبخ",
+    "categories": ["Cookware", "Kitchen"],
+    "officialUrl": "https://neoflamegypt.com/",
+    "logo": "https://neoflamegypt.com/wp-content/uploads/2026/10/neoflam_logo_white.png",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "top-chef",
+    "name": "Top Chef",
+    "slug": "top-chef",
+    "country": "مصر",
+    "description": "صفحة Top Chef الرسمية ضمن مجموعة الزنوكي تعرّفها كعلامة أواني طهي مصرية تأسست عام 2020 وتعرض مجموعات Round Line وSquare Line. لا تُستنتج مطابقة الباركود من اسم العلامة فقط.",
+    "technology": "أواني طهي غير لاصقة",
+    "categories": ["Cookware", "Kitchen"],
+    "officialUrl": "https://elzenouki.com/ez-topchef/",
+    "logo": "https://topchef-eg.com/images/thumbs/0000102_logo.png",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "cookin",
+    "name": "Cookin Aboud",
+    "slug": "cookin-aboud",
+    "country": "مصر",
+    "description": "متجر Cookin Aboud الرسمي يعرض مجموعات Dark Stone وDiamond وEarth Stone وSolid Stone وأدوات طهي مفردة. كما يظهر اسم Cookin Aboud في نشرة علامة تجارية حكومية؛ تظل مطابقة السجل القانوني الكامل بحاجة مراجعة.",
+    "technology": "أواني طهي جرانيت وغير لاصقة",
+    "categories": ["Cookware", "Kitchen"],
+    "officialUrl": "https://shop-aboud.com/",
+    "logo": "https://shop-aboud.com/wp-content/uploads/2021/09/logo.png",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "fresh",
+    "name": "Fresh",
+    "slug": "fresh",
+    "country": "مصر",
+    "description": "موقع Fresh الرسمي يعرّف FRESH ELECTRIC FOR HOME APPLIANCES COMPANY S.A.E ويذكر تأسيسها في مصر عام 1987 ومصانع ومراكز خدمة في مصر. توثيق العلامة لا يرفع حالة المنتجات تلقائياً.",
+    "technology": "أجهزة منزلية وكهربائية",
+    "categories": ["Appliances", "Kitchen", "Home"],
+    "officialUrl": "https://fresh.com.eg/en/about",
+    "logo": "https://fresh.com.eg/img/logo.svg",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "braun",
+    "name": "Braun",
+    "slug": "braun",
+    "country": "ألمانيا",
+    "description": "موقع Braun Household Egypt يعرض فئات تحضير الطعام والطهي ومنها الخلاطات اليدوية والمحضرات والقلايات الهوائية. رابط المنطقة المصرية موثق؛ بلد منشأ كل موديل وضمانه يحتاجان تحققاً منفصلاً.",
+    "technology": "أجهزة منزلية صغيرة وتحضير الطعام",
+    "categories": ["Appliances", "Kitchen"],
+    "officialUrl": "https://www.braunhousehold.com/en-eg",
+    "logo": "https://dam.delonghi.com/600x600/assets/201985",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "briva",
+    "name": "BRIVA",
+    "slug": "briva",
+    "country": "غير محدد",
+    "description": "BRIVA manufacturer's official website lists household espresso machines and grinders. The Egyptian service and warranty are handled separately by the local agent; this manufacturer link does not verify local warranty.",
+    "technology": "أجهزة القهوة والمطبخ",
+    "categories": ["Appliances", "Kitchen"],
+    "officialUrl": "https://briva-haus.de/en/products/",
+    "logo": "",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "lg",
+    "name": "LG",
+    "slug": "lg",
+    "country": "كوريا الجنوبية",
+    "description": "موقع LG Egypt الرسمي يعرض التلفزيونات والأجهزة المنزلية والتكييف وأجهزة الطهي، كما يدرج دعم المنتجات والضمان المحلي. يجب مطابقة بلد منشأ وضمان كل موديل بشكل مستقل.",
+    "technology": "إلكترونيات وأجهزة منزلية",
+    "categories": ["TV", "Audio", "Appliances", "Kitchen", "AC"],
+    "officialUrl": "https://www.lg.com/EG_EN/",
+    "logo": "https://www.lg.com/content/dam/lge/common/logo/logo-lg-100-44.svg",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "samsung",
+    "name": "Samsung",
+    "slug": "samsung",
+    "country": "كوريا الجنوبية",
+    "description": "موقع Samsung Egypt الرسمي يعرض التلفزيونات والأجهزة المنزلية والصوتيات والأجهزة المحمولة وخدمات الدعم والضمان المحلية. لا تُستنتج مطابقة أو بلد منشأ كل موديل من سجل العلامة.",
+    "technology": "إلكترونيات وأجهزة منزلية",
+    "categories": ["TV", "Audio", "Appliances", "Kitchen", "Mobile"],
+    "officialUrl": "https://www.samsung.com/eg/",
+    "logo": "https://resources.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/app_ico.png",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "bosch",
+    "name": "Bosch",
+    "slug": "bosch",
+    "country": "ألمانيا",
+    "description": "موقع Bosch Home Appliances Egypt الرسمي يعرض الأجهزة المنزلية والطهي والخبز وإعداد الطعام والقلايات الهوائية، مع متجر وخدمة محلية ومركز اتصال. بلد منشأ كل موديل وضمانه يحتاجان مطابقة منفصلة.",
+    "technology": "أجهزة منزلية وأجهزة مطبخ",
+    "categories": ["Appliances", "Kitchen", "Cookware"],
+    "officialUrl": "https://www.bosch-home.com/eg/en",
+    "logo": "https://www.bosch-home.com/marketing-app/_next/static/media/bosch.777c3df3.svg",
+    "sourceStatus": "Documented",
+    "createdAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z"
+  },
+{
+  "id": "max-plast",
+  "name": "Max Plast",
+  "slug": "max-plast",
+  "country": "مصر",
+  "description": "علامة Al Rabeh Plastic Industries Company؛ تذكر صفحة الشركة الرسمية أنها تأسست عام 1970 وتنتج المنتجات البلاستيكية المنزلية وحلول تخزين المطبخ.",
+  "technology": "منتجات بلاستيكية منزلية وتخزين المطبخ",
+  "categories": [
+    "Kitchen",
+    "Home"
+  ],
+  "officialUrl": "https://www.max-plast.com/",
+  "logo": "https://www.max-plast.com/cdn/shop/files/logo_640.png?v=1778444150",
+  "sourceStatus": "Documented",
+  "createdAt": "2026-12-01T00:00:00Z",
+  "updatedAt": "2026-12-01T00:00:00Z"
+},
+{
+  "id": "mark-plast",
+  "name": "MarkPlast",
+  "slug": "markplast",
+  "country": "مصر",
+  "description": "شركة تصنيع منتجات بلاستيكية منزلية وكهربائية وألعاب؛ يذكر موقعها الرسمي تأسيسها عام 1991 ومقرها المنطقة الصناعية الثانية بمدينة برج العرب، الإسكندرية.",
+  "technology": "منتجات بلاستيكية منزلية وأدوات مطبخ وتنظيم",
+  "categories": [
+    "Kitchen",
+    "Home"
+  ],
+  "officialUrl": "https://markplastegy.com/",
+  "logo": "https://markplastegy.com/cdn/shop/files/Markplast_logo_2.png?v=1712659010&width=600",
+  "sourceStatus": "Documented",
+  "createdAt": "2026-12-01T00:00:00Z",
+  "updatedAt": "2026-12-01T00:00:00Z"
+}
 ];
 export const cairoSalesProducts: Product[] = [
   {
@@ -689,9 +905,10 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": "",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/ro/qe83s85haexxh/gallery/ro-oled-s85h-qe83s85haexxh-552048057?$1164_776_PNG$",
     "imageCandidateUrl": "https://images.samsung.com/is/image/samsung/p6pim/sa/qa83s85haexsa/gallery/sa-oled-s85h-qa83s85haexsa-553190333?%241164_776_PNG%24=",
-    "imageSourceUrl": "https://www.samsung.com/sa/tvs/oled-tv/s85h-83-inch-4k-smart-tv-qa83s85haexsa/",
+    "imageSourceUrl": "https://www.samsung.com/ro/tvs/oled-tv/s85h-83-inch-4k-smart-tv-qe83s85haexxh/",
+    "imageVerifiedDate": "2026-12-01",
     "officialProductUrl": "https://www.samsung.com/ro/tvs/oled-tv/s85h-83-inch-4k-smart-tv-qe83s85haexxh/",
   },
   {
@@ -762,9 +979,10 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-15",
-    "imageUrl": "",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/eg/ua98u9000huxeg/gallery/eg-uhd-u9000h-ua98u9000huxeg-555173302?$1164_776_PNG$",
     "imageCandidateUrl": "https://hnsgsfp.imgix.net/9/images/detailed/170/Samsung_Crystal_UHD_U9000H_4K_AI_2026_Smart_TV_-_Black_03.JPG?auto=format%2Ccompress&bg=0FFF&fit=fill&h=901&w=1536",
-    "imageSourceUrl": "https://www.harveynorman.com.my/tv-and-audio/tvs-en-2/tvs-en-3/samsung-98-inch-crystal-uhd-u9000h-4k-ai-2026-smart-tv-black-ua98u9000h.html"
+    "imageSourceUrl": "https://www.samsung.com/eg/tvs/uhd-4k-tv/u9000h-98-inch-crystal-uhd-4k-smart-tv-ua98u9000huxeg/",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-018",
@@ -868,7 +1086,9 @@ export const cairoSalesProducts: Product[] = [
   "published": true,
   "createdAt": "2026-11-15",
   "updatedAt": "2026-11-20",
-  "imageUrl": "",
+  "imageUrl": "https://arzumegypt.com/wp-content/uploads/2025/07/7.jpg",
+    "imageSourceUrl": "https://arzumegypt.com/product/arzum-okka-rich-pro-2/",
+    "imageVerifiedDate": "2026-12-01",
   "sourceCandidateUrl": "https://arzumegypt.com/ar/product/arzum-okka-turkish-coffee-machine-2/"
 },
   {
@@ -1180,16 +1400,18 @@ export const cairoSalesProducts: Product[] = [
     "categoryId": "cookware",
     "model": "D-248395",
     "sku": "D-248395",
-    "description": "طقم عشاء Rosa من البورسلين 30 قطعة؛ صفحة CBH Stores تعرض مجموعة Rosa من 30 قطعة باسم Decala 18578 ورقم SKU 1011142200005. كود D-248395 في قائمة Cairo Sales غير ظاهر في المصدر، لذلك الرابط مرجع لنفس الفئة والعدد وليس مطابقة SKU مؤكدة.",
-    "specifications": {"النوع": "Porcelain Dinner Set","عدد القطع": "30","المكونات": "6 أطباق كبيرة + 6 أطباق صغيرة + 6 أطباق متوسطة + 6 أطباق صغيرة/أوعية + 6 مجات وفق صفحة البائع","الموديل في سجل القائمة": "D-248395","الموديل في صفحة CBH": "Decala 18578","SKU البائع": "1011142200005","قيد المطابقة": "رمز D-248395 غير ظاهر في المصدر"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://www.cbhstores.com/en/product/30-piece-rosa-porcelain-dinner-set",
-    "sourceType": "Unverified Market",
-    "verificationStatus": "Unverified",
+    "description": "طقم عشاء Rosa من البورسلين 30 قطعة، رقم سجل القائمة D-248395. صفحة Cairo Sales تطابق الاسم والمرجع وتذكر الموديل ROSA-248395، ويتكون من 6 أطباق كبيرة و6 أطباق متوسطة و6 بولات شوربة و6 أطباق غويطة و6 مجات، وهو مناسب لغسالة الأطباق والميكروويف وفق وصف الصفحة.",
+    "specifications": {"النوع":"Porcelain Dinner Set","عدد القطع":"30","الموديل في سجل القائمة":"D-248395","الموديل لدى Cairo Sales":"ROSA-248395","المكونات":"6 أطباق كبيرة + 6 أطباق متوسطة + 6 بولات شوربة + 6 أطباق غويطة + 6 مجات","العناية":"مناسب لغسالة الأطباق والميكروويف وفق صفحة المصدر"},
+    "availability": "صفحة Cairo Sales تعرض طلب إشعار عند التوفر وقت التحقق 1 ديسمبر 2026؛ لا يعرض كمتاح حاليًا.",
+    "sourceUrl": "https://cairosales.com/ar/cookware-tableware/rosa-dinner-set-30-pieces-porcelain-248395.html",
+    "sourceType": "Trusted Market",
+    "verificationStatus": "Partially Verified",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cairosales.com/111993-large_default/rosa-dinner-set-30-pieces-porcelain-248395.jpg",
+    "imageSourceUrl": "https://cairosales.com/ar/cookware-tableware/rosa-dinner-set-30-pieces-porcelain-248395.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-033",
@@ -1281,14 +1503,16 @@ export const cairoSalesProducts: Product[] = [
     "sku": "T-4300001043",
     "description": "طقم Tefal Tempo Flame دائري قطعتين بمقاسي 26 و30 سم؛ صفحة بائع مصري تعرض رقم الموديل 4300001043. السعر والتوفر الحاليان يحتاجان إعادة تحقق مباشرة قبل الاعتماد.",
     "specifications": {"السعر الأصلي بالقائمة":"1,590 EGP","الصنف":"طقم صواني فرن دائرية","القطع":"2","المقاسات":"26 و30 سم","الخامة/الطلاء":"Titanium Non-Stick","رقم الموديل لدى البائع":"4300001043"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
+    "availability": "صفحة Ehab Center المطابقة للموديل T-4300001043 تعرض Sold Out وقت الرصد 1 ديسمبر 2026؛ هذه حالة بائع واحد ولا تثبت توفره لدى موردين آخرين.",
     "sourceUrl": "https://ehabcenter.com/product/tefal-tempo-flame-round-oven-tray-set-size-2630-red-4300001043/",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
-    "imageUrl": "",
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://ehabcenter.com/wp-content/uploads/2023/05/Tefal-Tempo-Flame-Round-Oven-Tray-Set-Size-2630-Red-4300001043-1-600x600.jpg",
+  "imageSourceUrl": "https://ehabcenter.com/product/tefal-tempo-flame-round-oven-tray-set-size-2630-red-4300001043/",
+  "imageVerifiedDate": "2026-12-01",
     "imageCandidateUrl": "https://i.ebayimg.com/images/g/05kAAOSwiFlmT11w/s-l1200.jpg"
   },
   {
@@ -1305,14 +1529,16 @@ export const cairoSalesProducts: Product[] = [
       "السعر الأصلي بالقائمة": "999 EGP"
     },
     "sourceCandidateUrl": "https://www.carrefouregypt.com/mafegy/en/oven-tray/neoflam-cake-pan-springform-28-cm/p/509110",
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
+    "availability": "صفحة Carrefour Egypt المطابقة للموديل N-86901649163283 تعرض Out of stock وقت الرصد 1 ديسمبر 2026؛ هذه حالة بائع واحد ولا تثبت توفره لدى موردين آخرين.",
     "sourceUrl": "https://www.carrefouregypt.com/mafegy/en/oven-tray/neoflam-cake-pan-springform-28-cm/p/509110",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-18",
-    "imageUrl": ""
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://cdn.mafrservices.com/sys-master-root/h5e/h70/13216010141726/509110_main.jpg?im=Resize=376",
+  "imageSourceUrl": "https://www.carrefouregypt.com/mafegy/en/oven-tray/neoflam-cake-pan-springform-28-cm/p/509110",
+  "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-038",
@@ -1328,14 +1554,16 @@ export const cairoSalesProducts: Product[] = [
       "السعر الأصلي بالقائمة": "918 EGP"
     },
     "sourceCandidateUrl": "https://www.jumia.com.eg/slp/cake-stand-wooden",
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "",
+    "availability": "صفحة Cairo Sales المطابقة للموديل E-14794 تعرض Warning: Last items in stock وقت الرصد 1 ديسمبر 2026؛ المخزون محدود وقابل للتغير.",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/evelin-round-wooden-cake-plate-with-acrylic-cover-e-14794.html",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://cairosales.com/109439-home_default/evelin-round-wooden-cake-plate-with-acrylic-cover-e-14794.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/evelin-round-wooden-cake-plate-with-acrylic-cover-e-14794.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-039",
@@ -1348,14 +1576,16 @@ export const cairoSalesProducts: Product[] = [
     "sku": "L-6224003222045",
     "description": "مقلاة Alma من الحديد الزهر مقاس 15 سم؛ صفحة متجر Cairo Sales على Qarenly تعرض الاسم والباركود 6224003222045، وتعرض 639 جنيه ومتاحة وقت الفحص. السعر والتوفر المعروضان لم يُعتمدا كسعر حالي للكتالوج، ويحتاجان تأكيداً من البائع المباشر.",
     "specifications": {"السعر الأصلي بالقائمة":"710 EGP — غير معتمد","العلامة":"Alma","النوع":"Cast Iron Skillet","المقاس":"15 سم","EAN-13":"6224003222045","سعر المصدر الظاهر":"639 EGP — غير معتمد","حالة المصدر":"متوفر على صفحة Cairo Sales وقت الفحص"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://qarenly.com/ar/store/cairosales",
+    "availability": "صفحة Cairo Sales المطابقة للباركود 6224003222045 تعرض Warning: Last items in stock وقت الرصد 1 ديسمبر 2026؛ المخزون محدود وقابل للتغير.",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/alma-cast-iron-skillet-size-15-cm-6224003222045.html",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://cairosales.com/113670-home_default/alma-cast-iron-skillet-size-15-cm-6224003222045.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/alma-cast-iron-skillet-size-15-cm-6224003222045.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-040",
@@ -1795,7 +2025,9 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://woodandmoreeg.com/cdn/shop/files/Ric_Chair.png?v=1794303827&width=1445",
+    "imageSourceUrl": "https://woodandmoreeg.com/products/ric-chair",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-059",
@@ -1815,7 +2047,9 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://www.tmall.com.tr/idea/ip/12/myassets/products/940/dikdortgen-celik-cop-kovasi-40-litre-inox-m-e92-30-06-30286.jpeg?revision=1774948885",
+  "imageSourceUrl": "https://www.tmall.com.tr/urun/dikdortgen-celik-cop-kovasi-40-litre-inox-m-e92-30-06-14970",
+  "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-060",
@@ -1835,7 +2069,9 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://cdn.myikas.com/images/76e271c6-a28e-4589-a7fd-b8183212a35f/b3d07581-a638-4096-9c2e-4606e95b2d4c/3840/pslnmzszgc5-urun-sahneleme.webp",
+  "imageSourceUrl": "https://akayev.com.tr/primanova-paslanmaz-celik-bombe-kapakli-cop-kovasi-40-litre-inox",
+  "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-061",
@@ -1855,7 +2091,9 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "imageUrl": "https://app.metaltex.com/img/405825003_CL-1.png",
+  "imageSourceUrl": "https://app.metaltex.com/INT-en/products/405825003/related",
+  "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-062",
@@ -1898,7 +2136,9 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-26",
-    "imageUrl": ""
+    "imageUrl": "https://elghazawy.b-cdn.net/95282/5ad08989-f932-42e3-bd78-aad0cbae541e_555.jpg",
+  "imageSourceUrl": "https://elghazawy.com/ar/product/38074270232146/Panasonic%2BCandle%2BLED%2BAllows%2BLamp%2C%2B4%2BWatt%2C%2BWhite%2BLight%2C%2BPBUM15047-EX",
+  "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-064",
@@ -1944,6 +2184,493 @@ export const cairoSalesProducts: Product[] = [
     "imageUrl": "https://radiotalaat.com/media/catalog/product/cache/443536d826163ab0a24e7b4f10768263/2/7/279_qiv99ku0d0a1mkmx.jpg",
     "imageSourceUrl": "https://radiotalaat.com/ar/panasonic-led-bulb-5-w-e27-warm-white-3000k-pbum08053-ex-17059.html",
     "imageVerifiedDate": "2026-11-18"
+  },
+{
+  "id": "cs-091",
+  "name": "قلاية هوائية فريش بتكنولوجيا التسخين بالبخار 7 لتر 1500 وات",
+  "slug": "cairo-sales-cs-091-fresh-faf-d1500gm",
+  "brandId": "fresh",
+  "manufacturerId": "fresh-manufacturer",
+  "categoryId": "air-fryers",
+  "model": "FAF-D1500GM",
+  "sku": "500018967",
+  "description": "قلاية Fresh FAF-D1500GM بقدرة 1500 وات وسعة 7 لتر. صفحة Fresh Egypt الرسمية تذكر تقنية إضافة البخار أثناء الطهي، شاشة رقمية تعمل باللمس، مؤقت 90 دقيقة، بلد المنشأ مصر وضمان سنة شامل.",
+  "specifications": {
+    "القدرة": "1500 وات",
+    "السعة": "7 لتر",
+    "التقنية": "تسخين بالهواء مع إضافة البخار",
+    "التحكم": "شاشة رقمية تعمل باللمس",
+    "المؤقت": "90 دقيقة مع إيقاف تلقائي",
+    "بلد المنشأ": "مصر",
+    "الضمان": "سنة ضمان مجاني شامل"
+  },
+  "warranty": "سنة ضمان مجاني شامل وفق صفحة Fresh Egypt الرسمية.",
+  "availability": "صفحة Fresh Egypt الرسمية تعرض المنتج مع خيارات الشراء؛ يجب تأكيد المخزون قبل قبول الطلب.",
+  "officialProductUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-steam-faf-d1500gm",
+  "sourceUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-steam-faf-d1500gm",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/a/i/air_fryer_steam_2_4_.jpeg",
+  "imageSourceUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-steam-faf-d1500gm",
+  "imageVerifiedDate": "2026-12-01"
+},
+{
+  "id": "cs-092",
+  "name": "قلاية فرن فريش 20 لتر 1500 وات FAF-D2400B",
+  "slug": "cairo-sales-cs-092-fresh-faf-d2400b",
+  "brandId": "fresh",
+  "manufacturerId": "fresh-manufacturer",
+  "categoryId": "air-fryers",
+  "model": "FAF-D2400B",
+  "sku": "500017936",
+  "description": "قلاية فرن Fresh بسعة 20 لتر وقدرة 1500 وات؛ صفحة Fresh Egypt الرسمية تسمي المنتج FAF-D2400B وتعرض ستة عناصر تسخين ومروحتين للتوزيع وشواية وإضاءة داخلية.",
+  "specifications": {
+    "القدرة": "1500 وات",
+    "السعة": "20 لتر",
+    "عناصر التسخين": "6",
+    "المراوح": "2 للتبريد وتوزيع الحرارة",
+    "التحكم الحراري": "60–200 درجة مئوية",
+    "المؤقت": "حتى 40 دقيقة مع إيقاف تلقائي",
+    "الوظائف": "قلي هوائي وشواية وبرامج طهي",
+    "الضمان": "سنة داخلي وسنة خارجي وفق تفاصيل الصفحة"
+  },
+  "warranty": "سنة ضمان داخلي وسنة ضمان خارجي وفق صفحة Fresh Egypt.",
+  "availability": "صفحة Fresh Egypt الرسمية تعرض المنتج وخيارات الشراء؛ يجب تأكيد المخزون قبل قبول الطلب.",
+  "officialProductUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-2-door-9-l-faf-d2400b-1",
+  "sourceUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-2-door-9-l-faf-d2400b-1",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/o/v/oven_air_fryer.jpg",
+  "imageSourceUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-2-door-9-l-faf-d2400b-1",
+  "imageVerifiedDate": "2026-12-01"
+},
+{
+  "id": "cs-093",
+  "name": "قلاية هوائية فريش ميكانيكال X-Large 7 لتر 1800 وات",
+  "slug": "cairo-sales-cs-093-fresh-faf-m1800",
+  "brandId": "fresh",
+  "manufacturerId": "fresh-manufacturer",
+  "categoryId": "air-fryers",
+  "model": "FAF-M1800",
+  "sku": "500018916",
+  "description": "قلاية Fresh الميكانيكية X-Large بقدرة 1800 وات وسعة 7 لتر. صفحة Fresh Egypt الرسمية تذكر ستة برامج طهي ومؤقت 90 دقيقة ومروحة لتوزيع الحرارة وبلد المنشأ مصر وضمان سنة شامل.",
+  "specifications": {
+    "القدرة": "1800 وات",
+    "السعة": "7 لتر",
+    "برامج الطهي": "6",
+    "المؤقت": "90 دقيقة مع إيقاف تلقائي",
+    "الوظائف": "قلي هوائي متعدد الاستخدامات",
+    "بلد المنشأ": "مصر",
+    "الضمان": "سنة ضمان مجاني شامل"
+  },
+  "warranty": "سنة ضمان مجاني شامل وفق صفحة Fresh Egypt الرسمية.",
+  "availability": "صفحة Fresh Egypt الرسمية تعرض المنتج وخيارات الشراء؛ يجب تأكيد المخزون قبل قبول الطلب.",
+  "officialProductUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-x-large-faf-m1800b",
+  "sourceUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-x-large-faf-m1800b",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/t/h/thumbnail_air-fryer-mech.jpg",
+  "imageSourceUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-x-large-faf-m1800b",
+  "imageVerifiedDate": "2026-12-01"
+},
+{
+  "id": "cs-094",
+  "name": "مجموعة أدوات مطبخ بلاستيكية Max Plast 4 قطع",
+  "slug": "cairo-sales-cs-094-max-plast-kitchen-utensils-4-pieces",
+  "brandId": "max-plast",
+  "manufacturerId": "max-plast-manufacturer",
+  "categoryId": "kitchen-tools",
+  "model": "Kitchen Utensils - 4 Pieces",
+  "sku": "0001-WHITE",
+  "description": "مجموعة أدوات مطبخ من Max Plast تتكون من 4 قطع. يذكر وصف الشركة أنها من بلاستيك آمن للطعام وخالٍ من BPA، وخفيفة ومتينة، مع أبعاد منشورة 10.5 × 7 × 31 سم. اللون الافتراضي في SKU هو الأبيض وتوجد خيارات ألوان أخرى على صفحة المنتج.",
+  "specifications": {
+    "عدد القطع": "4",
+    "الخامة": "بلاستيك آمن للطعام وخالٍ من BPA وفق وصف الشركة",
+    "الأبعاد المنشورة": "10.5 × 7 × 31 سم",
+    "الألوان": "أبيض وأسود ورمادي وألوان أخرى بحسب خيارات الصفحة"
+  },
+  "availability": "صفحة Max Plast تعرض حالة Sold Out وقت التحقق؛ لا يُعرض كمتاح للبيع حتى تحديث المخزون.",
+  "officialProductUrl": "https://www.max-plast.com/products/kitchen-utensils-4-pieces",
+  "sourceUrl": "https://www.max-plast.com/products/kitchen-utensils-4-pieces",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://www.max-plast.com/cdn/shop/files/29.jpg?v=1778318172&width=1946",
+  "imageSourceUrl": "https://www.max-plast.com/products/kitchen-utensils-4-pieces",
+  "imageVerifiedDate": "2026-12-01"
+},
+{
+  "id": "cs-095",
+  "name": "علبة تخزين متعددة الاستخدام Max Plast سعة 7 لتر",
+  "slug": "cairo-sales-cs-095-max-plast-multi-storage-box-7l",
+  "brandId": "max-plast",
+  "manufacturerId": "max-plast-manufacturer",
+  "categoryId": "plastics",
+  "model": "Multi Storage Box 7L",
+  "sku": "0066-MULTI-BEIGE",
+  "description": "صندوق تخزين بلاستيكي من Max Plast بسعة 7 لتر، مناسب لتخزين الحبوب والمواد الغذائية. تذكر صفحة الشركة أنه محكم الإغلاق وخالٍ من BPA وآمن للغسالة في الرف العلوي، مع أبعاد 25 × 18 × 24 سم.",
+  "specifications": {
+    "السعة": "7 لتر",
+    "الخامة": "بلاستيك عالي الجودة خالٍ من BPA وفق وصف الشركة",
+    "الإغلاق": "محكم للمساعدة في حفظ الطعام",
+    "التنظيف": "آمن للغسالة في الرف العلوي وفق وصف الشركة",
+    "الأبعاد": "25 × 18 × 24 سم",
+    "الألوان": "بيج وأسود ورمادي داكن وألوان أخرى بحسب الصفحة"
+  },
+  "availability": "صفحة Max Plast تعرض حالة Sold Out وقت التحقق؛ لا يُعرض كمتاح للبيع حتى تحديث المخزون.",
+  "officialProductUrl": "https://www.max-plast.com/products/multi-storage-box-7l",
+  "sourceUrl": "https://www.max-plast.com/products/multi-storage-box-7l",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://www.max-plast.com/cdn/shop/files/1038.jpg?v=1778318386&width=1946",
+  "imageSourceUrl": "https://www.max-plast.com/products/multi-storage-box-7l",
+  "imageVerifiedDate": "2026-12-01"
+},
+{
+  "id": "cs-096",
+  "name": "مطبقية بلاستيك MarkPlast Simple Dish Rack",
+  "slug": "cairo-sales-cs-096-markplast-simple-dish-rack",
+  "brandId": "mark-plast",
+  "manufacturerId": "mark-plast-manufacturer",
+  "categoryId": "kitchen-racks",
+  "model": "Simple Dish Rack",
+  "sku": "غير مذكور من الشركة",
+  "description": "مطبقية أطباق بلاستيكية من MarkPlast؛ تعرض صفحة المنتج الرسمية نسختين باللون الأسود والرمادي وتصفها بأنها موفرة للمساحة وخفيفة الوزن ومتينة. لم تنشر الصفحة أبعاداً أو رقم موديل مستقل.",
+  "specifications": {
+    "الخامة": "بلاستيك وفق اسم المنتج ووصف العلامة",
+    "الألوان": "أسود ورمادي",
+    "الخصائص": "موفرة للمساحة، خفيفة الوزن، متينة",
+    "الأبعاد": "غير منشورة في صفحة المصدر"
+  },
+  "availability": "صفحة MarkPlast تعرض اللونين Sold Out وقت التحقق؛ لا يُعرض كمتاح للبيع حتى تحديث المخزون.",
+  "officialProductUrl": "https://markplastegy.com/products/simple-dish-rack",
+  "sourceUrl": "https://markplastegy.com/products/simple-dish-rack",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://markplastegy.com/cdn/shop/files/simple_dish_rack.png?v=1785839702&width=1445",
+  "imageSourceUrl": "https://markplastegy.com/products/simple-dish-rack",
+  "imageVerifiedDate": "2026-12-01"
+},
+{
+  "id": "cs-097",
+  "name": "وعاء بلاستيك Pastel Bowl مقاس 23 سم من MarkPlast",
+  "slug": "cairo-sales-cs-097-markplast-pastel-bowl-23cm",
+  "brandId": "mark-plast",
+  "manufacturerId": "mark-plast-manufacturer",
+  "categoryId": "plastics",
+  "model": "Pastel Bowl 23cm",
+  "sku": "غير مذكور من الشركة",
+  "description": "وعاء بلاستيكي متعدد الاستخدامات من MarkPlast بقطر 23 سم. تذكر صفحة المنتج أنه سهل التنظيف وآمن للاستخدام في الميكروويف، وتعرض ألواناً متعددة.",
+  "specifications": {
+    "القطر": "23 سم",
+    "الخامة": "بلاستيك وفق صفحة المنتج وفئة أدوات المطبخ البلاستيكية لدى العلامة",
+    "الاستخدام": "متعدد الاستخدامات",
+    "التنظيف": "سهل التنظيف",
+    "الميكروويف": "آمن للاستخدام في الميكروويف وفق وصف الشركة",
+    "الألوان": "أزرق ووردي ونعناعي وأصفر ورمادي"
+  },
+  "availability": "صفحة MarkPlast تعرض خيارات الألوان Sold Out وقت التحقق؛ لا يُعرض كمتاح للبيع حتى تحديث المخزون.",
+  "officialProductUrl": "https://markplastegy.com/products/pastel-bowl-23cm",
+  "sourceUrl": "https://markplastegy.com/products/pastel-bowl-23cm",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://markplastegy.com/cdn/shop/files/plastic_bowl_popcorn.png?v=1793629988&width=1946",
+  "imageSourceUrl": "https://markplastegy.com/products/pastel-bowl-23cm",
+  "imageVerifiedDate": "2026-12-01"
+},
+{
+  "id": "cs-098",
+  "name": "مصفاة أرز وخضروات Max Plast",
+  "slug": "cairo-sales-cs-098-max-plast-rice-strainer",
+  "brandId": "max-plast",
+  "manufacturerId": "max-plast-manufacturer",
+  "categoryId": "kitchen-tools",
+  "model": "Rice Strainer",
+  "sku": "1699-WHITE",
+  "description": "مصفاة متعددة الاستخدام لغسل الأرز والفواكه والخضروات وتصفية الطعام. صفحة Max Plast الرسمية تذكر خامة بلاستيكية عالية الجودة وأبعاد 30.5 × 29 × 17 سم وبلد منشأ مصر.",
+  "specifications": {
+    "الخامة": "بلاستيك عالي الجودة",
+    "الاستخدام": "غسل الأرز والفواكه والخضروات وتصفية الطعام",
+    "الأبعاد": "30.5 × 29 × 17 سم",
+    "بلد المنشأ": "مصر",
+    "الألوان": "أبيض ورمادي وبيج وكريمي وألوان أخرى"
+  },
+  "availability": "صفحة Max Plast تعرض Sold Out وقت التحقق؛ يلزم تأكيد المخزون قبل البيع.",
+  "officialProductUrl": "https://www.max-plast.com/products/rice-strainer",
+  "sourceUrl": "https://www.max-plast.com/products/rice-strainer",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://www.max-plast.com/cdn/shop/files/58.jpg?v=1778318171&width=1946",
+  "imageSourceUrl": "https://www.max-plast.com/products/rice-strainer",
+  "imageVerifiedDate": "2026-12-01"
+},
+{
+  "id": "cs-099",
+  "name": "طقم علب طعام مستطيلة Max Plast ثلاث قطع",
+  "slug": "cairo-sales-cs-099-max-plast-rectangular-food-container-set-3",
+  "brandId": "max-plast",
+  "manufacturerId": "max-plast-manufacturer",
+  "categoryId": "plastics",
+  "model": "Rectangular Food Container Set of 3 PC",
+  "sku": "0360-DARKGRAY",
+  "description": "طقم علب طعام مستطيلة من Max Plast. صفحة الشركة تذكر بلاستيكاً غذائياً خالياً من BPA وأغطية محكمة، واستخداماً في الفريزر والميكروويف بعد إزالة الغطاء وغسالة الأطباق بالرف العلوي. يوجد تعارض داخل وصف المصدر بين عبارة طقم 3 قطع وذكر 5 أحجام؛ لذلك تم تسجيل المقاسات الثلاثة المنشورة مع إبقاء عدد القطع بحاجة لتأكيد.",
+  "specifications": {
+    "الخامة": "بلاستيك غذائي خالٍ من BPA وفق وصف الشركة",
+    "المقاسات المنشورة": "13.5 × 9 × 4 سم؛ 16.5 × 11 × 5 سم؛ 20.5 × 13.5 × 6 سم",
+    "الاستخدام": "تخزين الطعام وبقايا الوجبات",
+    "الميكروويف": "مناسب بعد إزالة الغطاء وفق وصف الشركة",
+    "غسالة الأطباق": "الرف العلوي فقط",
+    "ملاحظة المصدر": "العنوان يذكر 3 قطع والوصف يذكر أيضاً 5 أحجام؛ يلزم تأكيد العدد"
+  },
+  "availability": "صفحة Max Plast تعرض Sold Out وقت التحقق؛ يلزم تأكيد المخزون قبل البيع.",
+  "officialProductUrl": "https://www.max-plast.com/products/rectangular-food-container-set-of-3-pc",
+  "sourceUrl": "https://www.max-plast.com/products/rectangular-food-container-set-of-3-pc",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://www.max-plast.com/cdn/shop/files/004.jpg?v=1778318313&width=1946",
+  "imageSourceUrl": "https://www.max-plast.com/products/rectangular-food-container-set-of-3-pc",
+  "imageVerifiedDate": "2026-12-01"
+},
+{
+  "id": "cs-100",
+  "name": "مبشرة بلاستيك MarkPlast",
+  "slug": "cairo-sales-cs-100-markplast-plastic-grater",
+  "brandId": "mark-plast",
+  "manufacturerId": "mark-plast-manufacturer",
+  "categoryId": "kitchen-tools",
+  "model": "Plastic Grater",
+  "sku": "غير مذكور من الشركة",
+  "description": "مبشرة بلاستيكية من MarkPlast مخصصة للخضروات والجبن. صفحة المنتج تعرض ألواناً أخضر ووردي وبنفسجي وتصف المنتج بأنه آمن ومتين.",
+  "specifications": {
+    "الخامة": "بلاستيك وفق اسم المنتج وصفحة العلامة",
+    "الاستخدام": "الخضروات والجبن",
+    "الخصائص": "آمن ومتين وفق وصف المصدر",
+    "الألوان": "أخضر ووردي وبنفسجي"
+  },
+  "availability": "توجد إشارات متعارضة في صفحة MarkPlast بين Sold Out وOnly 18 left in stock؛ لا تعتمد حالة التوفر قبل تأكيدها من المتجر.",
+  "officialProductUrl": "https://markplastegy.com/products/plastic-grater",
+  "sourceUrl": "https://markplastegy.com/products/plastic-grater",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://markplastegy.com/cdn/shop/files/Plastic_Grater.png?v=1773066578&width=1445",
+  "imageSourceUrl": "https://markplastegy.com/products/plastic-grater",
+  "imageVerifiedDate": "2026-12-01"
+},
+{
+  "id": "cs-101",
+  "name": "طقم علب ثلاجة بلاستيك All Black Trend ثلاث قطع من MarkPlast",
+  "slug": "cairo-sales-cs-101-markplast-all-black-trend-fridge-containers",
+  "brandId": "mark-plast",
+  "manufacturerId": "mark-plast-manufacturer",
+  "categoryId": "plastics",
+  "model": "All Black Trend Fridge Containers Set of 3",
+  "sku": "غير مذكور من الشركة",
+  "description": "طقم ثلاث علب ثلاجة من MarkPlast للمساعدة في تنظيم الثلاجة. صفحة المنتج تذكر ثلاثة مقاسات وتصفها بأنها متينة وآمنة للاستخدام في الميكروويف.",
+  "specifications": {
+    "عدد القطع": "3",
+    "المقاس الكبير": "21 × 21 × 9 سم",
+    "المقاس المتوسط": "17.5 × 17.5 × 7.5 سم",
+    "المقاس الصغير": "14.5 × 14.5 × 6.5 سم",
+    "الخصائص": "تنظيم الثلاجة، متينة، آمنة للميكروويف وفق وصف الصفحة"
+  },
+  "availability": "توجد إشارات متعارضة في صفحة MarkPlast بين Sold Out وOnly 19 left in stock؛ لا تعتمد حالة التوفر قبل تأكيدها من المتجر.",
+  "officialProductUrl": "https://markplastegy.com/products/all-black-trend-storage-box",
+  "sourceUrl": "https://markplastegy.com/products/all-black-trend-storage-box",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://markplastegy.com/cdn/shop/files/Fridge_containers_d2404eb4-7d62-4fc3-8346-fe3cbb291a70.png?v=1774828329&width=1946",
+  "imageSourceUrl": "https://markplastegy.com/products/all-black-trend-storage-box",
+  "imageVerifiedDate": "2026-12-01"
+},
+{
+  "id": "cs-102",
+  "name": "طقم 6 علب توابل مع حامل من MarkPlast",
+  "slug": "cairo-sales-cs-102-markplast-six-piece-spice-containers-with-stand",
+  "brandId": "mark-plast",
+  "manufacturerId": "mark-plast-manufacturer",
+  "categoryId": "kitchen-racks",
+  "model": "6-Piece Spice Containers with Stand",
+  "sku": "غير مذكور من الشركة",
+  "description": "طقم من ست علب توابل مع حامل من MarkPlast. تذكر صفحة المنتج أن الحامل يمكن وضعه على سطح المطبخ أو تثبيته على الحائط، مع تصميم لتسهيل فتح وإغلاق الأغطية وتنظيم التوابل.",
+  "specifications": {
+    "عدد العلب": "6",
+    "الحامل": "حامل منظم مرفق، مناسب لسطح المطبخ أو التثبيت على الحائط",
+    "الوظيفة": "تنظيم التوابل وحفظها",
+    "الألوان": "أسود شفاف ورمادي بحسب الخيارات"
+  },
+  "availability": "توجد إشارات متعارضة في صفحة MarkPlast بين Sold Out وOnly 19 left in stock؛ لا تعتمد حالة التوفر قبل تأكيدها من المتجر.",
+  "officialProductUrl": "https://markplastegy.com/products/6-piece-spice-containers-with-stand",
+  "sourceUrl": "https://markplastegy.com/products/6-piece-spice-containers-with-stand",
+  "sourceType": "Official",
+  "verificationStatus": "Partially Verified",
+  "verifiedDate": "2026-12-01",
+  "published": true,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "imageUrl": "https://markplastegy.com/cdn/shop/files/6_pieces_with_rack.png?v=1785839516&width=1445",
+  "imageSourceUrl": "https://markplastegy.com/products/6-piece-spice-containers-with-stand",
+  "imageVerifiedDate": "2026-12-01"
+},
+  {
+    "id": "cs-103",
+    "name": "طقم علب توابل أكريليك MarkPlast 12 قطعة",
+    "slug": "cairo-sales-cs-103-markplast-12-piece-acrylic-spice-containers",
+    "brandId": "mark-plast",
+    "manufacturerId": "mark-plast-manufacturer",
+    "categoryId": "plastics",
+    "model": "12-Pieces Acrylic Spices Containers",
+    "sku": "غير منشور من الشركة",
+    "description": "طقم 12 علبة توابل أكريليك من MarkPlast. صفحة العلامة الرسمية تذكر سعة 250 مل لكل علبة، ووجود ملصقات للتعريف بالمحتويات، وتصميماً شفافاً لسهولة رؤية التوابل. لا تنص الصفحة على خلو المنتج من BPA، لذلك لم تُضف هذه الخاصية.",
+    "specifications": {
+      "عدد القطع": "12 علبة",
+      "سعة العلبة": "250 مل",
+      "الملحقات": "ملصقات تعريف للتوابل",
+      "الخامة": "مادة شفافة عالية الجودة وفق وصف العلامة",
+      "الخصائص": "خفيفة ومتينة وشفافة وفق صفحة المصدر"
+    },
+    "availability": "صفحة MarkPlast تعرض Sold Out وقت التحقق 1 ديسمبر 2026؛ لا يعرض كمتاح حتى تأكيد المخزون.",
+    "officialProductUrl": "https://markplastegy.com/products/12-pieces-acrylic-spices-containers",
+    "sourceUrl": "https://markplastegy.com/products/12-pieces-acrylic-spices-containers",
+    "sourceType": "Official",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
+    "published": true,
+    "createdAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://markplastegy.com/cdn/shop/files/12-Pieces_acrylic_spices_containers.png?v=1776172542&width=1946",
+    "imageSourceUrl": "https://markplastegy.com/products/12-pieces-acrylic-spices-containers",
+    "imageVerifiedDate": "2026-12-01"
+  },
+  {
+    "id": "cs-104",
+    "name": "وعاء خلط MarkPlast بغطاء سعة 2.2 لتر",
+    "slug": "cairo-sales-cs-104-markplast-mixing-bowl-with-lid",
+    "brandId": "mark-plast",
+    "manufacturerId": "mark-plast-manufacturer",
+    "categoryId": "kitchen-tools",
+    "model": "Mixing Bowl with Lid",
+    "sku": "غير منشور من الشركة",
+    "description": "وعاء خلط MarkPlast بغطاء، مخصص لخفق البيض وخلط المكونات. صفحة المنتج الرسمية تذكر سعة 2200 مل وخامة خالية من BPA، وتعرض ألواناً متعددة. صفحة المخزون تعرض إشارتين متعارضتين؛ لذلك لا يعتمد التوفر حتى التأكيد المباشر.",
+    "specifications": {
+      "السعة": "2200 مل",
+      "الخامة": "بلاستيك خالٍ من BPA وفق صفحة العلامة",
+      "الاستخدام": "خفق البيض وخلط المكونات",
+      "الألوان": "أزرق ووردي بحسب الخيارات المعروضة"
+    },
+    "availability": "تظهر صفحة MarkPlast حالتي Sold Out وOnly 15 left in stock في الوقت نفسه؛ التوفر غير محسوم ويحتاج تأكيداً مباشراً.",
+    "officialProductUrl": "https://markplastegy.com/products/mixing-bowl-with-lid",
+    "sourceUrl": "https://markplastegy.com/products/mixing-bowl-with-lid",
+    "sourceType": "Official",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
+    "published": true,
+    "createdAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://markplastegy.com/cdn/shop/files/plastic_mixer.png?v=1773066676&width=1946",
+    "imageSourceUrl": "https://markplastegy.com/products/mixing-bowl-with-lid",
+    "imageVerifiedDate": "2026-12-01"
+  },
+  {
+    "id": "cs-105",
+    "name": "وعاء أكريليك MarkPlast مقاس 23×16×9 سم",
+    "slug": "cairo-sales-cs-105-markplast-acrylic-bowl",
+    "brandId": "mark-plast",
+    "manufacturerId": "mark-plast-manufacturer",
+    "categoryId": "plastics",
+    "model": "Acrylic Bowl",
+    "sku": "غير منشور من الشركة",
+    "description": "وعاء أكريليك من MarkPlast مناسب لتقديم السلطات والحلويات. صفحة المنتج الرسمية تذكر الأبعاد 23×16×9 سم وتصفه بالمتين، وتعرض اللونين الأبيض والأسود.",
+    "specifications": {
+      "الأبعاد": "23 × 16 × 9 سم",
+      "الاستخدام": "السلطات والحلويات",
+      "الخامة": "أكريليك وفق صفحة المنتج",
+      "الخصائص": "متين وفق وصف العلامة",
+      "الألوان": "أبيض وأسود"
+    },
+    "availability": "صفحة MarkPlast تعرض المنتج Sold Out وقت التحقق 1 ديسمبر 2026؛ لا يعرض كمتاح حتى تحديث المخزون.",
+    "officialProductUrl": "https://markplastegy.com/products/acrylic-bowl",
+    "sourceUrl": "https://markplastegy.com/products/acrylic-bowl",
+    "sourceType": "Official",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
+    "published": true,
+    "createdAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://markplastegy.com/cdn/shop/files/Acrlyic_bowl.png?v=1728812836&width=1445",
+    "imageSourceUrl": "https://markplastegy.com/products/acrylic-bowl",
+    "imageVerifiedDate": "2026-12-01"
+  },
+  {
+    "id": "cs-106",
+    "name": "وعاء سكر أكريليك LE PARIS سعة 350 مل من MarkPlast",
+    "slug": "cairo-sales-cs-106-markplast-le-paris-acrylic-sugar-bowl",
+    "brandId": "mark-plast",
+    "manufacturerId": "mark-plast-manufacturer",
+    "categoryId": "plastics",
+    "model": "LE PARIS Acrylic Sugar Bowl",
+    "sku": "غير منشور من الشركة",
+    "description": "وعاء سكر أكريليك LE PARIS من MarkPlast بسعة 350 مل. تذكر صفحة المنتج الرسمية أنه يحفظ السكر ويسهل الوصول إليه ويمكن استخدامه أيضاً للتوابل والحلوى والمحليات.",
+    "specifications": {
+      "السعة": "350 مل",
+      "الخامة": "أكريليك وفق صفحة المنتج",
+      "الاستخدام": "السكر والتوابل والحلوى والمحليات",
+      "العلامة/التصميم": "LE PARIS"
+    },
+    "availability": "تظهر صفحة MarkPlast حالتي Sold Out وOnly 20 left in stock في الوقت نفسه؛ التوفر غير محسوم ويحتاج تأكيداً مباشراً.",
+    "officialProductUrl": "https://markplastegy.com/products/le-paris-sugar-bowl",
+    "sourceUrl": "https://markplastegy.com/products/le-paris-sugar-bowl",
+    "sourceType": "Official",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
+    "published": true,
+    "createdAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://markplastegy.com/cdn/shop/files/sugar_bowl.png?v=1775648335&width=1946",
+    "imageSourceUrl": "https://markplastegy.com/products/le-paris-sugar-bowl",
+    "imageVerifiedDate": "2026-12-01"
   }
 ];
 export const cairoSalesPrices: PriceRecord[] = [
@@ -3754,6 +4481,58 @@ export const cairoSalesPrices: PriceRecord[] = [
     "verificationStatus": "Verified",
     "isHistorical": false,
     "createdAt": "2026-11-30T00:00:00Z"
+  },
+  {
+    "id": "cs-price-228",
+    "productId": "cs-103",
+    "price": 395,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "MarkPlast official product page; displayed price LE 395.00; page showed Sold Out on 2026-12-01, retained as historical observation.",
+    "sourceUrl": "https://markplastegy.com/products/12-pieces-acrylic-spices-containers",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-229",
+    "productId": "cs-104",
+    "price": 96,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "MarkPlast official product page; displayed price LE 96.00; stock indicators conflicted (Sold Out and Only 15 left), retained as historical observation.",
+    "sourceUrl": "https://markplastegy.com/products/mixing-bowl-with-lid",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-230",
+    "productId": "cs-105",
+    "price": 65,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "MarkPlast official product page; displayed price LE 65.00; page showed Sold Out on 2026-12-01, retained as historical observation.",
+    "sourceUrl": "https://markplastegy.com/products/acrylic-bowl",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-231",
+    "productId": "cs-106",
+    "price": 65,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "MarkPlast official product page; displayed price LE 65.00; stock indicators conflicted (Sold Out and Only 20 left), retained as historical observation.",
+    "sourceUrl": "https://markplastegy.com/products/le-paris-sugar-bowl",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-11-30T22:57:00Z"
   }
 ];
 
@@ -3789,19 +4568,21 @@ export const cairoSalesCookwareProducts: Product[] = [
     "slug": "cairo-sales-cs-067-cookware",
     "brandId": "nuvira",
     "manufacturerId": "nuvira-manufacturer",
-    "categoryId": "kitchen",
+    "categoryId": "cookware",
     "model": "NUVIRA-6223013812406",
     "sku": "NUVIRA-6223013812406",
-    "description": "سجل Nuvira لقدر جرانيت 20 سم؛ موقع Nuvira Egypt الرسمي يعرض فئة Nuvira Pro وقدراً جرانيت ضمن المجموعة، لكنه لا يعرض الباركود 6223013812406 أو مقاس 20 سم في صفحة المصدر، لذلك تبقى مطابقة SKU غير مكتملة.",
-    "specifications": {"السعر الأصلي بالقائمة":"999 EGP","العلامة":"Nuvira / Nuvira Pro","النوع":"قدر جرانيت","المقاس في السجل":"20 سم","الباركود في السجل":"6223013812406","قيد المطابقة":"الباركود والمقاس غير ظاهرين في المصدر الرسمي المشار إليه"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://nuvira-eg.com/collections?category=9",
-    "sourceType": "Official",
-    "verificationStatus": "Unverified",
+    "description": "صفحة Cairo Sales المطابقة للباركود 6223013812406 تعرض Nuvira Pro Granite Pot مقاس 20 سم بلون Candy Rose، بسعة 4 لتر وطبقات جرانيت 5 وسُمك 4.2 مم وغطاء ستانلس؛ الموقع الرسمي للعلامة يؤكد فئة المنتج، وتبقى مطابقة ضمان المصنع بحاجة تحقق منفصل.",
+    "specifications": {"الموديل":"NUVIRA-6223013812406","الباركود":"6223013812406","المقاس":"20 سم","اللون":"Candy Rose","السعة":"4 لتر","الخامة":"5 طبقات جرانيت إيطالي، سمك 4.2 مم وفق صفحة البائع","الغطاء":"ستانلس ستيل","بلد الصنع على صفحة البائع":"مصر","العناية":"غسيل يدوي"},
+    "availability": "صفحة Cairo Sales تعرض المنتج In Stock وقت الرصد 1 ديسمبر 2026؛ المخزون قابل للتغير ويجب تأكيده قبل الطلب.",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/novira-pro-non-stick-granite-cooking-pot-20-cm-candy-rose-6223013812406.html",
+    "sourceType": "Trusted Market",
+    "verificationStatus": "Partially Verified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://cairosales.com/142941-large_default/novira-pro-non-stick-granite-cooking-pot-20-cm-candy-rose-6223013812406.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/novira-pro-non-stick-granite-cooking-pot-20-cm-candy-rose-6223013812406.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-068",
@@ -3809,23 +4590,22 @@ export const cairoSalesCookwareProducts: Product[] = [
     "slug": "cairo-sales-cs-068-cookware",
     "brandId": "saflon",
     "manufacturerId": "saflon-manufacturer",
-    "categoryId": "kitchen",
+    "categoryId": "cookware",
     "model": "8697450170920",
     "sku": "8697450170920",
-    "description": "طقم Saflon Power Line جرانيت 12 قطعة رمادي؛ صفحة Elghazawy تطابق العلامة والعدد واللون والتصميم العام، لكنها لا تعرض EAN 8697450170920 المسجل؛ لا تعتمد مطابقة الباركود أو السعر أو التوفر.",
-    "specifications": {
-      "السعر الأصلي بالقائمة": "20,344 EGP",
-      "نسبة الخصم بالقائمة": "13%"
-    },
+    "description": "صفحة Cairo Sales المطابقة للباركود 8697450170920 تعرض طقم Saflon Granite Cookware Set من 12 قطعة باللون الرمادي. تعرض الصفحة أيضاً مقاس طاسة 24 سم وصينية فرن 31 سم وشواية مزدوجة 36 سم؛ تفاصيل باقي القطع تراجع من العبوة قبل البيع.",
+    "specifications": {"الموديل":"SAFLON-8697450170920","الباركود":"8697450170920","عدد القطع":"12","اللون":"رمادي","الخامة":"جرانيت","مقاس طاسة القلي":"24 سم","مقاس صينية الفرن":"31 سم","مقاس الشواية المزدوجة":"36 سم"},
     "sourceCandidateUrl": "https://elghazawy.com/en/product/38074270308777/Saflon%2BPower%2BLine%2B12-Piece%2BGranite%2BCookware%2BSet%2BSquare-Shaped%2Bwith%2BStainless%2BSteel%2BHandles%2B-%2BGray",
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://elghazawy.com/en/product/38074270308777/Saflon%2BPower%2BLine%2B12-Piece%2BGranite%2BCookware%2BSet%2BSquare-Shaped%2Bwith%2BStainless%2BSteel%2BHandles%2B-%2BGray",
-    "sourceType": "Unverified Market",
-    "verificationStatus": "Unverified",
+    "availability": "صفحة Cairo Sales تعرض المنتج In Stock وقت الرصد 1 ديسمبر 2026؛ المخزون قابل للتغير ويجب تأكيده قبل الطلب.",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-granite-cookware-set-12-pcs-grey-8697450170920.html",
+    "sourceType": "Trusted Market",
+    "verificationStatus": "Partially Verified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-18",
-    "imageUrl": ""
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://cairosales.com/138004-large_default/saflon-granite-cookware-set-12-pcs-grey-8697450170920.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-granite-cookware-set-12-pcs-grey-8697450170920.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-069",
@@ -3833,19 +4613,21 @@ export const cairoSalesCookwareProducts: Product[] = [
     "slug": "cairo-sales-cs-069-cookware",
     "brandId": "aboud",
     "manufacturerId": "aboud-manufacturer",
-    "categoryId": "kitchen",
+    "categoryId": "cookware",
     "model": "6223005010117",
     "sku": "6223005010117",
-    "description": "حلة عبود استانلس مقاس 38 سم؛ صفحة Cairo Sales على Qarenly تعرض الاسم والباركود 6223005010117 وسعراً ظاهراً 2,999 جنيه وحالة متوفر وقت الفحص. لم يُعتمد السعر أو التوفر في الكتالوج دون تحقق مباشر من البائع.",
-    "specifications": {"السعر الأصلي بالقائمة":"3,260 EGP — غير معتمد","العلامة":"Aboud","الخامة":"Stainless Steel بحسب صفحة البائع","المقاس":"38 سم","EAN-13":"6223005010117","سعر المصدر الظاهر":"2,999 EGP — غير معتمد","حالة المصدر":"متوفر لدى Cairo Sales على Qarenly وقت الفحص"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://qarenly.com/ar/store/cairosales",
-    "sourceType": "Unverified Market",
-    "verificationStatus": "Unverified",
+    "description": "صفحة Cairo Sales تطابق الباركود 6223005010117 وتعرض حلة Aboud استانلس؛ يوجد تعارض داخل صفحة المصدر نفسها: العنوان يذكر 38 سم بينما جدول المواصفات يذكر 35 سم. لا تعتمد المقاس أو التوفر حتى يؤكد المورد المقاس الفعلي للباركود.",
+    "specifications": {"العلامة":"Aboud","الخامة":"ستانلس ستيل","EAN-13":"6223005010117","المقاس في عنوان المصدر":"38 سم","المقاس في جدول المصدر":"35 سم","قيد":"تعارض في مقاس المنتج داخل صفحة البائع؛ يحتاج تأكيداً قبل البيع"},
+    "availability": "صفحة Cairo Sales تعرض In Stock وقت الرصد، لكن المقاس متضارب بين العنوان وجدول المواصفات؛ يجب تأكيد المورد قبل اعتماد التوفر والبيع.",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/aboud-stainless-steel-pot-size-38cm-6223005010117.html",
+    "sourceType": "Trusted Market",
+    "verificationStatus": "Partially Verified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://cairosales.com/132127-home_default/aboud-stainless-steel-pot-size-38cm-6223005010117.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/aboud-stainless-steel-pot-size-38cm-6223005010117.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-070",
@@ -3853,7 +4635,7 @@ export const cairoSalesCookwareProducts: Product[] = [
     "slug": "cairo-sales-cs-070-cookware",
     "brandId": "korkmaz",
     "manufacturerId": "korkmaz-manufacturer",
-    "categoryId": "kitchen",
+    "categoryId": "cookware",
     "model": "A1903",
     "sku": "A1903",
     "description": "حلة Korkmaz Astra موديل A1903 مقاس 24×14 سم؛ صفحة Korkmaz Egypt تطابق السعة 6.3 لتر ورقم SKU 8691607019308 وتوضح الستانلس 18/10 والقاعدة Solar Base. لا يُعتمد السعر الظاهر أو التوفر المحلي دون إعادة تحقق.",
@@ -3876,19 +4658,21 @@ export const cairoSalesCookwareProducts: Product[] = [
     "slug": "cairo-sales-cs-071-cookware",
     "brandId": "neoflam",
     "manufacturerId": "neoflam-manufacturer",
-    "categoryId": "kitchen",
+    "categoryId": "cookware",
     "model": "N-6901649163245",
     "sku": "N-6901649163245",
-    "description": "قالب Neoflam Springform مقاس 24 سم؛ صفحة Tulipe Egypt تطابق الباركود 6901649163245 وتعرض طلاءً غير لاصق ومقاس 24 سم. السعر والتوفر المعروضان يحتاجان إعادة تحقق مباشرة قبل اعتماد السعر الحالي.",
-    "specifications": {"السعر الأصلي بالقائمة":"666 EGP — غير معتمد","العلامة":"Neoflam","الموديل/الباركود":"6901649163245","النوع":"Springform pan / قالب كيك بقاعدة قابلة للفك","المقاس":"24 سم","اللون":"رمادي","الطلاء":"Premium non-stick","العناية":"غسيل يدوي"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://tulipe.com/eg_en/springform-pan-24cm.html",
-    "sourceType": "Unverified Market",
-    "verificationStatus": "Unverified",
+    "description": "صفحة Cairo Sales المطابقة للباركود 6901649163245 تعرض Neoflam Springform Pan مقاس 24 سم. صفحة Tulipe Egypt تؤكد SKU والمقاس والطلاء غير اللاصق؛ يبقى السعر والضمان المحليان منفصلين عن التحقق الفني.",
+    "specifications": {"الباركود":"6901649163245","النوع":"Springform Pan / قالب بقاعدة قابلة للفك","المقاس":"24 سم","الخامة":"Granite بحسب صفحة Cairo Sales","الطلاء":"غير لاصق بحسب صفحة Tulipe","العناية":"غسيل يدوي بحسب صفحة Tulipe"},
+    "availability": "صفحة Cairo Sales تعرض المنتج In Stock وقت الرصد 1 ديسمبر 2026؛ المخزون قابل للتغير ويجب تأكيده قبل الطلب.",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/neoflam-springform-pan-24cm-6901649163245.html",
+    "sourceType": "Trusted Market",
+    "verificationStatus": "Partially Verified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://cairosales.com/111215-cart_default/neoflam-springform-pan-24cm-6901649163245.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/neoflam-springform-pan-24cm-6901649163245.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-072",
@@ -3896,19 +4680,21 @@ export const cairoSalesCookwareProducts: Product[] = [
     "slug": "cairo-sales-cs-072-cookware",
     "brandId": "saflon",
     "manufacturerId": "saflon-manufacturer",
-    "categoryId": "kitchen",
+    "categoryId": "cookware",
     "model": "S-6649",
     "sku": "S-6649",
-    "description": "حلة Saflon Powerline Granite مربعة مقاس 26 سم أسود؛ صفحة Cairo Sales على Qarenly تطابق الموديل S-6649 وتعرض سعراً 2,779 جنيه وحالة متوفر وقت الفحص. السعر والتوفر لا يُعتمدان قبل التحقق المباشر من البائع.",
-    "specifications": {"السعر الأصلي بالقائمة":"3,194 EGP — غير معتمد","الموديل":"S-6649","السلسلة":"Powerline","النوع":"حلة جرانيت مربعة","المقاس":"26 سم","اللون":"أسود","سعر المصدر الظاهر":"2,779 EGP — غير معتمد"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://qarenly.com/en/store/cairosales",
-    "sourceType": "Unverified Market",
-    "verificationStatus": "Unverified",
+    "description": "صفحة Cairo Sales المطابقة للموديل S-6649 تعرض حلة Saflon Powerline Granite مربعة مقاس 26 سم باللون الأسود، وتعرضها In Stock وقت الرصد. السعر الحالي محفوظ كسجل سعر منفصل مرتبط بصفحة المنتج.",
+    "specifications": {"الموديل":"S-6649","السلسلة":"Powerline","النوع":"حلة جرانيت مربعة","المقاس":"26 سم","اللون":"أسود","الخامة":"جرانيت"},
+    "availability": "صفحة Cairo Sales تعرض المنتج In Stock وقت الرصد 1 ديسمبر 2026؛ المخزون قابل للتغير ويجب تأكيده قبل الطلب.",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.html",
+    "sourceType": "Trusted Market",
+    "verificationStatus": "Partially Verified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://cairosales.com/54496-large_default/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-073",
@@ -3916,19 +4702,21 @@ export const cairoSalesCookwareProducts: Product[] = [
     "slug": "cairo-sales-cs-073-cookware",
     "brandId": "saflon",
     "manufacturerId": "saflon-manufacturer",
-    "categoryId": "kitchen",
+    "categoryId": "cookware",
     "model": "S-3396",
     "sku": "S-3396",
     "description": "مقلاة كريب Saflon دائرية 28 سم بلون Chocolate؛ صفحة Cairo Sales على Qarenly تطابق الموديل S-3396 وتعرض سعراً 989 جنيه وحالة متوفر وقت الفحص. السعر والتوفر يحتاجان تأكيداً مباشراً.",
     "specifications": {"السعر الأصلي بالقائمة":"1,137 EGP — غير معتمد","الموديل":"S-3396","النوع":"Crepe Frypan","المقاس":"28 سم","الشكل":"دائري","اللون":"Chocolate","سعر المصدر الظاهر":"989 EGP — غير معتمد"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "https://qarenly.com/en/store/cairosales",
+    "availability": "صفحة Cairo Sales المطابقة للموديل S-3396 تعرض Warning: Last items in stock وقت الرصد 1 ديسمبر 2026؛ المخزون محدود وقابل للتغير.",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.html",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://cairosales.com/54284-large_default/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-074",
@@ -3936,7 +4724,7 @@ export const cairoSalesCookwareProducts: Product[] = [
     "slug": "cairo-sales-cs-074-cookware",
     "brandId": "top-chef",
     "manufacturerId": "top-chef-manufacturer",
-    "categoryId": "kitchen",
+    "categoryId": "cookware",
     "model": "T-6223008052923",
     "sku": "T-6223008052923",
     "description": "صينية Top Chef Granite مستطيلة 35 سم باللون Beige؛ صفحة Noon Egypt تطابق رقم الموديل 6223008052923 والقياس والخامة. لا يثبت المصدر سعراً أو مخزوناً لدى مورد آخر.",
@@ -3958,7 +4746,7 @@ export const cairoSalesCookwareProducts: Product[] = [
     "slug": "cairo-sales-cs-075-cookware",
     "brandId": "top-chef",
     "manufacturerId": "top-chef-manufacturer",
-    "categoryId": "kitchen",
+    "categoryId": "cookware",
     "model": "T-6223008052930",
     "sku": "T-6223008052930",
     "description": "صينية Top Chef للفرن 35 سم؛ نتائج فئة Noon تعرض صواني Top Chef مقاس 35 سم، لكن لم تتوفر صفحة منتج مستقلة أو مطابقة للباركود 6223008052930؛ يُحفظ الرابط كمرشح فقط.",
@@ -3967,14 +4755,16 @@ export const cairoSalesCookwareProducts: Product[] = [
       "نسبة الخصم بالقائمة": "8%"
     },
     "sourceCandidateUrl": "https://www.noon.com/egypt-en/home-and-kitchen/kitchen-and-dining/bakeware/bakeware-pans-moulds/top_chef/",
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
-    "sourceUrl": "",
+    "availability": "صفحة Cairo Sales المطابقة للباركود 6223008052930 تعرض Warning: Last items in stock وقت الرصد 1 ديسمبر 2026؛ المخزون محدود وقابل للتغير.",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/top-chef-granit-oblong-tray-size-35-grey-6223008052930.html",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://cairosales.com/120279-large_default/top-chef-granit-oblong-tray-size-35-grey-6223008052930.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/top-chef-granit-oblong-tray-size-35-grey-6223008052930.html",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-076",
@@ -3982,7 +4772,7 @@ export const cairoSalesCookwareProducts: Product[] = [
     "slug": "cairo-sales-cs-076-cookware",
     "brandId": "top-chef",
     "manufacturerId": "top-chef-manufacturer",
-    "categoryId": "kitchen",
+    "categoryId": "cookware",
     "model": "T-6223008052909",
     "sku": "T-6223008052909",
     "description": "صينية Top Chef Granite مستطيلة 35 سم باللون Black، GTIN 06223008052909. صفحة Jumia المباشرة تطابق الباركود وتعرض السعر والتوفر وقت الرصد؛ لا يرفع ذلك حالة المنتج إلى Verified.",
@@ -4004,19 +4794,21 @@ export const cairoSalesCookwareProducts: Product[] = [
     "slug": "cairo-sales-cs-077-cookware",
     "brandId": "cookin",
     "manufacturerId": "cookin-manufacturer",
-    "categoryId": "kitchen",
+    "categoryId": "cookware",
     "model": "6223011170331",
     "sku": "6223011170331",
     "description": "جريل Cookin Aboud Bio Granite مقاس 28 سم؛ صفحة Shop Aboud تطابق رقم SKU/الباركود 6223011170331 وتعرض المنتج ضمن فئة Dark Stone. السعر الظاهر يحتاج تحققاً حديثاً من البائع ولا يعتمد كسعر حالي.",
     "specifications": {"السعر الأصلي بالقائمة":"1,151 EGP — غير معتمد","العلامة":"Cookin Aboud","النوع":"Bio Granite Grill","المقاس":"28 سم","اللون":"أسود","SKU / EAN":"6223011170331","سعر المصدر الظاهر":"1,100 EGP — غير معتمد"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
+    "availability": "صفحة Cairo Sales المطابقة للباركود 6223011170331 تعرض Warning: Last items in stock وقت الرصد 1 ديسمبر 2026؛ المخزون محدود وقابل للتغير.",
     "sourceUrl": "https://shop-aboud.com/product/28-cm-grill-bio-granite/",
     "sourceType": "Unverified Market",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
-    "imageUrl": ""
+    "updatedAt": "2026-12-01",
+    "imageUrl": "https://cairosales.com/121766-large_default/cookin-aboud-granite-grill-bio-size-28-cm-black-6223011170331.jpg",
+    "imageSourceUrl": "https://cairosales.com/en/cookware-tableware/cookin-aboud-granite-grill-bio-size-28-cm-black-6223011170331.html",
+    "imageVerifiedDate": "2026-12-01"
   }
 
 ];
@@ -4179,7 +4971,111 @@ export const cairoSalesCookwarePrices: PriceRecord[] = [
     "isHistorical": false,
     "createdAt": "2026-11-23T00:00:00+02:00"
   }
-
+,
+  {
+    "id": "cs-price-232",
+    "productId": "cs-067",
+    "price": 1145,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for NUVIRA-6223013812406; displayed EGP 1,145 (12% discount) and In Stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/novira-pro-non-stick-granite-cooking-pot-20-cm-candy-rose-6223013812406.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-233",
+    "productId": "cs-068",
+    "price": 17699,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Saflon 12-piece set EAN 8697450170920; displayed EGP 17,699 (13% discount) and In Stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-granite-cookware-set-12-pcs-grey-8697450170920.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-234",
+    "productId": "cs-069",
+    "price": 2999,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Aboud stainless steel pot EAN 6223005010117; displayed EGP 2,999 (8% discount) and In Stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/aboud-stainless-steel-pot-size-38cm-6223005010117.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-235",
+    "productId": "cs-071",
+    "price": 599,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Neoflam springform pan EAN 6901649163245; displayed EGP 599 (10% discount) and In Stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/neoflam-springform-pan-24cm-6901649163245.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-236",
+    "productId": "cs-072",
+    "price": 2779,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Saflon Powerline S-6649; displayed EGP 2,779 (13% discount) and In Stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-237",
+    "productId": "cs-073",
+    "price": 2349,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Saflon S-3396 displays EGP 2,349 (13% discount) and Warning: Last items in stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/saflon-crepe-frypan-28-cm-round-chocolate-color-s-3396.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-240",
+    "productId": "cs-075",
+    "price": 1484,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Top Chef tray EAN 6223008052930 displays EGP 1,484 (8% discount) and Warning: Last items in stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/top-chef-granit-oblong-tray-size-35-grey-6223008052930.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-241",
+    "productId": "cs-077",
+    "price": 765,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Cairo Sales exact product page for Cookin Aboud grill EAN 6223011170331 displays EGP 765 (8% discount) and Warning: Last items in stock at capture on 2026-12-01 Cairo local time (2026-11-30 UTC).",
+    "sourceUrl": "https://cairosales.com/en/cookware-tableware/cookin-aboud-granite-grill-bio-size-28-cm-black-6223011170331.html",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-11-30T22:57:00Z"
+  }
 ];
 
 
@@ -4456,7 +5352,9 @@ export const cairoSalesSmallApplianceProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-26",
-    "imageUrl": ""
+    "imageUrl": "https://cdn.mafrservices.com/pim-content/EGY/media/product/674730/1774875600/674730_main.jpg?im=Resize=400",
+    "imageSourceUrl": "https://www.carrefouregypt.com/mafegy/en/blender/mienta-hand-blender-hb111938a-450w/p/674730",
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-089",
@@ -4513,7 +5411,9 @@ export const cairoSalesSmallApplianceProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-18",
     "updatedAt": "2026-11-24",
-    "imageUrl": ""
+    "imageUrl": "https://elghazawy.b-cdn.net/95283/1.webp",
+    "imageSourceUrl": "https://elghazawy.com/ar/product/38074270232144/Panasonic+Candle+LED+Allows+Lamp%2C+4+Watt%2C+Yellow+Light%2C+PBUM15043-EX",
+    "imageVerifiedDate": "2026-12-01"
   }
 ];
 export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
@@ -5418,5 +6318,31 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "verificationStatus": "Partially Verified",
     "isHistorical": true,
     "createdAt": "2026-11-29T16:00:00+02:00"
+  },
+  {
+    "id": "cs-price-238",
+    "productId": "cs-088",
+    "price": 899,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Carrefour Egypt exact product page for Mienta HB111938A displays EGP 899 including VAT; stock was not explicitly confirmed, retained as historical observation.",
+    "sourceUrl": "https://www.carrefouregypt.com/mafegy/en/blender/mienta-hand-blender-hb111938a-450w/p/674730",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-11-30T22:57:00Z"
+  },
+  {
+    "id": "cs-price-239",
+    "productId": "cs-090",
+    "price": 50,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Elghazawy exact product page for Panasonic PBUM15043-EX yellow candle LED; displayed price EGP 50 in indexed product result, stock was not explicitly confirmed, retained as historical observation.",
+    "sourceUrl": "https://elghazawy.com/ar/product/38074270232144/Panasonic+Candle+LED+Allows+Lamp%2C+4+Watt%2C+Yellow+Light%2C+PBUM15043-EX",
+    "priceDate": "2026-11-30",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-11-30T22:57:00Z"
   }
 ];
