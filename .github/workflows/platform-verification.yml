@@ -43,5 +43,10 @@ jobs:
             reports/catalog-brand-reference-gaps.csv
             reports/catalog-category-coverage.csv
             reports/catalog-missing-core-fields.csv
+            reports/catalog-missing-brand-references.csv
+            reports/catalog-price-metadata-gaps.csv
+            reports/catalog-invalid-price-dates.csv
+            reports/catalog-brand-directory-reference-gaps.csv
+            reports/catalog-image-source-metadata-gaps.csv
           retention-days: 30
           if-no-files-found: warn
