@@ -197,8 +197,24 @@ const importedBrandMetadataRecords = parseObjects(`const brandRecords = [${brand
   logo: read(block, 'logo'), sourceStatus: read(block, 'sourceStatus'),
 }));
 const fullBrandMetadataRecords = [...coreBrandMetadataRecords, ...importedBrandMetadataRecords];
-const normalizeBrandName = value => String(value || '').normalize('NFKC').trim().toLocaleLowerCase().replace(/[\\s\\-_]+/g, '');
-const brandMetadataByName = new Map(fullBrandMetadataRecords.map(record => [normalizeBrandName(record.name), record]));
+const normalizeBrandName = value => normalizeKey(value);
+const brandMetadataByName = new Map();
+for (const record of fullBrandMetadataRecords) {
+  const key = normalizeBrandName(record.name);
+  const current = brandMetadataByName.get(key);
+  if (!current) brandMetadataByName.set(key, record);
+  else brandMetadataByName.set(key, {
+    ...current,
+    officialUrl: current.officialUrl || record.officialUrl,
+    logo: current.logo || record.logo,
+    sourceStatus: current.sourceStatus || record.sourceStatus,
+  });
+}
+const brandDirectoryNamesWithoutMetadataRecord = brandNames.filter(name => !brandMetadataByName.has(normalizeBrandName(name)));
+const brandDirectoryNamesWithMetadataButMissingOfficialReference = brandNames.filter(name => {
+  const record = brandMetadataByName.get(normalizeBrandName(name));
+  return record && (!record.officialUrl || !record.logo);
+});
 const brandDirectoryReferenceGaps = brandNames.map(name => {
   const record = brandMetadataByName.get(normalizeBrandName(name));
   return { name, officialUrl: record?.officialUrl || '', logo: record?.logo || '', sourceStatus: record?.sourceStatus || 'Monitoring' };
@@ -224,6 +240,8 @@ const summary = {
     directoryNames: brandNames.length,
     uniqueDirectoryNames: unique(brandNames).size,
     namesWithoutOfficialReference: brandDirectoryReferenceGaps.length,
+    namesWithoutMetadataRecord: brandDirectoryNamesWithoutMetadataRecord.length,
+    namesWithMetadataButMissingOfficialReference: brandDirectoryNamesWithMetadataButMissingOfficialReference.length,
     fullMetadataRecords: fullBrandMetadataRecords.length,
   },
   imageSourceMetadataGaps,
