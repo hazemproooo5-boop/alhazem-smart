@@ -41,6 +41,10 @@ export type Product = {
   imageUrl: string;
   imageSourceUrl?: string;
   imageCandidateUrl?: string;
+  imageCandidateSourceUrl?: string;
+  imageCandidateUrls?: string[];
+  imageCandidateSourceUrls?: string[];
+  imageCandidateNotes?: string[];
   sourceCandidateUrl?: string;
   imageVerifiedDate?: string;
 };

@@ -578,13 +578,14 @@ export const cairoSalesProducts: Product[] = [
     "officialProductUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned-evo/75qned85b6t/",
     "sourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned-evo/75qned85b6t/",
     "sourceType": "Official",
-    "verificationStatus": "Unverified",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-15",
     "imageUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_en/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned85/gp1/gallery/75-qned85/gallery/75_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
     "imageSourceUrl": "https://www.lg.com/eg_en/tv-soundbars/qned-evo/75qned85b6t/",
-    "imageVerifiedDate": "2026-11-18",
+    "imageVerifiedDate": "2026-12-01",
     "imageCandidateUrl": "https://dwecxxryy5p59.cloudfront.net/catalogs/7/4/e/6/74e639ca0a7468eb1cfb147432674d7394c6ef9e_imgi_39_thum_1600x1062.jpg"
   },
   {
@@ -615,13 +616,14 @@ export const cairoSalesProducts: Product[] = [
     "sourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/oled/oled65b66la/",
     "sourceCandidateUrl": "https://mail.aghezty.com/en/products/TVs/LG-65-Inch-4K-UHD-AI-B6-Smart-TVMagic-RemoteBuilt-In-Receiver-OLED65B66LA-29871/",
     "sourceType": "Official",
-    "verificationStatus": "Unverified",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-19",
         "imageUrl": "https://aghezty.com/uploads/item1785917666.webp",
     "imageSourceUrl": "https://aghezty.com/en/products/TVs/LG-65-Inch-4K-UHD-AI-B6-Smart-TVMagic-RemoteBuilt-In-Receiver-OLED65B66LA-29871/",
-    "imageVerifiedDate": "2026-11-19"
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-003",
@@ -648,10 +650,14 @@ export const cairoSalesProducts: Product[] = [
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-15",
-        "imageUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned82/gp1/gallery/75-qned82/gallery/75_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
-    "imageCandidateUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned82/gp1/gallery/75-qned82/gallery/lg-qned-evo-qned82-2026-75-gallery-02-product-dimension.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
-    "imageSourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned-evo/75qned84b6t/",
-    "imageVerifiedDate": "2026-11-18"
+        "imageUrl": "",
+    "imageCandidateUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned82/gp1/gallery/75-qned82/gallery/75_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
+    "imageCandidateSourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned-evo/75qned84b6t/",
+    "imageCandidateUrls": ["https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned82/gp1/gallery/75-qned82/gallery/75_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800", "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned82/gp1/gallery/75-qned82/gallery/lg-qned-evo-qned82-2026-75-gallery-02-product-dimension.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800"],
+    "imageCandidateSourceUrls": ["https://www.lg.com/eg_ar/tv-soundbars/qned-evo/75qned84b6t/", "https://www.lg.com/eg_ar/tv-soundbars/qned-evo/75qned84b6t/"],
+    "imageCandidateNotes": ["LG QNED84 page uses QNED82 gallery assets; candidate only, not final.", "LG QNED84 page uses QNED82 gallery assets; candidate only, not final."],
+    "imageSourceUrl": "",
+    "imageVerifiedDate": ""
   },
   {
     "id": "cs-004",
@@ -668,13 +674,14 @@ export const cairoSalesProducts: Product[] = [
     "officialProductUrl": "https://www.lg.com/eg_ar/small-medium-business/tv-soundbars/qned-evo/65qned85b6t/",
     "sourceUrl": "https://www.lg.com/eg_ar/small-medium-business/tv-soundbars/qned-evo/65qned85b6t/",
     "sourceType": "Official",
-    "verificationStatus": "Unverified",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-15",
     "imageUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned85/gp1/gallery/65-qned85/gallery/65_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
     "imageSourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned-evo/65qned85b6t/",
-    "imageVerifiedDate": "2026-11-18"
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-005",
@@ -691,13 +698,14 @@ export const cairoSalesProducts: Product[] = [
     "officialProductUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/75qned72b6t/",
     "sourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/75qned72b6t/",
     "sourceType": "Official",
-    "verificationStatus": "Unverified",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-15",
     "imageUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned/qned70/gp1/gallery/75-qned70/gallery/75_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
     "imageSourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/75qned72b6t/",
-    "imageVerifiedDate": "2026-11-18"
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-006",
@@ -719,9 +727,13 @@ export const cairoSalesProducts: Product[] = [
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-15",
     "imageCandidateUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned82/gp1/gallery/65-qned82/gallery/65_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
-                "imageUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned82/gp1/gallery/65-qned82/gallery/65_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
-    "imageSourceUrl": "https://www.lg.com/eg_en/tv-soundbars/qned-evo/65qned84b6t/",
-    "imageVerifiedDate": "2026-11-18"
+    "imageCandidateSourceUrl": "https://www.lg.com/eg_en/tv-soundbars/qned-evo/65qned84b6t/",
+    "imageCandidateUrls": ["https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned82/gp1/gallery/65-qned82/gallery/65_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800", "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned82/gp1/gallery/65-qned82/gallery/65_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800"],
+    "imageCandidateSourceUrls": ["https://www.lg.com/eg_en/tv-soundbars/qned-evo/65qned84b6t/", "https://www.lg.com/eg_en/tv-soundbars/qned-evo/65qned84b6t/"],
+    "imageCandidateNotes": ["LG QNED84 page uses QNED82 gallery assets; candidate only, not final.", "LG QNED84 page uses QNED82 gallery assets; candidate only, not final."],
+                "imageUrl": "",
+    "imageSourceUrl": "",
+    "imageVerifiedDate": ""
   },
   {
     "id": "cs-007",
@@ -738,13 +750,14 @@ export const cairoSalesProducts: Product[] = [
     "officialProductUrl": "https://www.lg.com/eg_ar/support/product-support/cs-55QNED85B6T.AFU/",
     "sourceUrl": "https://www.lg.com/eg_ar/support/product-support/cs-55QNED85B6T.AFU/",
     "sourceType": "Official",
-    "verificationStatus": "Unverified",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-15",
     "imageUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned85/gp1/gallery/65-qned85/gallery/55_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
     "imageSourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned-evo/55qned85b6t/",
-    "imageVerifiedDate": "2026-11-18"
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-008",
@@ -761,13 +774,14 @@ export const cairoSalesProducts: Product[] = [
     "officialProductUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/65qned72b6t/",
     "sourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/65qned72b6t/",
     "sourceType": "Official",
-    "verificationStatus": "Unverified",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-15",
     "imageUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned/qned70/gp1/gallery/65-qned70/gallery/65_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
     "imageSourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/65qned72b6t/",
-    "imageVerifiedDate": "2026-11-18"
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-009",
@@ -784,13 +798,14 @@ export const cairoSalesProducts: Product[] = [
     "officialProductUrl": "https://www.lg.com/eg_ar/tv-soundbars/nano-4k-uhd/65nu850b6la/",
     "sourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/nano-4k-uhd/65nu850b6la/",
     "sourceType": "Official",
-    "verificationStatus": "Unverified",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-15",
     "imageUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/nano-4k-uhd/nu85/gp1/gallery/65-nu85/gallery/65_2010.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
     "imageSourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/nano-4k-uhd/65nu850b6la/",
-    "imageVerifiedDate": "2026-11-18"
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-010",
@@ -807,13 +822,14 @@ export const cairoSalesProducts: Product[] = [
     "officialProductUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/50qned72b6t/",
     "sourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/50qned72b6t/",
     "sourceType": "Official",
-    "verificationStatus": "Unverified",
+    "verificationStatus": "Partially Verified",
+    "verifiedDate": "2026-12-01",
     "published": true,
     "createdAt": "2026-11-15",
     "updatedAt": "2026-11-15",
     "imageUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned/qned70/gp1/gallery/50-qned70/gallery/50_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
     "imageSourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/50qned72b6t/",
-    "imageVerifiedDate": "2026-11-18"
+    "imageVerifiedDate": "2026-12-01"
   },
   {
     "id": "cs-011",
@@ -2680,10 +2696,11 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 77804,
     "currency": "EGP",
     "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — قائمة منقولة قدمها المستخدم؛ يلزم التحقق من صفحة المنتج",
+    "source": "Cairo Sales — user-supplied list; historical 2026-11-15; unverified; no direct source URL",
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "verificationStatus": "Unverified",
+    "isHistorical": true,
     "createdAt": "2026-11-15T00:00:00Z"
   },
   {
@@ -2692,10 +2709,11 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 73990,
     "currency": "EGP",
     "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — قائمة منقولة قدمها المستخدم؛ يلزم التحقق من صفحة المنتج",
+    "source": "Cairo Sales — user-supplied list; historical 2026-11-15; unverified; no direct source URL",
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "verificationStatus": "Unverified",
+    "isHistorical": true,
     "createdAt": "2026-11-15T00:00:00Z"
   },
   {
@@ -2704,10 +2722,11 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 63839,
     "currency": "EGP",
     "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — قائمة منقولة قدمها المستخدم؛ يلزم التحقق من صفحة المنتج",
+    "source": "Cairo Sales — user-supplied list; historical 2026-11-15; unverified; no direct source URL",
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "verificationStatus": "Unverified",
+    "isHistorical": true,
     "createdAt": "2026-11-15T00:00:00Z"
   },
   {
@@ -2716,7 +2735,7 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 57949,
     "currency": "EGP",
     "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — قائمة منقولة قدمها المستخدم؛ يلزم التحقق من صفحة المنتج",
+    "source": "Cairo Sales — user-supplied list; historical 2026-11-15; unverified; no direct source URL",
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "isHistorical": true,
@@ -2729,7 +2748,7 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 48887,
     "currency": "EGP",
     "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — قائمة منقولة قدمها المستخدم؛ يلزم التحقق من صفحة المنتج",
+    "source": "Cairo Sales — user-supplied list; historical 2026-11-15; unverified; no direct source URL",
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "isHistorical": true,
@@ -2742,7 +2761,7 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 38999,
     "currency": "EGP",
     "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — قائمة منقولة قدمها المستخدم؛ يلزم التحقق من صفحة المنتج",
+    "source": "Cairo Sales — user-supplied list; historical 2026-11-15; unverified; no direct source URL",
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "isHistorical": true,
@@ -2755,7 +2774,7 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 38149,
     "currency": "EGP",
     "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — قائمة منقولة قدمها المستخدم؛ يلزم التحقق من صفحة المنتج",
+    "source": "Cairo Sales — user-supplied list; historical 2026-11-15; unverified; no direct source URL",
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "isHistorical": true,
@@ -2768,7 +2787,7 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 32499,
     "currency": "EGP",
     "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — قائمة منقولة قدمها المستخدم؛ يلزم التحقق من صفحة المنتج",
+    "source": "Cairo Sales — user-supplied list; historical 2026-11-15; unverified; no direct source URL",
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "isHistorical": true,
@@ -2781,7 +2800,7 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 28879,
     "currency": "EGP",
     "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — قائمة منقولة قدمها المستخدم؛ يلزم التحقق من صفحة المنتج",
+    "source": "Cairo Sales — user-supplied list; historical 2026-11-15; unverified; no direct source URL",
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "isHistorical": true,
@@ -2794,7 +2813,7 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 24443,
     "currency": "EGP",
     "priceType": "Unverified Market Price",
-    "source": "Cairo Sales — قائمة منقولة قدمها المستخدم؛ يلزم التحقق من صفحة المنتج",
+    "source": "Cairo Sales — user-supplied list; historical 2026-11-15; unverified; no direct source URL",
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "isHistorical": true,
@@ -4436,10 +4455,10 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 1299,
     "currency": "EGP",
     "priceType": "Trusted Market Price",
-    "source": "Carrefour Egypt direct product page — exact Mienta HM13729A, EGP 1,299 including VAT, 28% offer and delivery Tuesday 12–4 PM displayed; checked 2026-11-30.",
+    "source": "Carrefour Egypt direct page rechecked 2026-12-01: exact HM13729A, EGP 1,299 including VAT and 28% offer; same page surfaced EGP 1,399 in search results, so regional price variation remains unresolved; Partially Verified.",
     "sourceUrl": "https://www.carrefouregypt.com/mafegy/en/blender/mienta-hand-mixer-hm13729a-500w/p/654377",
     "priceDate": "2026-11-30",
-    "verificationStatus": "Verified",
+    "verificationStatus": "Partially Verified",
     "isHistorical": false,
     "createdAt": "2026-11-30T00:00:00Z"
   },
@@ -4462,10 +4481,10 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 1308,
     "currency": "EGP",
     "priceType": "Trusted Market Price",
-    "source": "Jumia Egypt direct page — exact Top Chef 35 cm Black, model T-6223008052909 / GTIN 06223008052909; EGP 1,308, 3 units left, Add to Cart, seller top chef Elzenouk, 3-year warranty; checked 2026-11-30. Page delivery date shown as 29 Nov (past) and is not relied upon.",
+    "source": "Jumia Egypt direct page for exact Top Chef 35 cm black tray/model T-6223008052909, EGP 1,308 and 3 units left captured 2026-11-30; page inaccessible on 2026-12-01, so price and availability remain approximate and Partially Verified.",
     "sourceUrl": "https://www.jumia.com.eg/ar/top-chef-oblong-tray-size-35-black-130365593.html",
     "priceDate": "2026-11-30",
-    "verificationStatus": "Verified",
+    "verificationStatus": "Partially Verified",
     "isHistorical": false,
     "createdAt": "2026-11-30T00:00:00Z"
   },
@@ -4930,6 +4949,33 @@ export const cairoSalesCookwareProducts: Product[] = [
 
 ];
 
+
+  {
+    "id": "cs-price-251",
+    "productId": "cs-001",
+    "price": 86449,
+    "currency": "EGP",
+    "priceType": "Unverified Market Price",
+    "source": "Cairo Sales — original list price embedded in prior product note; historical, unverified, no direct source URL",
+    "sourceUrl": "",
+    "priceDate": "2026-11-15",
+    "verificationStatus": "Unverified",
+    "isHistorical": true,
+    "createdAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "cs-price-252",
+    "productId": "cs-003",
+    "price": 70932,
+    "currency": "EGP",
+    "priceType": "Unverified Market Price",
+    "source": "Cairo Sales — original list price embedded in prior product note; historical, unverified, no direct source URL",
+    "sourceUrl": "",
+    "priceDate": "2026-11-15",
+    "verificationStatus": "Unverified",
+    "isHistorical": true,
+    "createdAt": "2026-12-01T00:00:00Z"
+  },
 export const cairoSalesCookwarePrices: PriceRecord[] = [
   {
     "id": "cs-price-066",
