@@ -92,6 +92,8 @@ const rows = [
     model: readSeed(block, 'model') || readSeed(block, 'sku'),
     verificationStatus: readSeed(block, 'verificationStatus') || 'Missing',
     sourceUrl: readSeed(block, 'sourceUrl'),
+    officialProductUrl: readSeed(block, 'officialProductUrl'),
+    verifiedDate: readSeed(block, 'verifiedDate'),
     imageUrl: readSeed(block, 'imageUrl'),
     imageSourceUrl: readSeed(block, 'imageSourceUrl'),
     imageVerifiedDate: readSeed(block, 'imageVerifiedDate'),
@@ -112,6 +114,8 @@ const rows = [
   model: read(block, 'model') || read(block, 'sku'),
   verificationStatus: read(block, 'verificationStatus') || 'Missing',
   sourceUrl: read(block, 'sourceUrl'),
+  officialProductUrl: read(block, 'officialProductUrl'),
+  verifiedDate: read(block, 'verifiedDate'),
   imageUrl: read(block, 'imageUrl'),
   imageSourceUrl: read(block, 'imageSourceUrl'),
   imageVerifiedDate: read(block, 'imageVerifiedDate'),
@@ -243,9 +247,43 @@ const imageSourceMetadataGaps = rows.filter(row => row.imageUrl && (!row.imageSo
 const productsMissingCoreFields = rows.filter(row => !row.name || !row.brandId || !row.categoryId);
 const categoryCoverage = Object.entries(counts('categoryId')).map(([categoryId, productCount]) => ({ categoryId, productCount }));
 
+// Export a complete product-verification register from the same parsed rows used by the audit.
+// Keep product IDs and verification statuses explicit; an empty field here is a report failure,
+// not a reason to silently publish a partial CSV.
+const productVerificationColumns = [
+  'productId','name','brandId','model','verificationStatus','verifiedDate',
+  'sourceUrl','officialProductUrl','imageUrl','imageCandidateUrl','availability',
+];
+const productVerificationRows = rows.map(row => ({
+  productId: row.id,
+  name: row.name,
+  brandId: row.brandId,
+  model: row.model,
+  verificationStatus: row.verificationStatus,
+  verifiedDate: row.verifiedDate,
+  sourceUrl: row.sourceUrl,
+  officialProductUrl: row.officialProductUrl,
+  imageUrl: row.imageUrl,
+  imageCandidateUrl: row.imageCandidateUrl,
+  availability: row.availability,
+}));
+const invalidProductVerificationRows = productVerificationRows
+  .filter(row => !row.productId || !row.name || !row.brandId || !row.model || !row.sourceUrl
+    || !['Verified', 'Partially Verified', 'Unverified'].includes(row.verificationStatus))
+  .map(row => ({
+    productId: row.productId,
+    name: row.name,
+    missingFields: productVerificationColumns.filter(key => {
+      if (key === 'verifiedDate' || key === 'officialProductUrl' || key === 'imageUrl' || key === 'imageCandidateUrl' || key === 'availability') return false;
+      return !String(row[key] ?? '').trim();
+    }),
+  }));
+
 const summary = {
   generatedAt: new Date().toISOString(),
   products: rows.length,
+  productVerificationReportRows: productVerificationRows.length,
+  invalidProductVerificationRows,
   priceHistoryRecords: priceBlocks.length,
   uniquePriceRecordIds: new Set(priceIds).size,
   duplicatePriceIds,
@@ -324,6 +362,7 @@ const writeCsv = (filename, columns, data) => {
   }).join(','))].join('\n');
   fs.writeFileSync(path.join(outDir, filename), body + '\n');
 };
+writeCsv('catalog-product-verification.csv', productVerificationColumns, productVerificationRows);
 writeCsv('catalog-model-collisions.csv', ['brandId','model','products'], duplicateBrandModelPairs);
 writeCsv('catalog-brand-reference-gaps.csv', ['id','name','officialUrl','logo','sourceStatus'], brandsWithoutOfficialReference);
 writeCsv('catalog-brand-directory-reference-gaps.csv', ['name','officialUrl','logo','sourceStatus'], brandDirectoryReferenceGaps);
@@ -335,6 +374,6 @@ writeCsv('catalog-missing-brand-references.csv', ['id','name','brandId'], missin
 writeCsv('catalog-price-metadata-gaps.csv', ['id','source','sourceUrl','priceDate'], priceMetadataGaps);
 writeCsv('catalog-invalid-price-dates.csv', ['id','priceDate','issue'], [...invalidPriceDates, ...futurePriceDates]);
 console.log(JSON.stringify(summary, null, 2));
-if (duplicatePriceIds.length || duplicateProductIds.length || orphanPriceProductIds.length || productsMissingCoreFields.length || imageSourceMetadataGaps.length) {
-  throw new Error(`Catalog integrity failure: duplicate price IDs [${duplicatePriceIds.join(', ')}], duplicate product IDs [${duplicateProductIds.join(', ')}], orphan price product IDs [${orphanPriceProductIds.join(', ')}], missing core fields [${productsMissingCoreFields.map(row => row.id).join(', ')}], image-source metadata gaps [${imageSourceMetadataGaps.map(row => row.id).join(', ')}]`);
+if (duplicatePriceIds.length || duplicateProductIds.length || orphanPriceProductIds.length || productsMissingCoreFields.length || imageSourceMetadataGaps.length || invalidProductVerificationRows.length) {
+  throw new Error(`Catalog integrity failure: duplicate price IDs [${duplicatePriceIds.join(', ')}], duplicate product IDs [${duplicateProductIds.join(', ')}], orphan price product IDs [${orphanPriceProductIds.join(', ')}], missing core fields [${productsMissingCoreFields.map(row => row.id).join(', ')}], image-source metadata gaps [${imageSourceMetadataGaps.map(row => row.id).join(', ')}], invalid product verification report rows [${invalidProductVerificationRows.map(row => row.productId || row.name).join(', ')}]`);
 }
