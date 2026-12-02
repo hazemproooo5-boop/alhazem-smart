@@ -690,11 +690,11 @@ export const cairoSalesProducts: Product[] = [
     "brandId": "lg",
     "manufacturerId": "lg-manufacturer",
     "categoryId": "tv",
-    "model": "75 QNED72B6T",
-    "sku": "75 QNED72B6T",
+    "model": "75QNED72B6T",
+    "sku": "75QNED72B6T",
     "description": "تلفزيون LG QNED AI QNED72 Mini LED مقاس 75 بوصة، موديل 75QNED72B6T. تمت مطابقة الموديل مع صفحة LG Egypt الرسمية. السعر والتوفر المحلي يحتاجان تحققاً مستقلاً قبل الاعتماد.",
     "specifications": {"نوع الشاشة":"QNED Mini LED","المقاس":"75 بوصة","الدقة":"4K Ultra HD (3840 × 2160)","النظام":"webOS 26","المصدر الفني":"صفحة LG Egypt الرسمية"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
+    "availability": "صفحة Sharaf DG تعرض Add to Cart؛ فُحصت 2026-12-02، ويظل تأكيد الطلب النهائي خاضعاً لإتمام الشراء.",
     "officialProductUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/75qned72b6t/",
     "sourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/75qned72b6t/",
     "sourceType": "Official",
@@ -702,7 +702,7 @@ export const cairoSalesProducts: Product[] = [
     "verifiedDate": "2026-12-01",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-02",
     "imageUrl": "https://www.lg.com/content/dam/channel/wcms/1-channel/eg_ar/ms/lgcom/2026/tv-audio-video/tv/qned/qned70/gp1/gallery/75-qned70/gallery/75_.jpg/jcr%3Acontent/renditions/thum-1600x1062.jpeg?w=800",
     "imageSourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/75qned72b6t/",
     "imageVerifiedDate": "2026-12-01"
@@ -7070,5 +7070,18 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "verificationStatus": "Partially Verified",
     "isHistorical": true,
     "createdAt": "2026-12-02T21:10:00+02:00"
+  },
+  {
+    "id": "cs-price-297",
+    "productId": "cs-005",
+    "price": 48990,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Sharaf DG direct product page — exact LG 75QNED72B6T; EGP 48,990 inclusive of VAT; Add to Cart displayed; seller Sharaf DG; delivery estimate shown for 06 Dec; checked 2026-12-02. Price verified as a current seller offer; product verification status remains unchanged.",
+    "sourceUrl": "https://egypt.sharafdg.com/product/lg-75inch-qned-ai-mini-led-qned72b-4k-smart-tv-magic-remote-hdr10-webos26-2026-75qned72b6t/",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-02T21:25:00+02:00"
   }
 ];
