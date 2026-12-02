@@ -2348,15 +2348,15 @@ export const cairoSalesProducts: Product[] = [
     "الأبعاد": "25 × 18 × 24 سم",
     "الألوان": "بيج وأسود ورمادي داكن وألوان أخرى بحسب الصفحة"
   },
-  "availability": "صفحة Max Plast تعرض حالة Sold Out وقت التحقق؛ لا يُعرض كمتاح للبيع حتى تحديث المخزون.",
+  "availability": "صفحة Max Plast تعرض 110 جنيه تقريباً وزر Add to Cart؛ لكنها تنص على أن توافر اللون يعتمد على المخزون وأن الشركة ستتواصل لتأكيد بديل إذا لم يتوفر اللون المختار. السعر ملاحظة مباشرة جزئية فقط، ولا يُعرض كعرض متاح مؤكداً.",
   "officialProductUrl": "https://www.max-plast.com/products/multi-storage-box-7l",
   "sourceUrl": "https://www.max-plast.com/products/multi-storage-box-7l",
   "sourceType": "Official",
   "verificationStatus": "Partially Verified",
-  "verifiedDate": "2026-12-01",
+  "verifiedDate": "2026-12-02",
   "published": true,
   "createdAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "imageUrl": "https://www.max-plast.com/cdn/shop/files/1038.jpg?v=1778318386&width=1946",
   "imageSourceUrl": "https://www.max-plast.com/products/multi-storage-box-7l",
   "imageVerifiedDate": "2026-12-01"
@@ -2469,15 +2469,15 @@ export const cairoSalesProducts: Product[] = [
     "غسالة الأطباق": "الرف العلوي فقط",
     "ملاحظة المصدر": "العنوان يذكر 3 قطع والوصف يذكر أيضاً 5 أحجام؛ يلزم تأكيد العدد"
   },
-  "availability": "صفحة Max Plast تعرض Sold Out وقت التحقق؛ يلزم تأكيد المخزون قبل البيع.",
+  "availability": "صفحة Max Plast تعرض 65 جنيهاً تقريباً وزر Add to Cart؛ لكنها تنص على أن توافر اللون يعتمد على المخزون. كما يتعارض وصف الصفحة بين طقم 3 قطع وذكر 5 أحجام؛ يلزم تأكيد عدد القطع والمخزون قبل البيع.",
   "officialProductUrl": "https://www.max-plast.com/products/rectangular-food-container-set-of-3-pc",
   "sourceUrl": "https://www.max-plast.com/products/rectangular-food-container-set-of-3-pc",
   "sourceType": "Official",
   "verificationStatus": "Partially Verified",
-  "verifiedDate": "2026-12-01",
+  "verifiedDate": "2026-12-02",
   "published": true,
   "createdAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "imageUrl": "https://www.max-plast.com/cdn/shop/files/004.jpg?v=1778318313&width=1946",
   "imageSourceUrl": "https://www.max-plast.com/products/rectangular-food-container-set-of-3-pc",
   "imageVerifiedDate": "2026-12-01"
@@ -7018,5 +7018,31 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "verificationStatus": "Partially Verified",
     "isHistorical": true,
     "createdAt": "2026-12-02T00:00:00+02:00"
+  },
+  {
+    "id": "cs-price-293",
+    "productId": "cs-095",
+    "price": 110,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Max Plast official direct product page — exact Multi Storage Box 7L, selected Beige SKU 0066-MULTI-BEIGE; EGP 110 displayed; Add to Cart shown, but seller states color availability depends on stock and will confirm alternatives if selected color is unavailable; price observation only, not confirmed sellable stock; checked 2026-12-02.",
+    "sourceUrl": "https://www.max-plast.com/products/multi-storage-box-7l",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-02T21:00:00+02:00"
+  },
+  {
+    "id": "cs-price-294",
+    "productId": "cs-099",
+    "price": 65,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Max Plast official direct product page — exact Rectangular food container set of 3 pc, selected Dark Gray SKU 0360-DARKGRAY; EGP 65 displayed; Add to Cart shown, but seller states color availability depends on stock and will confirm alternatives if selected color is unavailable; page description also conflicts on set count (3 vs 5); price observation only, not confirmed sellable stock; checked 2026-12-02.",
+    "sourceUrl": "https://www.max-plast.com/products/rectangular-food-container-set-of-3-pc",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-02T21:00:00+02:00"
   }
 ];
