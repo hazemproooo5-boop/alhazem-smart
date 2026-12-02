@@ -105,3 +105,9 @@
 - **MarkPlast 6-Piece Spice Containers with Stand (cs-102):** صفحة المنتج المباشرة تعرض 265 جنيهاً تقريباً (بدلاً من 320) وتضع حالة Sold Out؛ أُضيفت ملاحظة تاريخية فقط.
   - https://markplastegy.com/products/6-piece-spice-containers-with-stand
 - لا تدخل الملاحظتان في أسعار العرض الحالية، ولا تتغير قائمة المنتجات التي لا تملك ملاحظة سعر مباشرة حالية. تاريخ التحقق: 2 ديسمبر 2026.
+
+## متابعة LG QNED — 2 ديسمبر 2026
+
+- **LG 75QNED72B6T (cs-005):** صفحة المنتج المباشرة لدى Sharaf DG تعرض 48,990 جنيهاً تقريباً شاملاً ضريبة القيمة المضافة، وتعرض Add to Cart، مع اسم البائع Sharaf DG وتقدير توصيل 6 ديسمبر. تم تسجيل السعر Verified كملاحظة سعر حالية فقط؛ حالة تحقق المنتج بقيت Partially Verified ولم تُرفع.
+  - https://egypt.sharafdg.com/product/lg-75inch-qned-ai-mini-led-qned72b-4k-smart-tv-magic-remote-hdr10-webos26-2026-75qned72b6t/
+- صُحح تنسيق الموديل في الكتالوج من `75 QNED72B6T` إلى `75QNED72B6T` لمطابقة رقم الطراز في صفحة البائع والمصنّع. لم تُحذف أي بيانات أو سجلات.
