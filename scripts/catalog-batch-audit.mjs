@@ -71,6 +71,8 @@ const readSeed = (block, key) => {
   const match = block.match(new RegExp(`\\b${key}:\\s*'([^']*)'`));
   return match?.[1] ?? '';
 };
+const readArray = (block, key) => { const match = block.match(new RegExp('"' + key + '"\\s*:\\s*\\[([\\s\\S]*?)\\]')); return match ? [...match[1].matchAll(/"([^"\\]*(?:\\.[^"\\]*)*)"/g)].map(m => m[1]) : []; };
+const readSeedArray = (block, key) => { const match = block.match(new RegExp('\\b' + key + '\\s*:\\s*\\[([\\s\\S]*?)\\]')); return match ? [...match[1].matchAll(/'([^']*)'|"([^"\\]*(?:\\.[^"\\]*)*)"/g)].map(m => m[1] ?? m[2]) : []; };
 const catalogPriceBlocks = priceSections.flatMap(section => parseObjects(section.source));
 const seedPriceSection = seedSource.match(/export const prices: PriceRecord\[\] = \[([\s\S]*?)\n\];/);
 if (!seedPriceSection) throw new Error('seed prices declaration not found');
@@ -93,6 +95,11 @@ const rows = [
     imageUrl: readSeed(block, 'imageUrl'),
     imageSourceUrl: readSeed(block, 'imageSourceUrl'),
     imageVerifiedDate: readSeed(block, 'imageVerifiedDate'),
+    imageCandidateUrl: readSeed(block, 'imageCandidateUrl'),
+    imageCandidateSourceUrl: readSeed(block, 'imageCandidateSourceUrl'),
+    imageCandidateUrls: readSeedArray(block, 'imageCandidateUrls'),
+    imageCandidateSourceUrls: readSeedArray(block, 'imageCandidateSourceUrls'),
+    imageCandidateNotes: readSeedArray(block, 'imageCandidateNotes'),
     availability: readSeed(block, 'availability'),
     published: /published:\s*true/.test(block),
     hasSpecifications: /specifications:\s*\{\s*['\"]/.test(block),
@@ -108,6 +115,11 @@ const rows = [
   imageUrl: read(block, 'imageUrl'),
   imageSourceUrl: read(block, 'imageSourceUrl'),
   imageVerifiedDate: read(block, 'imageVerifiedDate'),
+  imageCandidateUrl: read(block, 'imageCandidateUrl'),
+  imageCandidateSourceUrl: read(block, 'imageCandidateSourceUrl'),
+  imageCandidateUrls: readArray(block, 'imageCandidateUrls'),
+  imageCandidateSourceUrls: readArray(block, 'imageCandidateSourceUrls'),
+  imageCandidateNotes: readArray(block, 'imageCandidateNotes'),
   availability: read(block, 'availability'),
   published: /"published"\s*:\s*true/.test(block),
   hasSpecifications: /"specifications"\s*:\s*\{\s*"/.test(block),
@@ -219,6 +231,13 @@ const brandDirectoryReferenceGaps = brandNames.map(name => {
   const record = brandMetadataByName.get(normalizeBrandName(name));
   return { name, officialUrl: record?.officialUrl || '', logo: record?.logo || '', sourceStatus: record?.sourceStatus || 'Monitoring' };
 }).filter(brand => !brand.officialUrl || !brand.logo);
+const imageCandidateRows = rows.flatMap(row => {
+  const urls = [...new Set([row.imageCandidateUrl, ...(row.imageCandidateUrls || [])].filter(Boolean))];
+  const sources = [row.imageCandidateSourceUrl, ...(row.imageCandidateSourceUrls || [])];
+  const notes = row.imageCandidateNotes || [];
+  return urls.map((candidateUrl, i) => ({ productId: row.id, name: row.name, model: row.model, verificationStatus: row.verificationStatus, candidateUrl, candidateSourceUrl: sources[i] || sources[0] || '', note: notes[i] || notes[0] || '', sourceUrl: row.sourceUrl }));
+});
+const imageCandidatesForMissingImages = rows.filter(row => !row.imageUrl && (row.imageCandidateUrl || (row.imageCandidateUrls || []).length)).map(row => ({ productId: row.id, name: row.name, model: row.model, sourceUrl: row.sourceUrl, candidateUrls: [...new Set([row.imageCandidateUrl, ...(row.imageCandidateUrls || [])].filter(Boolean))], candidateSourceUrls: [row.imageCandidateSourceUrl, ...(row.imageCandidateSourceUrls || [])].filter(Boolean), notes: row.imageCandidateNotes || [] }));
 const imageSourceMetadataGaps = rows.filter(row => row.imageUrl && (!row.imageSourceUrl || !row.imageVerifiedDate))
   .map(({ id, name, imageUrl, imageSourceUrl, imageVerifiedDate }) => ({ id, name, imageUrl, imageSourceUrl, imageVerifiedDate }));
 const productsMissingCoreFields = rows.filter(row => !row.name || !row.brandId || !row.categoryId);
@@ -246,6 +265,9 @@ const summary = {
   },
   imageSourceMetadataGaps,
   imageSourceMetadataGapCount: imageSourceMetadataGaps.length,
+  imageCandidateProductsCount: new Set(imageCandidateRows.map(row => row.productId)).size,
+  imageCandidateUrlsCount: imageCandidateRows.length,
+  imageCandidatesForMissingImages,
   productsMissingCoreFields,
   categoryCoverage,
   orphanPriceProductIds,
@@ -292,7 +314,7 @@ const summary = {
 const outDir = 'reports';
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, 'catalog-audit-summary.json'), JSON.stringify(summary, null, 2) + '\n');
-const columns = ['id','name','brandId','categoryId','model','verificationStatus','sourceUrl','imageUrl','imageSourceUrl','imageVerifiedDate','availability','published','hasSpecifications'];
+const columns = ['id','name','brandId','categoryId','model','verificationStatus','sourceUrl','imageUrl','imageSourceUrl','imageVerifiedDate','imageCandidateUrl','imageCandidateSourceUrl','imageCandidateUrls','imageCandidateSourceUrls','imageCandidateNotes','availability','published','hasSpecifications'];
 const csv = [columns.join(','), ...rows.map(row => columns.map(key => '"' + String(row[key] ?? '').replaceAll('"','""') + '"').join(','))].join('\n');
 fs.writeFileSync(path.join(outDir, 'catalog-audit.csv'), csv + '\n');
 const writeCsv = (filename, columns, data) => {
@@ -306,6 +328,7 @@ writeCsv('catalog-model-collisions.csv', ['brandId','model','products'], duplica
 writeCsv('catalog-brand-reference-gaps.csv', ['id','name','officialUrl','logo','sourceStatus'], brandsWithoutOfficialReference);
 writeCsv('catalog-brand-directory-reference-gaps.csv', ['name','officialUrl','logo','sourceStatus'], brandDirectoryReferenceGaps);
 writeCsv('catalog-image-source-metadata-gaps.csv', ['id','name','imageUrl','imageSourceUrl','imageVerifiedDate'], imageSourceMetadataGaps);
+writeCsv('catalog-image-candidate-review.csv', ['productId','name','model','verificationStatus','candidateUrl','candidateSourceUrl','note','sourceUrl'], imageCandidateRows);
 writeCsv('catalog-category-coverage.csv', ['categoryId','productCount'], categoryCoverage);
 writeCsv('catalog-missing-core-fields.csv', ['id','name','brandId','categoryId'], productsMissingCoreFields);
 writeCsv('catalog-missing-brand-references.csv', ['id','name','brandId'], missingBrandReferences);
