@@ -2243,7 +2243,7 @@ export const cairoSalesProducts: Product[] = [
   "categoryId": "air-fryers",
   "model": "FAF-D2400B",
   "sku": "500017936",
-  "description": "قلاية فرن Fresh بسعة 20 لتر وقدرة 1500 وات؛ صفحة Fresh Egypt الرسمية تسمي المنتج FAF-D2400B وتعرض ستة عناصر تسخين ومروحتين للتوزيع وشواية وإضاءة داخلية.",
+  "description": "قلاية فرن Fresh سعة 20 لتر وقدرة 1500 وات؛ صفحة Fresh Egypt الرسمية تطابق عنوان FAF-D2400B ورقم المنتج 500017936، وتعرض 3 وحدات. توجد صفحة Fresh أخرى تستخدم تسمية FAF-D2400B مع رقم 500017962 ومواصفات مختلفة (9 لتر/2400 وات)، لذلك يظل سجل المنتج Partially Verified إلى حين تأكيد الشركة فصل النسختين. السعر موثق للرقم 500017936 فقط.",
   "specifications": {
     "القدرة": "1500 وات",
     "السعة": "20 لتر",
@@ -2255,7 +2255,7 @@ export const cairoSalesProducts: Product[] = [
     "الضمان": "سنة داخلي وسنة خارجي وفق تفاصيل الصفحة"
   },
   "warranty": "سنة ضمان داخلي وسنة ضمان خارجي وفق صفحة Fresh Egypt.",
-  "availability": "صفحة Fresh Egypt الرسمية تعرض المنتج وخيارات الشراء؛ يجب تأكيد المخزون قبل قبول الطلب.",
+  "availability": "فحص مباشر 2 ديسمبر 2026 لدى Fresh Egypt: صفحة المنتج بعنوان FAF-D2400B ورقم المنتج 500017936 تعرض 3,738.15 جنيه تقريباً و3 وحدات متبقية، وسعة 20 لتر وقدرة 1500 وات وضمان سنة داخلي وخارجي. توجد صفحة رسمية أخرى بعنوان FAF-D2400B لكن برقم 500017962 وسعة 9 لتر وقدرة 2400 وات؛ لا تدمج النسختان. سجل السعر Verified للرقم 500017936 فقط، بينما تظل حالة المنتج Partially Verified لحين تأكيد الشركة. المصدر: https://fresh.com.eg/ar/products/air-fryer-fresh-2-door-9-l-faf-d2400b-1",
   "officialProductUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-2-door-9-l-faf-d2400b-1",
   "sourceUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-2-door-9-l-faf-d2400b-1",
   "sourceType": "Official",
@@ -2263,7 +2263,7 @@ export const cairoSalesProducts: Product[] = [
   "verifiedDate": "2026-12-01",
   "published": true,
   "createdAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "imageUrl": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/o/v/oven_air_fryer.jpg",
   "imageSourceUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-2-door-9-l-faf-d2400b-1",
   "imageVerifiedDate": "2026-12-01"
@@ -4951,7 +4951,7 @@ export const cairoSalesPrices: PriceRecord[] = [
     "productId": "cs-033",
     "price": 2939,
     "currency": "EGP",
-    "priceType": "Historical Listing Price",
+    "priceType": "Unverified Market Price",
     "source": "Gaballah Stores direct product page — exact Magefesa M-8429113111786; last displayed EGP 2,939 (regular EGP 3,266), but page shows Notify Me When Available / restock alert; historical listing only, not a current sellable offer; checked 2026-12-02.",
     "sourceUrl": "https://gaballah.com/ar/products/magefesa-6-piece-spanish-knife-set-black-stand-stainless-steel-chefs-knife-bread-knife-slicing-knife-utility-knife-paring-knife-holder",
     "priceDate": "2026-12-02",
@@ -5547,7 +5547,7 @@ export const cairoSalesSmallApplianceProducts: Product[] = [
     "categoryId": "appliances",
     "model": "CH700",
     "sku": "CH700",
-    "description": "كبة Fresh CH-700 بسعة 2 لتر وقدرة 700 وات؛ صفحة Fresh Egypt الرسمية تطابق الموديل وتعرض وحدة واحدة متبقية وضمان سنة داخلياً وخارجياً. إجمالي الدفع قد يتغير حسب وسيلة السداد.",
+    "description": "كبة Fresh CH-700 بسعة 2 لتر وقدرة 700 وات؛ صفحة Fresh Egypt الرسمية تطابق الموديل والقدرة والسعة والضمان. فحص 2 ديسمبر يعرض السعر وخيارات الشراء، لكنه لا يعرض كمية مخزون صريحة؛ لذلك يظل سجل السعر Partially Verified وحالة المنتج Unverified.",
     "specifications": {
       "الصنف الفرعي": "كبة",
       "السعة": "2 لتر",
@@ -5555,7 +5555,7 @@ export const cairoSalesSmallApplianceProducts: Product[] = [
       "الضمان الخارجي": "سنة",
       "الضمان الداخلي": "سنة"
     },
-     "availability": "مراجعة مباشرة 25 نوفمبر 2026: Fresh Egypt يعرض CH-700 بسعر 1,478.25 جنيه؛ وحدة واحدة، إضافة للسلة وضمان داخلي/خارجي سنة. سجل السعر Verified؛ المنتج Unverified. المصدر: https://fresh.com.eg/ar/products/fresh-chopper-ch-700-2-liters-700-w",
+     "availability": "فحص مباشر 2 ديسمبر 2026 لدى Fresh Egypt: السعر 1,478.25 جنيه تقريباً، مع Buy Now وAdd to Cart، لكن الصفحة لا تعرض كمية مخزون صريحة؛ لذلك السعر Partially Verified ولا يُعامل كعرض مؤكد التوفر. ملاحظة 25 نوفمبر التي ذكرت وحدة واحدة محفوظة كتاريخ سابق فقط. المصدر: https://fresh.com.eg/en/products/fresh-chopper-ch-700-2-liters-700-w",
     "warranty": "سنة ضمان داخلي وسنة ضمان خارجي وفق صفحة Fresh Egypt الرسمية.",
     "officialProductUrl": "https://fresh.com.eg/ar/products/fresh-chopper-ch-700-2-liters-700-w",
     "sourceUrl": "https://fresh.com.eg/ar/products/fresh-chopper-ch-700-2-liters-700-w",
@@ -5563,7 +5563,7 @@ export const cairoSalesSmallApplianceProducts: Product[] = [
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-02",
     "imageUrl": "https://be.fresh.com.eg/media/catalog/product/cache/6fdb9282313a7e48374fe05a5418029a/7/0/700-side-2.png",
     "imageSourceUrl": "https://fresh.com.eg/ar/products/fresh-chopper-ch-700-2-liters-700-w",
     "imageVerifiedDate": "2026-11-18"
@@ -6913,6 +6913,33 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "verificationStatus": "Partially Verified",
     "isHistorical": true,
     "createdAt": "2026-12-02T08:00:00+02:00"
+  }
+,
+{
+    "id": "cs-price-285",
+    "productId": "cs-092",
+    "price": 3738.15,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Fresh Egypt official direct product page — exact page title FAF-D2400B; SKU 500017936; EGP 3,738.15; 3 left; 20L/1500W; 1-year internal/external warranty; checked 2026-12-02. A separate page uses the same model label for SKU 500017962 (9L/2400W), so this observation is tied strictly to SKU 500017936.",
+    "sourceUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-2-door-9-l-faf-d2400b-1",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-02T09:00:00+02:00"
+  },
+{
+    "id": "cs-price-286",
+    "productId": "cs-079",
+    "price": 1478.25,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Fresh Egypt official direct product page — exact CH-700; product code 500017241; EGP 1,478.25; Add to Cart and Buy Now shown; no explicit stock count; 1-year internal/external warranty; checked 2026-12-02.",
+    "sourceUrl": "https://fresh.com.eg/en/products/fresh-chopper-ch-700-2-liters-700-w",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-02T09:00:00+02:00"
   }
 
 ];
