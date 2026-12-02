@@ -4958,7 +4958,7 @@ export const cairoSalesPrices: PriceRecord[] = [
     "verificationStatus": "Partially Verified",
     "isHistorical": true,
     "createdAt": "2026-12-02T00:00:00+02:00"
-  },,
+  },
   {
     "id": "cs-price-287",
     "productId": "cs-027",
