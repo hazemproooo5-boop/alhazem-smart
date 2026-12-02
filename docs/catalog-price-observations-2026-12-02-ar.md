@@ -98,3 +98,10 @@
   - رابط المنتج: https://www.max-plast.com/products/rectangular-food-container-set-of-3-pc
 - تاريخ التحقق لكلا الملاحظتين: 2 ديسمبر 2026. لم تُرفع حالة بيانات المنتج أو السعر إلى Verified، ولم يُحذف أي سجل تاريخي.
 
+## رصد تاريخي إضافي — 2 ديسمبر 2026
+
+- **MarkPlast Pastel Bowl 23cm (cs-097):** صفحة المنتج المباشرة تعرض 50 جنيهاً تقريباً وتضع حالة Sold Out؛ أُضيفت ملاحظة Partially Verified تاريخية فقط، دون اعتبار السعر حالياً.
+  - https://markplastegy.com/products/pastel-bowl-23cm
+- **MarkPlast 6-Piece Spice Containers with Stand (cs-102):** صفحة المنتج المباشرة تعرض 265 جنيهاً تقريباً (بدلاً من 320) وتضع حالة Sold Out؛ أُضيفت ملاحظة تاريخية فقط.
+  - https://markplastegy.com/products/6-piece-spice-containers-with-stand
+- لا تدخل الملاحظتان في أسعار العرض الحالية، ولا تتغير قائمة المنتجات التي لا تملك ملاحظة سعر مباشرة حالية. تاريخ التحقق: 2 ديسمبر 2026.
