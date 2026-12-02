@@ -2243,7 +2243,7 @@ export const cairoSalesProducts: Product[] = [
   "categoryId": "air-fryers",
   "model": "FAF-D2400B",
   "sku": "500017936",
-  "description": "قلاية فرن Fresh سعة 20 لتر وقدرة 1500 وات؛ صفحة Fresh Egypt الرسمية تطابق عنوان FAF-D2400B ورقم المنتج 500017936، وتعرض 3 وحدات. توجد صفحة Fresh أخرى تستخدم تسمية FAF-D2400B مع رقم 500017962 ومواصفات مختلفة (9 لتر/2400 وات)، لذلك يظل سجل المنتج Partially Verified إلى حين تأكيد الشركة فصل النسختين. السعر موثق للرقم 500017936 فقط.",
+  "description": "قلاية فرن Fresh سعة 20 لتر وقدرة 1500 وات؛ صفحة Fresh Egypt الرسمية تطابق عنوان FAF-D2400B ورقم المنتج 500017936، وتعرض 3 وحدات. توجد صفحة Fresh أخرى تستخدم تسمية FAF-D2400B مع رقم 500017962 ومواصفات مختلفة (9 لتر؛ القدرة غير معروضة في الصفحة)، لذلك يظل سجل المنتج Partially Verified إلى حين تأكيد الشركة فصل النسختين. السعر موثق للرقم 500017936 فقط.",
   "specifications": {
     "القدرة": "1500 وات",
     "السعة": "20 لتر",
@@ -6921,7 +6921,7 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "price": 3738.15,
     "currency": "EGP",
     "priceType": "Official Price",
-    "source": "Fresh Egypt official direct product page — exact page title FAF-D2400B; SKU 500017936; EGP 3,738.15; 3 left; 20L/1500W; 1-year internal/external warranty; checked 2026-12-02. A separate page uses the same model label for SKU 500017962 (9L/2400W), so this observation is tied strictly to SKU 500017936.",
+    "source": "Fresh Egypt official direct product page — exact page title FAF-D2400B; SKU 500017936; EGP 3,738.15; 3 left; 20L/1500W; 1-year internal/external warranty; checked 2026-12-02. A separate page uses the same model label for SKU 500017962 (9L; wattage not displayed on page), so this observation is tied strictly to SKU 500017936.",
     "sourceUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-2-door-9-l-faf-d2400b-1",
     "priceDate": "2026-12-02",
     "verificationStatus": "Verified",
