@@ -48,5 +48,6 @@ jobs:
             reports/catalog-invalid-price-dates.csv
             reports/catalog-brand-directory-reference-gaps.csv
             reports/catalog-image-source-metadata-gaps.csv
+            reports/catalog-image-candidate-review.csv
           retention-days: 30
           if-no-files-found: warn
