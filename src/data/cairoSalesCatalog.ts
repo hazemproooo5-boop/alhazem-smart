@@ -2408,15 +2408,15 @@ export const cairoSalesProducts: Product[] = [
     "الميكروويف": "آمن للاستخدام في الميكروويف وفق وصف الشركة",
     "الألوان": "أزرق ووردي ونعناعي وأصفر ورمادي"
   },
-  "availability": "صفحة MarkPlast تعرض خيارات الألوان Sold Out وقت التحقق؛ لا يُعرض كمتاح للبيع حتى تحديث المخزون.",
+  "availability": "صفحة MarkPlast تعرض 50 جنيهاً تقريباً لكنها تصنف المنتج Sold Out؛ السعر مرجع تاريخي فقط ولا يُعرض كسعر حالي.",
   "officialProductUrl": "https://markplastegy.com/products/pastel-bowl-23cm",
   "sourceUrl": "https://markplastegy.com/products/pastel-bowl-23cm",
   "sourceType": "Official",
   "verificationStatus": "Partially Verified",
-  "verifiedDate": "2026-12-01",
+  "verifiedDate": "2026-12-02",
   "published": true,
   "createdAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "imageUrl": "https://markplastegy.com/cdn/shop/files/plastic_bowl_popcorn.png?v=1793629988&width=1946",
   "imageSourceUrl": "https://markplastegy.com/products/pastel-bowl-23cm",
   "imageVerifiedDate": "2026-12-01"
@@ -2557,15 +2557,15 @@ export const cairoSalesProducts: Product[] = [
     "الوظيفة": "تنظيم التوابل وحفظها",
     "الألوان": "أسود شفاف ورمادي بحسب الخيارات"
   },
-  "availability": "توجد إشارات متعارضة في صفحة MarkPlast بين Sold Out وOnly 19 left in stock؛ لا تعتمد حالة التوفر قبل تأكيدها من المتجر.",
+  "availability": "صفحة MarkPlast تعرض 265 جنيهاً تقريباً لكنها تصنف المنتج Sold Out؛ السعر مرجع تاريخي فقط ولا يُعرض كسعر حالي.",
   "officialProductUrl": "https://markplastegy.com/products/6-piece-spice-containers-with-stand",
   "sourceUrl": "https://markplastegy.com/products/6-piece-spice-containers-with-stand",
   "sourceType": "Official",
   "verificationStatus": "Partially Verified",
-  "verifiedDate": "2026-12-01",
+  "verifiedDate": "2026-12-02",
   "published": true,
   "createdAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "imageUrl": "https://markplastegy.com/cdn/shop/files/6_pieces_with_rack.png?v=1785839516&width=1445",
   "imageSourceUrl": "https://markplastegy.com/products/6-piece-spice-containers-with-stand",
   "imageVerifiedDate": "2026-12-01"
@@ -7044,5 +7044,31 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "verificationStatus": "Partially Verified",
     "isHistorical": false,
     "createdAt": "2026-12-02T21:00:00+02:00"
+  },
+  {
+    "id": "cs-price-295",
+    "productId": "cs-097",
+    "price": 50,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "MarkPlast direct product page — exact Pastel Bowl 23cm; LE 50 displayed; page explicitly labels the product Sold out; historical reference only, not a current offer; checked 2026-12-02.",
+    "sourceUrl": "https://markplastegy.com/products/pastel-bowl-23cm",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-12-02T21:10:00+02:00"
+  },
+  {
+    "id": "cs-price-296",
+    "productId": "cs-102",
+    "price": 265,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "MarkPlast direct product page — exact 6-Piece Spice Containers with Stand; LE 265 (regular LE 320) displayed; page explicitly labels the product Sold out; historical reference only, not a current offer; checked 2026-12-02.",
+    "sourceUrl": "https://markplastegy.com/products/6-piece-spice-containers-with-stand",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-12-02T21:10:00+02:00"
   }
 ];
