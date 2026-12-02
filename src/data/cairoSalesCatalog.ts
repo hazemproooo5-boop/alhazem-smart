@@ -1440,14 +1440,14 @@ export const cairoSalesProducts: Product[] = [
     "sku": "M-8429113111786",
     "description": "طقم سكاكين Magefesa Blade من 6 قطع؛ كتالوج Magefesa الرسمي يطابق EAN 8429113111786 ورمز التصنيع 01CUTACO05N ويحدد مكونات السكاكين الخمس مع الحامل. صفحة Gaballah Egypt تعرض المنتج برقم M-8429113111786، ما يدعم تطابق النسخة المتداولة محلياً.",
     "specifications": {"السعر الأصلي بالقائمة":"3,266 EGP — غير معتمد","العلامة":"Magefesa","النوع":"Blade Knife Set","عدد القطع":"6 (5 سكاكين + حامل)","MGF Code":"01CUTACO05N","EAN-13":"8429113111786","الخامة":"شفرات ستانلس ستيل ومقابض مانعة للانزلاق","الأطوال":"20 سم Chef، 20 سم Slicing، 20 سم Bread، 9 سم Paring، 13 سم Utility","صفحة البائع المصري":"https://gaballah.com/ar/products/magefesa-6-piece-spanish-knife-set-black-stand-stainless-steel-chefs-knife-bread-knife-slicing-knife-utility-knife-paring-knife-knife-holder"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
+    "availability": "غير متوفر لدى Gaballah وقت التحقق 2 ديسمبر 2026؛ صفحة المنتج المطابقة للموديل M-8429113111786 تعرض آخر سعر 2,939 جنيه (قبل الخصم 3,266) لكنها تطلب إشعاراً عند إعادة التوفر. تم حفظ السعر كسجل تاريخي فقط ولا يعرض كسعر حالي. رابط البائع: https://gaballah.com/ar/products/magefesa-6-piece-spanish-knife-set-black-stand-stainless-steel-chefs-knife-bread-knife-slicing-knife-utility-knife-paring-knife-holder",
     "sourceUrl": "https://magefesa.com/wp-content/uploads/2022/02/CAT_MGF_ES_ING_2022_.pdf",
     "officialProductUrl": "https://magefesa.com/wp-content/uploads/2026/02/CAT-MGF-2026.pdf",
     "sourceType": "Official",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-02",
     "imageUrl": "https://resources.sears.com.mx/medios-plazavip/mkt/64c1452fb3002_71358rcvn2l_ac_sl1500_-1-jpg.jpg?qlty=75&scale=500",
     "imageSourceUrl": "https://www.sears.com.mx/producto/434550/juego-de-cuchillos-blade-6-pzas-c-base-de-madera-magefesa-8429113111786",
     "imageVerifiedDate": "2026-11-18"
@@ -1846,14 +1846,14 @@ export const cairoSalesProducts: Product[] = [
     "sku": "JBLPB330BLKUK",
     "description": "مكبر JBL PartyBox 330 باللون الأسود؛ صفحة JBL UK تطابق رقم الطلب JBLPB330BLKUK والباركود. المواصفات الرسمية تشمل حتى 18 ساعة تشغيل وIPX4 وBluetooth 6.0 وAuracast. لا يثبت المصدر ضمان أو توفر النسخة في مصر.",
     "specifications": {"السعر الأصلي بالقائمة":"44,999 EGP — غير معتمد","الموديل":"JBLPB330BLKUK","اللون":"أسود","عمر التشغيل":"حتى 18 ساعة","مقاومة الرذاذ":"IPX4","Bluetooth":"6.0","الميزات":"AI Sound Boost وAuracast وإضاءة متزامنة ومقبض بعجلات","المداخل":"ميكروفونان ومدخل جيتار","EAN-13":"1200130037573"},
-    "availability": "يحتاج تأكيد التوفر لدى المورد",
+    "availability": "متاح للطلب لدى Sharaf DG وقت التحقق 2 ديسمبر 2026؛ صفحة المنتج المطابقة للموديل JBLPB330BLKUK تعرض 32,999 جنيه شاملاً VAT، وزر Add to Cart، وموعد توصيل 3 ديسمبر إلى الجيزة/6 أكتوبر. لا تعرض الصفحة مدة الضمان. السعر خاص بهذا البائع ويظل تقريبياً حتى إتمام الطلب. رابط البائع: https://egypt.sharafdg.com/product/jbl-partybox-330-portable-bluetooth-speaker-black-jblpb330blkuk/",
     "sourceUrl": "https://uk.jbl.com/JBLPB330BLKUK.html",
     "officialProductUrl": "https://uk.jbl.com/JBLPB330BLKUK.html",
     "sourceType": "Official",
     "verificationStatus": "Unverified",
     "published": true,
     "createdAt": "2026-11-15",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-02",
     "imageUrl": "https://jp.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw433d3e05/LS_JBL_PARTYBOX_330_FRONT_BLACK_0032_x5.png?sh=1605&sw=1605",
     "imageSourceUrl": "https://uk.jbl.com/JBLPB330BLKUK.html",
     "imageVerifiedDate": "2026-11-17"
@@ -3108,6 +3108,7 @@ export const cairoSalesPrices: PriceRecord[] = [
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "verificationStatus": "Unverified",
+    "isHistorical": true,
     "createdAt": "2026-11-15T00:00:00Z"
   },
   {
@@ -3313,6 +3314,7 @@ export const cairoSalesPrices: PriceRecord[] = [
     "sourceUrl": "",
     "priceDate": "2026-11-15",
     "verificationStatus": "Unverified",
+    "isHistorical": true,
     "createdAt": "2026-11-15T00:00:00Z"
   },
   {
@@ -4079,11 +4081,11 @@ export const cairoSalesPrices: PriceRecord[] = [
     "price": 34999,
     "currency": "EGP",
     "priceType": "Trusted Market Price",
-    "source": "Sharaf DG direct page; exact JBLPB330BLKUK; EGP 34,999; VAT included; add-to-cart; delivery 24 Nov 2026; warranty not stated; checked 23 Nov 2026.",
+    "source": "Sharaf DG direct page; exact JBLPB330BLKUK; EGP 34,999 including VAT; add-to-cart and delivery 24 Nov 2026; checked 23 Nov 2026; superseded by EGP 32,999 direct observation on 2026-12-02; retained as historical.",
     "sourceUrl": "https://egypt.sharafdg.com/product/jbl-partybox-330-portable-bluetooth-speaker-black-jblpb330blkuk/",
     "priceDate": "2026-11-23",
     "verificationStatus": "Partially Verified",
-    "isHistorical": false,
+    "isHistorical": true,
     "createdAt": "2026-11-23T00:00:00+02:00"
   },
   {
@@ -4930,7 +4932,33 @@ export const cairoSalesPrices: PriceRecord[] = [
     "isHistorical": false,
     "createdAt": "2026-12-02T08:00:00+02:00"
   }
-
+ ,
+  {
+    "id": "cs-price-283",
+    "productId": "cs-050",
+    "price": 32999,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "Sharaf DG direct product page — exact JBLPB330BLKUK; EGP 32,999 including VAT; Add to Cart available; delivery estimate 03 Dec 2026 for Giza, 6th of October City; seller Sharaf DG; warranty not stated; checked 2026-12-02.",
+    "sourceUrl": "https://egypt.sharafdg.com/product/jbl-partybox-330-portable-bluetooth-speaker-black-jblpb330blkuk/",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-02T00:00:00+02:00"
+  },
+  {
+    "id": "cs-price-284",
+    "productId": "cs-033",
+    "price": 2939,
+    "currency": "EGP",
+    "priceType": "Historical Listing Price",
+    "source": "Gaballah Stores direct product page — exact Magefesa M-8429113111786; last displayed EGP 2,939 (regular EGP 3,266), but page shows Notify Me When Available / restock alert; historical listing only, not a current sellable offer; checked 2026-12-02.",
+    "sourceUrl": "https://gaballah.com/ar/products/magefesa-6-piece-spanish-knife-set-black-stand-stainless-steel-chefs-knife-bread-knife-slicing-knife-utility-knife-paring-knife-holder",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-12-02T00:00:00+02:00"
+  },
 ];
 
 
