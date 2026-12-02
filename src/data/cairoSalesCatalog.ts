@@ -24,16 +24,16 @@ export const cairoSalesBrands: Brand[] = [
     "name": "Tornado",
     "slug": "tornado",
     "country": "مصر",
-    "description": "ماركة مدرجة ضمن قائمة Cairo Sales المقدمة؛ بيانات الماركة تحتاج مراجعة مستقلة.",
+    "description": "مرجع العلامة الرسمي: صفحة TORNADO ضمن ELARABY Group في مصر، وتعرض الصفحة شعار TORNADO الرسمي. هذا المرجع لا يثبت توفر كل موديل أو مدة ضمانه.",
     "technology": "غير محدد",
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "https://www.elarabygroup.com",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "officialUrl": "https://www.elarabygroup.com/ar/shop-elaraby-brands/tornado-products/",
+    "logo": "https://www.elarabygroup.com/media/mageplaza/brand/TORNADO-Logo.png",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-02T00:00:00Z"
   },
   {
     "id": "beko",
@@ -72,16 +72,16 @@ export const cairoSalesBrands: Brand[] = [
     "name": "Mienta",
     "slug": "mienta",
     "country": "مصر",
-    "description": "ماركة مدرجة ضمن قائمة Cairo Sales المقدمة؛ بيانات الماركة تحتاج مراجعة مستقلة.",
+    "description": "الموقع الرسمي Mienta.fr يعرّف Mienta كعلامة فرنسية للأجهزة المنزلية الصغيرة؛ تعذر فتح الصفحة مباشرة أثناء الفحص (403)، ولم يُعثر على شعار رسمي قابل للتحقق. بلد الضمان المحلي والموزع في مصر يحتاجان دليلاً منفصلاً.",
     "technology": "غير محدد",
     "categories": [
       "Appliances"
     ],
-    "officialUrl": "https://www.elarabygroup.com",
+    "officialUrl": "https://mienta.fr/",
     "logo": "",
     "sourceStatus": "Monitoring",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
+    "updatedAt": "2026-12-02T00:00:00Z"
   },
   {
     "id": "korkmaz",
@@ -152,16 +152,16 @@ export const cairoSalesBrands: Brand[] = [
     "name": "Tefal",
     "slug": "tefal",
     "country": "فرنسا",
-    "description": "ماركة مدرجة ضمن قائمة Cairo Sales المقدمة؛ بيانات الماركة تحتاج مراجعة مستقلة.",
+    "description": "مرجع العلامة وشعارها من الموقع الرسمي Tefal.com. لا يمثل ذلك توثيقاً لمصدر كل منتج أو ضمانه المحلي.",
     "technology": "غير محدد",
     "categories": [
       "Appliances"
     ],
     "officialUrl": "https://www.tefal.com",
-    "logo": "",
-    "sourceStatus": "Monitoring",
+    "logo": "https://www.tefal.com/medias/Tefal?context=bWFzdGVyfGltYWdlc3wxODg2fGltYWdlL3BuZ3xhVzFoWjJWekwyaGtNQzlvTTJNdk1USTNPREkzTlRRek16STNNREl1Y0c1bnw3YWJjMDVmNzJkMGUyZGZlNTI0MDMxNzFmMDhiNDhlYTY4NjYyZmMwNmQyZmY4MTU4NTM1NGE0NzAwZTI5ZmNi",
+    "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z"
+    "updatedAt": "2026-12-02T00:00:00Z"
   },
   {
     "id": "newflam",
@@ -200,16 +200,16 @@ export const cairoSalesBrands: Brand[] = [
     "name": "Alma",
     "slug": "alma",
     "country": "غير محدد",
-    "description": "Alma Cookware's official site identifies an Egyptian cookware company with cast-iron and stainless-steel product lines; the exact product SKU and warranty still require per-item verification.",
+    "description": "مرجع العلامة وشعارها من الموقع الرسمي Alma Cookware. مواصفات كل منتج وتوفره في السوق المصري تحتاج دليلاً مستقلاً.",
     "technology": "غير محدد",
     "categories": [
       "Appliances"
     ],
     "officialUrl": "https://alma-cookware.com/",
-    "logo": "",
+    "logo": "https://alma-cookware.com/cdn/shop/files/Alma_Cookware_G_130x44.png?v=1757949024",
     "sourceStatus": "Documented",
     "createdAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-12-01T00:00:00Z"
+    "updatedAt": "2026-12-02T00:00:00Z"
   },
   {
     "id": "sony",
@@ -4959,6 +4959,32 @@ export const cairoSalesPrices: PriceRecord[] = [
     "isHistorical": true,
     "createdAt": "2026-12-02T00:00:00+02:00"
   },
+  {
+    "id": "cs-price-287",
+    "productId": "cs-027",
+    "price": 1699,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "El-Iraqi direct product page — exact model HB111038A; EGP 1,699; In Stock; 1000W and 2-year warranty. Page lists a 600 ml beaker, 500 ml chopper and 900 ml capacity, while the catalog title says 1L; product specifications remain unverified pending reconciliation. Price checked 2026-12-02.",
+    "sourceUrl": "https://eliraqi.com.eg/en/hand-blender-essentials-plus-mienta-1000w-hb111038a",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-02T00:00:00+02:00"
+  },
+  {
+    "id": "cs-price-288",
+    "productId": "cs-028",
+    "price": 1250,
+    "currency": "EGP",
+    "priceType": "Trusted Market Price",
+    "source": "El-Iraqi direct product page — exact model TKS-2217E; EGP 1,250; In Stock; 1.7L, 1850–2200W, 1-year warranty; checked 2026-12-02.",
+    "sourceUrl": "https://eliraqi.com.eg/en/tornado-stainless-steel-kettle-17-liter-1850-2200-watt-stainless-tks-2217e",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-02T00:00:00+02:00"
+  }
 ];
 
 
@@ -6940,6 +6966,57 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "verificationStatus": "Partially Verified",
     "isHistorical": false,
     "createdAt": "2026-12-02T09:00:00+02:00"
+  },
+  {
+    "id": "cs-price-289",
+    "productId": "cs-070",
+    "price": 2320,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Korkmaz Egypt direct product page — exact Astra 24×14 cm; EGP 2,320; page contains conflicting availability text (In stock and Notify me when available); price observed but sellable availability is unresolved; checked 2026-12-02.",
+    "sourceUrl": "https://korkmazeg.com/product/korkmaz-astra-casserole-24x14-cm/",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-02T00:00:00+02:00"
+  },
+  {
+    "id": "cs-price-290",
+    "productId": "cs-091",
+    "price": 8282.25,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Fresh Egypt official direct product page — exact model FAF-D1500GM; EGP 8,282.25 (regular price EGP 10,225); stock status not exposed in the live page extraction; checked 2026-12-02. Price observation only, not a confirmed sellable offer.",
+    "sourceUrl": "https://fresh.com.eg/ar/products/air-fryer-fresh-steam-faf-d1500gm",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-02T00:00:00+02:00"
+  },
+  {
+    "id": "cs-price-291",
+    "productId": "cs-094",
+    "price": 82,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Max Plast official direct product page — exact Kitchen Utensils - 4 Pieces; EGP 82; page shows Sold Out; historical price observation only, not a current offer; checked 2026-12-02.",
+    "sourceUrl": "https://www.max-plast.com/products/kitchen-utensils-4-pieces",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-12-02T00:00:00+02:00"
+  },
+  {
+    "id": "cs-price-292",
+    "productId": "cs-096",
+    "price": 70,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "MarkPlast official direct product page — exact Simple Dish Rack; EGP 70 (regular EGP 95); page shows Sold Out / variants unavailable; historical price observation only, not a current offer; checked 2026-12-02.",
+    "sourceUrl": "https://markplastegy.com/products/simple-dish-rack",
+    "priceDate": "2026-12-02",
+    "verificationStatus": "Partially Verified",
+    "isHistorical": true,
+    "createdAt": "2026-12-02T00:00:00+02:00"
   }
-
 ];

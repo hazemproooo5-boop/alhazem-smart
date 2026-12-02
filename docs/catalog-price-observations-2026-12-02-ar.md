@@ -2,11 +2,11 @@
 
 ## نتيجة الدورة
 
-- تمت إعادة فحص **67 صفحة منتج مباشرة** مرتبطة بسجلات الأسعار الحالية.
-- **16 سعراً Verified**: صفحة المنتج تطابق الموديل، والسعر ظاهر، والتوفر ظاهر.
-- **17 ملاحظة Partially Verified**: السعر ظاهر لكن التوفر غير مثبت، أو المنتج غير متوفر، أو توجد ملاحظة تمنع اعتباره سعراً حالياً قابلاً للبيع.
-- **34 صفحة لم تنتج سعراً حالياً قابلاً للاعتماد** بسبب الحجب أو المهلة أو عدم ظهور السعر أو اختلاف الموديل أو كون الأسعار الظاهرة لقوائم/منتجات أخرى.
-- من أصل 109 منتجات، لدى **16 منتجاً فقط سعراً Verified حالياً**. توجد **17 ملاحظة Partially Verified** لا تُعامل كسعر Verified، و**77 منتجاً بلا ملاحظة سعر مباشرة حالية**. لذلك لا يملك **93 منتجاً** سعراً حالياً Verified. القائمة الموحدة للـ93 منتجاً في `catalog-price-review-not-currently-verified-2026-12-02.csv`؛ وتبقى قائمتا partial وunverified منفصلتين للتفصيل.
+- تمت إعادة فحص **75 صفحة منتج مباشرة** مرتبطة بسجلات الأسعار الحالية.
+- **18 سعراً Verified**: صفحة المنتج تطابق الموديل، والسعر ظاهر، والتوفر ظاهر.
+- **21 ملاحظة Partially Verified**: السعر ظاهر لكن التوفر غير مثبت، أو المنتج غير متوفر، أو توجد ملاحظة تمنع اعتباره سعراً حالياً قابلاً للبيع.
+- **36 صفحة لم تنتج سعراً حالياً قابلاً للاعتماد** بسبب الحجب أو المهلة أو عدم ظهور السعر أو اختلاف الموديل أو كون الأسعار الظاهرة لقوائم/منتجات أخرى.
+- من أصل 109 منتجات، لدى **18 منتجاً سعراً Verified حالياً**. توجد **21 ملاحظة Partially Verified** لا تُعامل كسعر Verified، و**73 منتجاً بلا ملاحظة سعر مباشرة حالية**. لذلك لا يملك **91 منتجاً** سعراً حالياً Verified. القائمة الموحدة للـ91 منتجاً في `catalog-price-review-not-currently-verified-2026-12-02.csv`؛ وتبقى قائمتا partial وunverified منفصلتين للتفصيل.
 
 ## الأسعار التي تم التحقق منها
 
@@ -26,10 +26,12 @@
 | محضر طعام 28 وظيفة 1000 وات 2.5 لتر مع خلاط ومطحنة أسود / FP141535G | 3,599 جنيه تقريباً | Abdulaziz Stores direct product page |
 | شواية كهربية 2000 وات لون أسود / SF-6130 | 2,399 جنيه تقريباً | Kza Meeza direct product page |
 | قلاية فرن فريش 20 لتر 1500 وات / FAF-D2400B — SKU 500017936 | 3,738.15 جنيه تقريباً | Fresh Egypt official direct product page; 3 وحدات متبقية |
+| هاند بليندر Mienta 1000 وات / HB111038A | 1,699 جنيه تقريباً | El-Iraqi Company direct product page |
+| غلاية Tornado ستانلس 1.7 لتر / TKS-2217E | 1,250 جنيه تقريباً | El-Iraqi Company direct product page |
 
 ## ملاحظات جزئية — لا تُعرض كسعر Verified حالي
 
-تضم القائمة 17 ملاحظة جزئية؛ وقد يتداخل معرّف المنتج مع قائمة الـ77 عندما تكون ملاحظته الجزئية تاريخية أو لمنتج غير متاح، لأن قائمة unverified تقيس غياب السعر الحالي القابل للبيع، لا غياب أي سجل تاريخي.
+تضم القائمة 21 ملاحظة جزئية؛ وقد يتداخل معرّف المنتج مع قائمة الـ73 عندما تكون ملاحظته الجزئية تاريخية أو لمنتج غير متاح، لأن قائمة unverified تقيس غياب السعر الحالي القابل للبيع، لا غياب أي سجل تاريخي.
 
 | المنتج / الموديل | السعر المرصود | سبب عدم اعتماده كسعر حالي |
 | شاشة 65 بوصة QNED evo AI MiniLED 4K سمارت / 65QNED84B6T | 38,150 جنيه تقريباً | Elghazawy direct product page — exact LG 65QNED84B6T; EGP 38,150 shown; live page did not expose stock confirmation; checked 2026-12-02. Price observation only, not a confirmed sellable offer. |
@@ -49,18 +51,22 @@
 | وعاء أكريليك MarkPlast مقاس 23×16×9 سم / Acrylic Bowl | 65 جنيه تقريباً | MarkPlast direct product page — exact Acrylic Bowl; LE 65; Sold Out/variants unavailable; historical price observation only; checked 2026-12-02. |
 | طقم سكاكين Magefesa 6 قطع / M-8429113111786 | 2,939 جنيه تقريباً | Gaballah direct page; Notify Me When Available; historical only, not a current offer |
 | كبة فريش 700 وات 2 لتر / CH700 | 1,478.25 جنيه تقريباً | Fresh Egypt official direct page; Add to Cart/Buy Now shown, stock quantity not stated; Partially Verified |
+| حلة كوركماز أسترا 24×14 سم / A1903 | 2,320 جنيه تقريباً | Korkmaz Egypt direct page — exact model and price shown; conflicting availability labels (In stock / Notify me when available), so not a current sellable offer. |
+| قلاية فريش بالبخار 7 لتر / FAF-D1500GM | 8,282.25 جنيه تقريباً | Fresh Egypt official direct page — exact model and price shown; stock not exposed; Partially Verified only. |
+| مجموعة أدوات مطبخ Max Plast 4 قطع / Kitchen Utensils - 4 Pieces | 82 جنيه تقريباً | Max Plast official direct page — Sold Out; historical observation only. |
+| مطبقية MarkPlast Simple Dish Rack | 70 جنيه تقريباً | MarkPlast official direct page — Sold Out / variants unavailable; historical observation only. |
 
 ## قرارات الحماية
 
 1. لم تُرقَّ أي حالة منتج إلى Verified بسبب تحقق السعر وحده؛ حالة المنتج مستقلة عن حالة ملاحظة السعر.
-2. أُضيفت 33 ملاحظة بتاريخ 2 ديسمبر إلى سجل التاريخ، مع الاحتفاظ بكل السجلات السابقة.
+2. أُضيفت 39 ملاحظة بتاريخ 2 ديسمبر إلى سجل التاريخ، مع الاحتفاظ بكل السجلات السابقة.
 3. حُوّلت خمسة سجلات من دورة 1 ديسمبر إلى Historical/Partially Verified بعد إعادة الفحص: Toshiba F-ASE60EG(K)، Toshiba F-ASE50EG(K)، Mienta HM13729A، Mienta HB111938A، وTop Chef T-6223008052909.
 4. الأسعار ذات حالة Partially Verified أو Historical لا تظهر كسعر حالي؛ الخدمة لا تعرض إلا أحدث سجل Verified غير تاريخي بعمر لا يتجاوز يومين.
 5. الواجهة تعرض كل سعر بلفظ «تقريباً» وتاريخ الرصد ومصدره؛ السعر النهائي والتوفر قد يتغيران قبل الشراء.
 
 ## الاستكمال
 
-- 77 منتجاً لا يزال بلا ملاحظة سعر مباشرة حالية، منها 34 صفحة مباشرة لم توفر دليلاً كافياً و43 منتجاً لا يملك في السجل صفحة منتج مباشرة حديثة قابلة للفحص.
+- 73 منتجاً لا يزال بلا ملاحظة سعر مباشرة حالية؛ 36 صفحة من الصفحات التي فُحصت لم توفر دليلاً كافياً، وما زالت بقية الموديلات تحتاج صفحات منتج مباشرة مطابقة أو دليلاً حديثاً.
 - يلزم استكمال صفحات المنتج الرسمية/البائع للموديلات غير المحسومة، وعدم استخدام صفحات التصنيف أو الأسعار المقترحة كدليل.
 - دورة الرصد التالية وفق التكرار كل يومين: **4 ديسمبر 2026**.
 
@@ -70,4 +76,16 @@
 - **قلاية فرن Fresh FAF-D2400B — SKU 500017936 (cs-092):** صفحة Fresh Egypt الرسمية تعرض 3,738.15 جنيه تقريباً، و3 وحدات متبقية، وسعة 20 لتر وقدرة 1500 وات. رُبط السعر برقم المنتج 500017936 تحديداً. توجد صفحة Fresh أخرى تحمل تسمية FAF-D2400B لكن برقم 500017962 وسعة 9 لتر؛ الصفحة تُظهر Out of Stock ولا تعرض القدرة الكهربائية. لذلك لا تُدمج النسختان، وتظل حالة بيانات المنتج Partially Verified حتى توضيح الشركة. [صفحة النسخة 9 لتر](https://fresh.com.eg/en/products/air-fryer-fresh-2-door-9-l-faf-d2400b). [صفحة Fresh الرسمية](https://fresh.com.eg/ar/products/air-fryer-fresh-2-door-9-l-faf-d2400b-1)
 - **كبة Fresh CH-700 — رقم المنتج 500017241 (cs-079):** السعر 1,478.25 جنيه تقريباً على صفحة Fresh الرسمية مع Buy Now وAdd to Cart، لكن دون كمية مخزون صريحة؛ لذلك Partial فقط. [صفحة Fresh الرسمية](https://fresh.com.eg/en/products/fresh-chopper-ch-700-2-liters-700-w)
 - **مرشحات لم تعتمد كسعر حالي:** صفحة Carrefour للموديل FAF-D1500B أظهرت 3,216 جنيه و«8 متبقية»، لكن الصفحة كانت مخزنة منذ 4 أيام وتقدير التوصيل الظاهر 30 نوفمبر (تاريخ مضى)؛ صفحة Fresh للموديل FAF-D1500GM كانت مخزنة منذ 3 أسابيع؛ وصفحة More Electronics للموديل FAF-M1800 كانت مخزنة منذ 5 أيام. لم تُرفع هذه الأسعار إلى Verified ولم تُسجل كعروض حالية.
-- إجمالي الدورة بعد المتابعة: **67 صفحة مباشرة**، **16 Verified**، **17 Partially Verified**، و**34 صفحة بلا دليل كافٍ**. هناك **77 منتجاً بلا ملاحظة سعر مباشرة حالية**، و**93 منتجاً بلا سعر Verified حالي**.
+- إجمالي الدورة بعد المتابعة: **75 صفحة مباشرة**، **18 Verified**، **21 Partially Verified**، و**36 صفحة بلا دليل كافٍ**. هناك **73 منتجاً بلا ملاحظة سعر مباشرة حالية**، و**91 منتجاً بلا سعر Verified حالي**.
+
+
+## متابعة صفحات مباشرة إضافية — 2 ديسمبر 2026
+
+- **Mienta HB111038A (cs-027):** صفحة El-Iraqi المباشرة تعرض 1,699 جنيه تقريباً، In Stock، وقدرة 1000 وات وضمان سنتين. السعر Verified. لكن صفحة المنتج تذكر بيكر 600 مل، كبة 500 مل، وسعة 900 مل، بينما عنوان الكتالوج يذكر 1 لتر؛ لذلك لم تتغير حالة بيانات المنتج ولم تُعتمد السعة قبل المصالحة. [صفحة المنتج](https://eliraqi.com.eg/en/hand-blender-essentials-plus-mienta-1000w-hb111038a)
+- **Tornado TKS-2217E (cs-028):** صفحة El-Iraqi تعرض 1,250 جنيه تقريباً، In Stock، سعة 1.7 لتر، قدرة 1850–2200 وات وضمان سنة. السعر Verified. [صفحة المنتج](https://eliraqi.com.eg/en/tornado-stainless-steel-kettle-17-liter-1850-2200-watt-stainless-tks-2217e)
+- **Korkmaz A1903 (cs-070):** صفحة Korkmaz Egypt تعرض 2,320 جنيه تقريباً للموديل المطابق، لكن الصفحة تجمع بين إشارتَي In stock وNotify me when available؛ أضيفت Partially Verified فقط ولم تُعرض كسعر حالي. [صفحة المنتج](https://korkmazeg.com/product/korkmaz-astra-casserole-24x14-cm/)
+- **Fresh FAF-D1500GM (cs-091):** الصفحة الرسمية تعرض 8,282.25 جنيه تقريباً مقابل سعر سابق 10,225 جنيه، لكن لم يظهر تأكيد مخزون؛ Partially Verified فقط. [صفحة المنتج](https://fresh.com.eg/ar/products/air-fryer-fresh-steam-faf-d1500gm)
+- **Max Plast Kitchen Utensils 4 Pieces (cs-094):** السعر 82 جنيه تقريباً لكن الصفحة الرسمية تعرض Sold Out؛ سجل تاريخي فقط. [صفحة المنتج](https://www.max-plast.com/products/kitchen-utensils-4-pieces)
+- **MarkPlast Simple Dish Rack (cs-096):** السعر 70 جنيه تقريباً لكن الصفحة تعرض Sold Out/variants unavailable؛ سجل تاريخي فقط. [صفحة المنتج](https://markplastegy.com/products/simple-dish-rack)
+- **Tefal 4300001046 وNeoflam 28 cm:** الصفحتان المباشرتان لم تقدما سعراً حالياً قابلاً للاعتماد؛ الأولى Sold Out ولا تعرض سعر المنتج نفسه، والثانية Out of Stock والأسعار المستخرجة تخص منتجات أخرى. لم أضف لهما سعراً.
+- إجمالي هذه المتابعة: 8 صفحات جديدة؛ 2 Verified، و4 Partially Verified، وصفحتان بلا سعر صالح. لم تُرقَّ حالة بيانات أي منتج بسبب تحقق السعر وحده.
