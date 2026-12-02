@@ -39,4 +39,5 @@ jobs:
           path: |
             reports/catalog-audit-summary.json
             reports/catalog-audit.csv
+            reports/catalog-product-verification.csv
           retention-days: 30
