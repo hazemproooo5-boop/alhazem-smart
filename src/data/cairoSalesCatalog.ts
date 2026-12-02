@@ -6742,8 +6742,8 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "verificationStatus": "Partially Verified",
     "isHistorical": true,
     "createdAt": "2026-11-30T22:57:00Z"
-  }
-{
+  },
+  {
     "id": "cs-price-271",
     "productId": "cs-081",
     "price": 5599,
