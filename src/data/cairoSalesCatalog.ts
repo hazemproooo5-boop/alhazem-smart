@@ -4702,8 +4702,7 @@ export const cairoSalesPrices: PriceRecord[] = [
 // Twelve cookware items transcribed from the user's current-page list.
 // Prices and discounts are retained as supplied and are not independently verified.
 
-  {
-    export const cairoSalesCookwareProducts: Product[] = [
+export const cairoSalesCookwareProducts: Product[] = [
   {
     "id": "cs-066",
     "name": "جهاز طهي الأرز المنزلي هوم (500 واط، 1.5 لتر)",
