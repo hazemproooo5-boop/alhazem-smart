@@ -89,3 +89,19 @@
 - **MarkPlast Simple Dish Rack (cs-096):** السعر 70 جنيه تقريباً لكن الصفحة تعرض Sold Out/variants unavailable؛ سجل تاريخي فقط. [صفحة المنتج](https://markplastegy.com/products/simple-dish-rack)
 - **Tefal 4300001046 وNeoflam 28 cm:** الصفحتان المباشرتان لم تقدما سعراً حالياً قابلاً للاعتماد؛ الأولى Sold Out ولا تعرض سعر المنتج نفسه، والثانية Out of Stock والأسعار المستخرجة تخص منتجات أخرى. لم أضف لهما سعراً.
 - إجمالي هذه المتابعة: 8 صفحات جديدة؛ 2 Verified، و4 Partially Verified، وصفحتان بلا سعر صالح. لم تُرقَّ حالة بيانات أي منتج بسبب تحقق السعر وحده.
+
+## متابعة مباشرة إضافية — 2 ديسمبر 2026 (دفعة ثانية)
+
+- **Max Plast Multi Storage Box 7L (cs-095 / SKU 0066-MULTI-BEIGE):** صفحة الشركة تعرض 110 جنيه تقريباً، وتعرض Add to Cart؛ لكن الشركة تنبه إلى أن توافر اللون يعتمد على المخزون، وقد تتواصل لتأكيد لون بديل. سُجل السعر Partially Verified فقط، وليس عرضاً مؤكداً متاحاً.
+  - رابط المنتج: https://www.max-plast.com/products/multi-storage-box-7l
+- **Max Plast Rectangular Food Container Set of 3 PC (cs-099 / SKU 0360-DARKGRAY):** صفحة الشركة تعرض 65 جنيهاً تقريباً، وتعرض Add to Cart؛ لكن توافر اللون يعتمد على المخزون، كما يوجد تعارض في الوصف بين 3 قطع وذكر 5 أحجام. سُجل السعر Partially Verified فقط، وبقيت ملاحظة المواصفات مفتوحة.
+  - رابط المنتج: https://www.max-plast.com/products/rectangular-food-container-set-of-3-pc
+- تاريخ التحقق لكلا الملاحظتين: 2 ديسمبر 2026. لم تُرفع حالة بيانات المنتج أو السعر إلى Verified، ولم يُحذف أي سجل تاريخي.
+
+## رصد تاريخي إضافي — 2 ديسمبر 2026
+
+- **MarkPlast Pastel Bowl 23cm (cs-097):** صفحة المنتج المباشرة تعرض 50 جنيهاً تقريباً وتضع حالة Sold Out؛ أُضيفت ملاحظة Partially Verified تاريخية فقط، دون اعتبار السعر حالياً.
+  - https://markplastegy.com/products/pastel-bowl-23cm
+- **MarkPlast 6-Piece Spice Containers with Stand (cs-102):** صفحة المنتج المباشرة تعرض 265 جنيهاً تقريباً (بدلاً من 320) وتضع حالة Sold Out؛ أُضيفت ملاحظة تاريخية فقط.
+  - https://markplastegy.com/products/6-piece-spice-containers-with-stand
+- لا تدخل الملاحظتان في أسعار العرض الحالية، ولا تتغير قائمة المنتجات التي لا تملك ملاحظة سعر مباشرة حالية. تاريخ التحقق: 2 ديسمبر 2026.
