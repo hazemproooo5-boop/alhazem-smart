@@ -7083,5 +7083,18 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "verificationStatus": "Verified",
     "isHistorical": false,
     "createdAt": "2026-12-02T21:25:00+02:00"
+  },
+  {
+    "id": "cs-price-298",
+    "productId": "cs-005",
+    "price": 48990,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Sharaf DG direct product page — exact LG 75QNED72B6T; EGP 48,990 inclusive of VAT; Add to Cart displayed; seller Sharaf DG; free 1-year brand warranty included; delivery estimate 06 Dec for Giza, 6th of October City; checked 2026-12-05. Current price observation only; product verification status remains Partially Verified.",
+    "sourceUrl": "https://egypt.sharafdg.com/product/lg-75inch-qned-ai-mini-led-qned72b-4k-smart-tv-magic-remote-hdr10-webos26-2026-75qned72b6t/",
+    "priceDate": "2026-12-05",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-05T16:00:00+02:00"
   }
 ];
