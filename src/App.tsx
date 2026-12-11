@@ -99,6 +99,24 @@ function Layout({ children }: { children: ReactNode }) {
   );
 }
 
+function PriceInquiry({ productId }: { productId: string }) {
+  const [response, setResponse] = useState<ReturnType<typeof priceService.getInquiryResponse> | null>(null);
+
+  return (
+    <div className="price-inquiry">
+      <button type="button" className="secondary-button small" onClick={() => setResponse(priceService.getInquiryResponse(productId))}>اسأل عن السعر</button>
+      {response ? (
+        <div className="result-box" role="status" aria-live="polite">
+          <strong>{response.message}</strong>
+          {response.status === 'verified' ? (
+            <p>{response.amount} · المصدر: {response.source} · تاريخ التحقق: {response.date} {response.sourceUrl ? <a href={response.sourceUrl} target="_blank" rel="noreferrer">عرض المصدر</a> : null}</p>
+          ) : null}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
 function ProductCard({ product }: { product: Product }) {
 
   return (
@@ -117,6 +135,7 @@ function ProductCard({ product }: { product: Product }) {
           <Link to={`/product/${product.slug}`} className="primary-button small">التفاصيل</Link>
           <Link to="/compare" className="secondary-button small">قارن</Link>
         </div>
+        <PriceInquiry productId={product.id} />
       </div>
     </article>
   );
@@ -329,7 +348,6 @@ function SmartSearchPage() {
 
 function ProductDetailPage() {
   const { slug } = useParams();
-  const [priceInquiry, setPriceInquiry] = useState<ReturnType<typeof priceService.getInquiryResponse> | null>(null);
   const product = catalogProducts.find((item) => item.slug === slug);
   if (!product) return <NotFoundPage />;
 
@@ -351,17 +369,7 @@ function ProductDetailPage() {
           <li>التوفر المسجل: {product.availability || 'غير محدد — يرجى التأكيد'}</li>
                     <li>حالة التحقق: {product.verificationStatus} — راجع المصدر قبل الشراء</li>
         </ul>
-        <section className="section-block price-inquiry">
-          <button type="button" className="secondary-button" onClick={() => setPriceInquiry(priceService.getInquiryResponse(product.id))}>اسأل عن السعر</button>
-          {priceInquiry ? (
-            <div className="result-box" role="status" aria-live="polite">
-              <strong>{priceInquiry.message}</strong>
-              {priceInquiry.status === 'verified' ? (
-                <p>{priceInquiry.amount} · المصدر: {priceInquiry.source} · تاريخ التحقق: {priceInquiry.date} {priceInquiry.sourceUrl ? <a href={priceInquiry.sourceUrl} target="_blank" rel="noreferrer">عرض المصدر</a> : null}</p>
-              ) : null}
-            </div>
-          ) : null}
-        </section>
+        <PriceInquiry productId={product.id} />
         <section className="specifications-block">
           <h2>المواصفات المسجلة</h2>
           {Object.keys(product.specifications).length ? (
@@ -584,6 +592,7 @@ function CatalogCenterPage() {
             <div className="catalog-monitor-body"><span className="badge">{categoryNames[product.categoryId] || product.categoryId}</span><h3>{product.name}</h3><p className="catalog-model" dir="ltr">{product.model || product.sku || 'الموديل غير مسجل'}</p><p>{brands.find((b) => b.id === product.brandId)?.name || product.brandId}</p><small>الحالة: {product.verificationStatus} — قيد التحقق</small>
               <details className="monitoring-details"><summary>تفاصيل السجل والمواصفات</summary><p>{product.description || 'لا يوجد وصف مسجل'}</p><dl className="monitoring-specs"><div><dt>التوفر</dt><dd>{product.availability || 'غير محدد'}</dd></div>{product.warranty ? <div><dt>الضمان</dt><dd>{product.warranty}</dd></div> : null}{Object.entries(product.specifications ?? {}).map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl></details>
               <div className="catalog-source-links">{product.sourceUrl ? <a href={product.sourceUrl} target="_blank" rel="noreferrer">مصدر المنتج</a> : <span>مصدر غير مكتمل</span>}{product.imageSourceUrl ? <a href={product.imageSourceUrl} target="_blank" rel="noreferrer">مصدر الصورة</a> : null}</div>
+               <PriceInquiry productId={product.id} />
             </div>
           </article>
         ))}</div> : <div className="result-box">لا توجد نتائج مطابقة. غيّر عبارة البحث أو اختر كل الأقسام.</div>}
