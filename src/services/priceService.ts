@@ -39,6 +39,7 @@ export const priceService = {
   getCurrent: (productId: string, maxAgeDays = PRICE_MAX_AGE_DAYS): PriceRecord | undefined => {
     const latest = priceService.getLatest(productId);
     if (!latest || latest.isHistorical || latest.verificationStatus !== 'Verified') return undefined;
+    if (!latest.source.trim() || !latest.sourceUrl.trim()) return undefined;
 
     const priceTimestamp = new Date(latest.priceDate).getTime();
     if (!Number.isFinite(priceTimestamp)) return undefined;
