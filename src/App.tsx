@@ -8,6 +8,7 @@ import { advisorService } from './services/advisorService';
 import { verificationService } from './services/verificationService';
 import { searchService } from './services/searchService';
 import { catalogMonitoringProducts, catalogProducts } from './services/catalogService';
+import { priceService } from './services/priceService';
 
 const categoryLabels: Record<string, string> = {
   ac: 'التكييف', appliances: 'الأجهزة المنزلية', kitchen: 'أجهزة المطبخ', household: 'أجهزة المنزل',
@@ -328,6 +329,7 @@ function SmartSearchPage() {
 
 function ProductDetailPage() {
   const { slug } = useParams();
+  const [priceInquiry, setPriceInquiry] = useState<ReturnType<typeof priceService.getInquiryResponse> | null>(null);
   const product = catalogProducts.find((item) => item.slug === slug);
   if (!product) return <NotFoundPage />;
 
@@ -349,6 +351,17 @@ function ProductDetailPage() {
           <li>التوفر المسجل: {product.availability || 'غير محدد — يرجى التأكيد'}</li>
                     <li>حالة التحقق: {product.verificationStatus} — راجع المصدر قبل الشراء</li>
         </ul>
+        <section className="section-block price-inquiry">
+          <button type="button" className="secondary-button" onClick={() => setPriceInquiry(priceService.getInquiryResponse(product.id))}>اسأل عن السعر</button>
+          {priceInquiry ? (
+            <div className="result-box" role="status" aria-live="polite">
+              <strong>{priceInquiry.message}</strong>
+              {priceInquiry.status === 'verified' ? (
+                <p>{priceInquiry.amount} · المصدر: {priceInquiry.source} · تاريخ التحقق: {priceInquiry.date}</p>
+              ) : null}
+            </div>
+          ) : null}
+        </section>
         <section className="specifications-block">
           <h2>المواصفات المسجلة</h2>
           {Object.keys(product.specifications).length ? (
