@@ -357,7 +357,7 @@ function ProductDetailPage() {
             <div className="result-box" role="status" aria-live="polite">
               <strong>{priceInquiry.message}</strong>
               {priceInquiry.status === 'verified' ? (
-                <p>{priceInquiry.amount} · المصدر: {priceInquiry.source} · تاريخ التحقق: {priceInquiry.date}</p>
+                <p>{priceInquiry.amount} · المصدر: {priceInquiry.source} · تاريخ التحقق: {priceInquiry.date} {priceInquiry.sourceUrl ? <a href={priceInquiry.sourceUrl} target="_blank" rel="noreferrer">عرض المصدر</a> : null}</p>
               ) : null}
             </div>
           ) : null}
