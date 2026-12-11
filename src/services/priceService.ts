@@ -4,7 +4,7 @@ import { prices } from '../data/seed';
 const PRICE_MAX_AGE_DAYS = 2;
 
 export type PriceInquiryResponse =
-  | { status: 'verified'; message: string; amount: string; source: string; date: string }
+  | { status: 'verified'; message: string; amount: string; source: string; sourceUrl: string; date: string }
   | { status: 'unverified'; message: string }
   | { status: 'missing'; message: string };
 
@@ -25,6 +25,7 @@ export const priceService = {
       message: 'هذا هو آخر سعر موثق وحديث مسجل لدينا:',
       amount: new Intl.NumberFormat('ar-EG', { maximumFractionDigits: 2 }).format(current.price) + ' جنيه مصري',
       source: current.source,
+      sourceUrl: current.sourceUrl,
       date: current.priceDate,
     };
   },
