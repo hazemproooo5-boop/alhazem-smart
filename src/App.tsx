@@ -666,7 +666,7 @@ function VirtualKitchenPage() {
             {wallIds.map((wall) => (
               <div className={`kitchen-run ${wall === 'side' ? 'side-run' : wall === 'opposite' ? 'third-run' : ''}`} key={wall}>
                 <span>{wallLabels[wall]} · {wallLengths[wall].toFixed(1)} م</span>
-                {selectedItems.filter((item) => (placements[item.name] ?? 'main') === wall).map((item) => <b key={item.name}>{item.name} · {item.w.toFixed(2)} م</b>)}
+                {selectedItems.filter((item) => assignedWall(item.name) === wall).map((item) => <b key={item.name}>{item.name} · {item.w.toFixed(2)} م</b>)}
               </div>
             ))}
           </div>
