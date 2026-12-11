@@ -30,10 +30,6 @@ function ImageWithFallback({ src, alt, className }: { src?: string; alt: string;
   );
 }
 
-function PriceDisplay() {
-  return <span>السعر متاح عند التواصل مع خدمة العملاء.</span>;
-}
-
 function Layout({ children }: { children: ReactNode }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -297,7 +293,7 @@ function HomePage() {
 }
 
 function NeedAssessmentPage() {
-  const [profile, setProfile] = useState<NeedProfile>({ category: 'ac', budget: 20000, occupants: 3, climate: 'متوسط' });
+  const [profile, setProfile] = useState<NeedProfile>({ category: 'ac', occupants: 3, climate: 'متوسط' });
   const { products: recommendations, explanations } = advisorService.recommend(profile);
   return (
     <div className="container page-block">
