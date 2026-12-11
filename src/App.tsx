@@ -622,6 +622,7 @@ function VirtualKitchenPage() {
   const wallLabels: Record<string, string> = { main: 'الجدار الرئيسي', side: 'الجدار الجانبي', opposite: 'الجدار المقابل' };
   const wallLengths: Record<string, number> = { main: width, side: depth, opposite: width };
   const selectedItems = items.filter((item) => selected.includes(item.name));
+  const assignedWall = (itemName: string) => wallIds.includes(placements[itemName]) ? placements[itemName] : 'main';
   const usedByWall = selectedItems.reduce<Record<string, number>>((totals, item) => {
     const wall = wallIds.includes(placements[item.name]) ? placements[item.name] : 'main';
     totals[wall] = (totals[wall] ?? 0) + item.w;
@@ -633,7 +634,7 @@ function VirtualKitchenPage() {
     'مخطط مطبخ مبدئي',
     `الأبعاد: ${width} × ${depth} م`,
     `الشكل: ${layout === 'I' ? 'خطي' : layout === 'L' ? 'حرف L' : 'حرف U'}`,
-    ...wallIds.map((wall) => `${wallLabels[wall]}: ${selectedItems.filter((item) => (placements[item.name] ?? 'main') === wall).map((item) => item.name).join('، ') || 'لا توجد عناصر'} — ${(usedByWall[wall] ?? 0).toFixed(2)} / ${wallLengths[wall].toFixed(2)} م`),
+    ...wallIds.map((wall) => `${wallLabels[wall]}: ${selectedItems.filter((item) => assignedWall(item.name) === wall).map((item) => item.name).join('، ') || 'لا توجد عناصر'} — ${(usedByWall[wall] ?? 0).toFixed(2)} / ${wallLengths[wall].toFixed(2)} م`),
     `ملاحظات: ${notes}`,
   ].join('\n');
 
