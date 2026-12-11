@@ -299,7 +299,7 @@ export const suppliers: Supplier[] = [
 ];
 
 export const offers = [
-  { id: 'o-1', title: 'خصم الصيف على مكيفات AUX', description: 'خصم حتى 12% على وحدات 1.5-2 طن', status: 'Unverified' },
+  { id: 'o-1', title: 'خصم الصيف على مكيفات AUX', description: 'عرض موسمي مسجل على وحدات التكييف — التفاصيل تحتاج تأكيداً', status: 'Unverified' },
   { id: 'o-2', title: 'عرض تجهيز مطبخ', description: 'خصم على الثلاجات والغسالات مع تركيب', status: 'Unverified' },
 ];
 
