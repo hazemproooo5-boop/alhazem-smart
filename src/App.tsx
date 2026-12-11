@@ -330,6 +330,62 @@ function NeedAssessmentPage() {
   );
 }
 
+function PriceQuestionSearch() {
+  const [query, setQuery] = useState('');
+  const [matches, setMatches] = useState<Product[]>([]);
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const productTerms = query
+      .replace(/(?:سعر|السعر|بكام|بكم|كم|الثمن|تكلفه|تكلفة|عايز|عاوزه|اريد|أريد|اعرف|أعرف|من فضلك|لو سمحت)/g, ' ')
+      .trim();
+    setMatches(productTerms ? searchService.search({ term: productTerms }).slice(0, 6) : []);
+    setSubmitted(true);
+  };
+
+  return (
+    <section className="price-question-panel" aria-labelledby="price-question-title">
+      <div>
+        <span className="eyebrow">استعلام مباشر</span>
+        <h2 id="price-question-title">اسأل عن سعر أي منتج</h2>
+        <p>اكتب اسم المنتج أو الماركة أو الموديل، مثل: «سعر غسالة سامسونج 9 كيلو». لن يظهر أي مبلغ إلا إذا كان موثقًا وحديثًا وله مصدر واضح.</p>
+      </div>
+      <form className="price-question-form" onSubmit={handleSubmit}>
+        <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="اكتب اسم المنتج أو الموديل..." aria-label="اكتب اسم المنتج للاستعلام عن السعر" />
+        <button type="submit" className="primary-button" disabled={!query.trim()}>استعلم عن السعر</button>
+      </form>
+      {submitted ? (
+        matches.length ? (
+          <div className="price-question-results" aria-live="polite">
+            {matches.map((product) => {
+              const answer = priceService.getInquiryResponse(product.id);
+              return (
+                <article className="price-question-result" key={product.id}>
+                  <div><strong>{product.name}</strong><small>الموديل: {product.model}</small></div>
+                  <div className="result-box" role="status">
+                    <strong>{answer.message}</strong>
+                    {answer.status === 'verified' ? (
+                      <p>{answer.amount} · المصدر: {answer.source} · تاريخ التحقق: {answer.date} · <a href={answer.sourceUrl} target="_blank" rel="noreferrer">عرض المصدر</a></p>
+                    ) : null}
+                  </div>
+                  <Link to={`/product/${product.slug}`}>تفاصيل المنتج</Link>
+                </article>
+              );
+            })}
+          </div>
+        ) : (
+          <div className="result-box" role="status">
+            <strong>لم نعثر على منتج موثق يطابق العبارة.</strong>
+            <p>جرّب كتابة الماركة أو رقم الموديل، أو اطلب من خدمة العملاء التحقق من المنتج يدويًا.</p>
+            <Link to="/support" className="primary-button small">التواصل مع الحازم</Link>
+          </div>
+        )
+      ) : null}
+    </section>
+  );
+}
+
 function SmartSearchPage() {
   const [searchParams] = useSearchParams();
   const [term, setTerm] = useState(searchParams.get('term') ?? '');
@@ -339,6 +395,7 @@ function SmartSearchPage() {
   return (
     <div className="container page-block">
       <div className="page-heading"><span className="eyebrow">ابحث وافهم الاختيارات</span><h1>البحث في المنتجات الموثقة</h1><p>يدعم البحث الحالي مطابقة كلمات عربية وموديلات وماركات مسجلة، مع فلترة حسب الفئة. البحث الدلالي الكامل ما زال ضمن مراحل التطوير.</p></div>
+      <PriceQuestionSearch />
       <div className="search-toolbar"><div className="search-box search-large"><input value={term} onChange={(e) => setTerm(e.target.value)} placeholder="مثال: غسالة سامسونج 9 كيلو أو مكيف AUX" aria-label="ابحث عن منتج أو ماركة أو موديل" /></div><label>الفئة<select value={category} onChange={(e) => setCategory(e.target.value)}><option value="all">كل الفئات</option>{categoryList.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}</select></label></div>
       <div className="search-result-heading"><strong>{results.length} نتيجة موثقة</strong><span>السجلات غير الموثقة محفوظة في مركز الكتالوج للمراجعة ولا تدخل نتائج الشراء.</span></div>
       <div className="cards-grid">{results.length ? results.map((product) => <ProductCard key={product.id} product={product} />) : <div className="feature-card" role="status">لا توجد منتجات موثقة تطابق البحث والفئة المحددة حالياً. يمكنك مراجعة السجلات قيد التحقق أو طلب مساعدة بشرية للتحقق من الموديل والتوفر.<p><Link to="/catalog-center">مركز الكتالوج</Link> · <Link to="/support">خدمة العملاء</Link></p></div>}</div>
