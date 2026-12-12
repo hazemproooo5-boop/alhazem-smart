@@ -280,9 +280,9 @@ const invalidProductVerificationRows = productVerificationRows
     }),
   }));
 
-const categoryLabelBlock = appSource.match(/const categoryLabels: Record<string, string> = \\{([\\s\\S]*?)\\n\\};/);
+const categoryLabelBlock = appSource.match(/const categoryLabels: Record<string, string> = \{([\s\S]*?)\n\};/);
 if (!categoryLabelBlock) throw new Error('App categoryLabels declaration not found');
-const categoryLabelKeys = new Set([...categoryLabelBlock[1].matchAll(/^\\s*([A-Za-z0-9'-]+):\\s*'/gm)].map(match => match[1]));
+const categoryLabelKeys = new Set([...categoryLabelBlock[1].matchAll(/^\s*([A-Za-z0-9'-]+):\s*'/gm)].map(match => match[1]));
 const missingCategoryLabels = [...new Set(rows.map(row => row.categoryId).filter(Boolean))]
   .filter(categoryId => !categoryLabelKeys.has(categoryId));
 
