@@ -340,7 +340,7 @@ function PriceQuestionSearch() {
     const productTerms = query
       .replace(/(?:سعر|السعر|بكام|بكم|كم|الثمن|تكلفه|تكلفة|عايز|عاوزه|اريد|أريد|اعرف|أعرف|من فضلك|لو سمحت)/g, ' ')
       .trim();
-    setMatches(productTerms ? searchService.search({ term: productTerms }).slice(0, 6) : []);
+    setMatches(productTerms ? searchService.searchForPriceInquiry({ term: productTerms }).slice(0, 6) : []);
     setSubmitted(true);
   };
 
