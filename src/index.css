@@ -596,3 +596,23 @@ img {
 .academy-completion input { width:18px; height:18px; }
 .kitchen-notes { display:grid; gap:8px; margin:16px 0; }
 .kitchen-notes textarea { min-height:100px; padding:12px; font:inherit; border:1px solid var(--border); border-radius:12px; }
+
+
+/* On-demand product price question */
+.price-question-panel { margin: 24px 0 30px; padding: 24px; border: 1px solid var(--border, #e5e7eb); border-radius: 18px; background: var(--surface, #fff); }
+.price-question-panel h2 { margin: 6px 0 8px; }
+.price-question-panel > div:first-child p { max-width: 760px; color: var(--muted, #64748b); line-height: 1.8; }
+.price-question-form { display: flex; gap: 10px; margin: 18px 0; }
+.price-question-form input { flex: 1; min-width: 0; padding: 13px 15px; border: 1px solid var(--border, #d7dce3); border-radius: 10px; background: var(--background, #fff); }
+.price-question-form button:disabled { opacity: .55; cursor: not-allowed; }
+.price-question-results { display: grid; gap: 12px; margin-top: 16px; }
+.price-question-result { display: grid; gap: 10px; padding: 16px; border: 1px solid var(--border, #e5e7eb); border-radius: 12px; }
+.price-question-result > div:first-child { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+.price-question-result small { color: var(--muted, #64748b); }
+.price-question-result .result-box { margin: 0; }
+.price-question-result .result-box p { overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .price-question-panel { padding: 16px; }
+  .price-question-form { flex-direction: column; }
+  .price-question-form button { width: 100%; }
+}
