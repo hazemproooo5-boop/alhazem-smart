@@ -5,6 +5,7 @@ const catalog = fs.readFileSync('src/data/cairoSalesCatalog.ts', 'utf8');
 const brandSource = fs.readFileSync('src/data/brandDirectory.ts', 'utf8');
 const companySource = fs.readFileSync('src/data/companyDirectory.ts', 'utf8');
 const seedSource = fs.readFileSync('src/data/seed.ts', 'utf8');
+const appSource = fs.readFileSync('src/App.tsx', 'utf8');
 
 const declarations = [...catalog.matchAll(/export const (\w+)\s*:\s*[^=]+=/g)];
 const sections = declarations.map((match, index) => ({
@@ -279,6 +280,12 @@ const invalidProductVerificationRows = productVerificationRows
     }),
   }));
 
+const categoryLabelBlock = appSource.match(/const categoryLabels: Record<string, string> = \{([\s\S]*?)\n\};/);
+if (!categoryLabelBlock) throw new Error('App categoryLabels declaration not found');
+const categoryLabelKeys = new Set([...categoryLabelBlock[1].matchAll(/(?:^|,)\s*['"]?([A-Za-z0-9-]+)['"]?:\s*'/g)].map(match => match[1]));
+const missingCategoryLabels = [...new Set(rows.map(row => row.categoryId).filter(Boolean))]
+  .filter(categoryId => !categoryLabelKeys.has(categoryId));
+
 const summary = {
   generatedAt: new Date().toISOString(),
   products: rows.length,
@@ -332,6 +339,7 @@ const summary = {
   wholesaleMarketRecords: marketBlocks.length,
   supplierRecords,
   categories: counts('categoryId'),
+  categoryLabelCoverage: { mapped: [...new Set(rows.map(row => row.categoryId).filter(Boolean))].length - missingCategoryLabels.length, missingCategoryLabels },
   verification: counts('verificationStatus'),
   missingModel: rows.filter(row => !row.model || /بدون كود موديل|غير محدد|غير متوفر|يلزم/i.test(row.model)).length,
   missingSource: rows.filter(row => !row.sourceUrl).length,
@@ -374,6 +382,6 @@ writeCsv('catalog-missing-brand-references.csv', ['id','name','brandId'], missin
 writeCsv('catalog-price-metadata-gaps.csv', ['id','source','sourceUrl','priceDate'], priceMetadataGaps);
 writeCsv('catalog-invalid-price-dates.csv', ['id','priceDate','issue'], [...invalidPriceDates, ...futurePriceDates]);
 console.log(JSON.stringify(summary, null, 2));
-if (duplicatePriceIds.length || duplicateProductIds.length || orphanPriceProductIds.length || productsMissingCoreFields.length || imageSourceMetadataGaps.length || invalidProductVerificationRows.length) {
-  throw new Error(`Catalog integrity failure: duplicate price IDs [${duplicatePriceIds.join(', ')}], duplicate product IDs [${duplicateProductIds.join(', ')}], orphan price product IDs [${orphanPriceProductIds.join(', ')}], missing core fields [${productsMissingCoreFields.map(row => row.id).join(', ')}], image-source metadata gaps [${imageSourceMetadataGaps.map(row => row.id).join(', ')}], invalid product verification report rows [${invalidProductVerificationRows.map(row => row.productId || row.name).join(', ')}]`);
+if (duplicatePriceIds.length || duplicateProductIds.length || orphanPriceProductIds.length || productsMissingCoreFields.length || imageSourceMetadataGaps.length || invalidProductVerificationRows.length || missingCategoryLabels.length) {
+  throw new Error(`Catalog integrity failure: duplicate price IDs [${duplicatePriceIds.join(', ')}], duplicate product IDs [${duplicateProductIds.join(', ')}], orphan price product IDs [${orphanPriceProductIds.join(', ')}], missing core fields [${productsMissingCoreFields.map(row => row.id).join(', ')}], image-source metadata gaps [${imageSourceMetadataGaps.map(row => row.id).join(', ')}], invalid product verification report rows [${invalidProductVerificationRows.map(row => row.productId || row.name).join(', ')}], missing category labels [${missingCategoryLabels.join(', ')}]`);
 }
