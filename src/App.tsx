@@ -99,6 +99,30 @@ function Layout({ children }: { children: ReactNode }) {
   );
 }
 
+function PriceDisplay({ productId }: { productId: string }) {
+  const currentPrice = priceService.getCurrent(productId);
+  const latestPrice = priceService.getLatest(productId);
+
+  if (currentPrice) {
+    return <span>السعر المرصود لدى البائع (تم التحقق من المصدر): {currentPrice.price.toLocaleString()} جنيه تقريباً — تحقق من المصدر بتاريخ {currentPrice.priceDate}{currentPrice.sourceUrl ? <> — <a href={currentPrice.sourceUrl} target="_blank" rel="noreferrer">مصدر السعر</a></> : null}</span>;
+  }
+
+  if (latestPrice && !latestPrice.isHistorical && latestPrice.verificationStatus !== 'Verified') {
+    const timestamp = new Date(latestPrice.priceDate).getTime();
+    const ageInDays = (Date.now() - timestamp) / (1000 * 60 * 60 * 24);
+    if (Number.isFinite(timestamp) && ageInDays >= 0 && ageInDays <= 2) {
+      return (
+        <span className="price-estimate">
+          <strong>السعر التقريبي: {latestPrice.price.toLocaleString()} جنيه تقريباً</strong>
+          <small>سعر استرشادي غير مؤكد، مسجل بتاريخ {latestPrice.priceDate}. الأسعار قد تتغير حسب البائع والتوفر والعروض والضرائب؛ تأكد من السعر النهائي لدى البائع قبل الشراء.{latestPrice.sourceUrl ? <> <a href={latestPrice.sourceUrl} target="_blank" rel="noreferrer">راجع مصدر السعر المسجل</a>.</> : null}</small>
+        </span>
+      );
+    }
+  }
+
+  return <span>لا يوجد سعر حالي موثق أو تقديري حديث متاح</span>;
+}
+
 function PriceInquiry({ productId }: { productId: string }) {
   const [response, setResponse] = useState<ReturnType<typeof priceService.getInquiryResponse> | null>(null);
 
@@ -126,7 +150,7 @@ function ProductCard({ product }: { product: Product }) {
         <span className="badge">{product.verificationStatus}</span>
         <h3>{product.name}</h3>
         <p>{product.description}</p>
-        
+        <div className="meta-row"><strong>السعر:</strong><PriceDisplay productId={product.id} /></div>
         <div className="meta-row">
           <strong>المصدر:</strong>
           <span>{product.sourceType}</span>
@@ -242,7 +266,7 @@ function HomePage() {
 
       <section className="section-block">
         <h2>العروض</h2>
-        <p>العروض المسجلة أدناه بيانات أولية؛ يرجى التأكد من سريان العرض وتفاصيله مع خدمة العملاء قبل الاعتماد عليه. لا تُعرض أسعار أو نسب خصم رقمية على المنصة.</p>
+        <p>العروض المسجلة أدناه بيانات أولية؛ يرجى التأكد من سريان العرض وتفاصيله مع خدمة العملاء قبل الاعتماد عليه.</p>
         <div className="cards-grid">
           {offers.map((offer) => (
             <div key={offer.id} className="offer-card">
@@ -424,6 +448,7 @@ function ProductDetailPage() {
           <li>استهلاك الطاقة: {product.energyInformation || 'غير متوفر في المصدر الموثق'}</li>
           <li>الضمان: {product.warranty || 'غير متوفر في المصدر الموثق'}</li>
           <li>التوفر المسجل: {product.availability || 'غير محدد — يرجى التأكيد'}</li>
+          <li>السعر: <PriceDisplay productId={product.id} /></li>
                     <li>حالة التحقق: {product.verificationStatus} — راجع المصدر قبل الشراء</li>
         </ul>
         <PriceInquiry productId={product.id} />
@@ -464,6 +489,7 @@ function ComparePage() {
         {productA && productB ? <div className="comparison-scroll"><table className="compare-table"><thead><tr><th>المعيار</th><th>{productA.name}</th><th>{productB.name}</th></tr></thead><tbody>
           <tr><th>الماركة</th><td>{brands.find((b) => b.id === productA.brandId)?.name || 'غير محدد'}</td><td>{brands.find((b) => b.id === productB.brandId)?.name || 'غير محدد'}</td></tr>
           <tr><th>الموديل</th><td>{productA.model}</td><td>{productB.model}</td></tr>
+          <tr><th>السعر الاسترشادي المسجل</th><td><PriceDisplay productId={productA.id} /></td><td><PriceDisplay productId={productB.id} /></td></tr>
                     <tr><th>السعة</th><td>{productA.capacity || 'غير متوفر في البيانات الموثقة'}</td><td>{productB.capacity || 'غير متوفر في البيانات الموثقة'}</td></tr>
           <tr><th>الأبعاد</th><td>{productA.dimensions || 'غير متوفر في البيانات الموثقة'}</td><td>{productB.dimensions || 'غير متوفر في البيانات الموثقة'}</td></tr>
           <tr><th>استهلاك الطاقة</th><td>{productA.energyInformation || 'غير متوفر في البيانات الموثقة'}</td><td>{productB.energyInformation || 'غير متوفر في البيانات الموثقة'}</td></tr>
@@ -646,7 +672,7 @@ function CatalogCenterPage() {
         {filtered.length ? <div className="catalog-product-grid">{filtered.map((product) => (
           <article className="catalog-monitor-card" key={product.id}>
             <ImageWithFallback src={product.imageUrl} alt={product.name} className="catalog-monitor-image" />
-            <div className="catalog-monitor-body"><span className="badge">{categoryNames[product.categoryId] || product.categoryId}</span><h3>{product.name}</h3><p className="catalog-model" dir="ltr">{product.model || product.sku || 'الموديل غير مسجل'}</p><p>{brands.find((b) => b.id === product.brandId)?.name || product.brandId}</p><small>الحالة: {product.verificationStatus} — قيد التحقق</small>
+            <div className="catalog-monitor-body"><span className="badge">{categoryNames[product.categoryId] || product.categoryId}</span><h3>{product.name}</h3><p className="catalog-model" dir="ltr">{product.model || product.sku || 'الموديل غير مسجل'}</p><p>{brands.find((b) => b.id === product.brandId)?.name || product.brandId}</p><div className="meta-row"><strong>السعر:</strong><PriceDisplay productId={product.id} /></div><small>الحالة: {product.verificationStatus} — قيد التحقق</small>
               <details className="monitoring-details"><summary>تفاصيل السجل والمواصفات</summary><p>{product.description || 'لا يوجد وصف مسجل'}</p><dl className="monitoring-specs"><div><dt>التوفر</dt><dd>{product.availability || 'غير محدد'}</dd></div>{product.warranty ? <div><dt>الضمان</dt><dd>{product.warranty}</dd></div> : null}{Object.entries(product.specifications ?? {}).map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl></details>
               <div className="catalog-source-links">{product.sourceUrl ? <a href={product.sourceUrl} target="_blank" rel="noreferrer">مصدر المنتج</a> : <span>مصدر غير مكتمل</span>}{product.imageSourceUrl ? <a href={product.imageSourceUrl} target="_blank" rel="noreferrer">مصدر الصورة</a> : null}</div>
                <PriceInquiry productId={product.id} />
@@ -858,7 +884,7 @@ function TransparencyPage() {
         </article>
         <article className="feature-card">
           <strong>الأسعار</strong>
-          <p>لا تعرض المنصة أسعاراً رقمية للمنتجات. يمكن الاستعلام عن السعر الحالي مباشرة من خدمة العملاء، مع استمرار الاحتفاظ بسجلات الأسعار داخلياً لأغراض المراجعة والتحديث.</p>
+          <p>قد تعرض بطاقات المنتجات أسعاراً تقريبية استرشادية عند توفر سجل حديث، وهي ليست عرض سعر نهائياً. عند الاستعلام المباشر عن السعر، لا يظهر إلا السعر الموثق وفق شروط التحقق والحداثة والمصدر؛ وإلا توضح المنصة أن السعر غير موثق.</p>
         </article>
         <article className="feature-card">
           <strong>سجل الأحداث</strong>
