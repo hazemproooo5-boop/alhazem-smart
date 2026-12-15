@@ -12,7 +12,7 @@ import { catalogMonitoringProducts, catalogProducts } from './services/catalogSe
 
 const categoryLabels: Record<string, string> = {
   ac: 'التكييف', appliances: 'الأجهزة المنزلية', kitchen: 'أجهزة المطبخ', household: 'أجهزة المنزل',
-  lighting: 'الإضاءة', cookware: 'أواني الطهي', 'small-appliances': 'الأجهزة المنزلية الصغيرة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ',
+  lighting: 'الإضاءة', home: 'الأدوات المنزلية', cookware: 'أواني الطهي', 'small-appliances': 'الأجهزة المنزلية الصغيرة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ',
   tv: 'التلفزيونات', audio: 'الصوتيات', water: 'تنقية المياه', heating: 'التدفئة',
 };
 const categoryIds = Array.from(new Set([...catalogProducts, ...catalogMonitoringProducts].map((product) => product.categoryId))).sort();
