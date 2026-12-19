@@ -5,10 +5,10 @@ import { editorialArticles } from './data/editorial';
 import { companyDirectory, wholesaleMarketDirectory } from './data/companyDirectory';
 import { NeedProfile, Product } from './types';
 import { advisorService } from './services/advisorService';
-import { priceService } from './services/priceService';
 import { verificationService } from './services/verificationService';
 import { searchService } from './services/searchService';
 import { catalogMonitoringProducts, catalogProducts } from './services/catalogService';
+import { priceService } from './services/priceService';
 
 const categoryLabels: Record<string, string> = {
   ac: 'التكييف', appliances: 'الأجهزة المنزلية', kitchen: 'أجهزة المطبخ', household: 'أجهزة المنزل',
@@ -29,30 +29,6 @@ function ImageWithFallback({ src, alt, className }: { src?: string; alt: string;
       <span className="image-fallback">الصورة غير متاحة حالياً</span>
     </div>
   );
-}
-
-function PriceDisplay({ productId }: { productId: string }) {
-  const currentPrice = priceService.getCurrent(productId);
-  const latestPrice = priceService.getLatest(productId);
-
-  if (currentPrice) {
-    return <span>السعر المرصود لدى البائع (تم التحقق من المصدر): {currentPrice.price.toLocaleString()} جنيه تقريباً — تحقق من المصدر بتاريخ {currentPrice.priceDate}{currentPrice.sourceUrl ? <> — <a href={currentPrice.sourceUrl} target="_blank" rel="noreferrer">مصدر السعر</a></> : null}</span>;
-  }
-
-  if (latestPrice && !latestPrice.isHistorical && latestPrice.verificationStatus !== 'Verified') {
-    const timestamp = new Date(latestPrice.priceDate).getTime();
-    const ageInDays = (Date.now() - timestamp) / (1000 * 60 * 60 * 24);
-    if (Number.isFinite(timestamp) && ageInDays >= 0 && ageInDays <= 2) {
-      return (
-        <span className="price-estimate">
-          <strong>السعر التقريبي: {latestPrice.price.toLocaleString()} جنيه تقريباً</strong>
-          <small>سعر استرشادي غير مؤكد، مسجل بتاريخ {latestPrice.priceDate}. الأسعار قد تتغير حسب البائع والتوفر والعروض والضرائب؛ تأكد من السعر النهائي لدى البائع قبل الشراء.{latestPrice.sourceUrl ? <> <a href={latestPrice.sourceUrl} target="_blank" rel="noreferrer">راجع مصدر السعر المسجل</a>.</> : null}</small>
-        </span>
-      );
-    }
-  }
-
-  return <span>لا يوجد سعر حالي موثق أو تقديري حديث متاح</span>;
 }
 
 function Layout({ children }: { children: ReactNode }) {
@@ -123,6 +99,48 @@ function Layout({ children }: { children: ReactNode }) {
   );
 }
 
+function PriceDisplay({ productId }: { productId: string }) {
+  const currentPrice = priceService.getCurrent(productId);
+  const latestPrice = priceService.getLatest(productId);
+
+  if (currentPrice) {
+    return <span>السعر المرصود لدى البائع (تم التحقق من المصدر): {currentPrice.price.toLocaleString()} جنيه تقريباً — تحقق من المصدر بتاريخ {currentPrice.priceDate}{currentPrice.sourceUrl ? <> — <a href={currentPrice.sourceUrl} target="_blank" rel="noreferrer">مصدر السعر</a></> : null}</span>;
+  }
+
+  if (latestPrice && !latestPrice.isHistorical && latestPrice.verificationStatus !== 'Verified') {
+    const timestamp = new Date(latestPrice.priceDate).getTime();
+    const ageInDays = (Date.now() - timestamp) / (1000 * 60 * 60 * 24);
+    if (Number.isFinite(timestamp) && ageInDays >= 0 && ageInDays <= 2) {
+      return (
+        <span className="price-estimate">
+          <strong>السعر التقريبي: {latestPrice.price.toLocaleString()} جنيه تقريباً</strong>
+          <small>سعر استرشادي غير مؤكد، مسجل بتاريخ {latestPrice.priceDate}. الأسعار قد تتغير حسب البائع والتوفر والعروض والضرائب؛ تأكد من السعر النهائي لدى البائع قبل الشراء.{latestPrice.sourceUrl ? <> <a href={latestPrice.sourceUrl} target="_blank" rel="noreferrer">راجع مصدر السعر المسجل</a>.</> : null}</small>
+        </span>
+      );
+    }
+  }
+
+  return <span>لا يوجد سعر حالي موثق أو تقديري حديث متاح</span>;
+}
+
+function PriceInquiry({ productId }: { productId: string }) {
+  const [response, setResponse] = useState<ReturnType<typeof priceService.getInquiryResponse> | null>(null);
+
+  return (
+    <div className="price-inquiry">
+      <button type="button" className="secondary-button small" onClick={() => setResponse(priceService.getInquiryResponse(productId))}>اسأل عن السعر</button>
+      {response ? (
+        <div className="result-box" role="status" aria-live="polite">
+          <strong>{response.message}</strong>
+          {response.status === 'verified' ? (
+            <p>{response.amount} · المصدر: {response.source} · تاريخ التحقق: {response.date} {response.sourceUrl ? <a href={response.sourceUrl} target="_blank" rel="noreferrer">عرض المصدر</a> : null}</p>
+          ) : null}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
 function ProductCard({ product }: { product: Product }) {
 
   return (
@@ -132,10 +150,7 @@ function ProductCard({ product }: { product: Product }) {
         <span className="badge">{product.verificationStatus}</span>
         <h3>{product.name}</h3>
         <p>{product.description}</p>
-        <div className="meta-row">
-          <strong>السعر:</strong>
-          <PriceDisplay productId={product.id} />
-        </div>
+        <div className="meta-row"><strong>السعر:</strong><PriceDisplay productId={product.id} /></div>
         <div className="meta-row">
           <strong>المصدر:</strong>
           <span>{product.sourceType}</span>
@@ -144,6 +159,7 @@ function ProductCard({ product }: { product: Product }) {
           <Link to={`/product/${product.slug}`} className="primary-button small">التفاصيل</Link>
           <Link to="/compare" className="secondary-button small">قارن</Link>
         </div>
+        <PriceInquiry productId={product.id} />
       </div>
     </article>
   );
@@ -204,7 +220,7 @@ function HomePage() {
         <h2>تقييم الاحتياج</h2>
         <div className="feature-grid">
           <div className="feature-card"><strong>تقييم سريع</strong><p>يتم تحديد احتياج المنزل أو المكتب.</p></div>
-          <div className="feature-card"><strong>مقارنة موثقة</strong><p>المنتجات تُقارن بالأسعار والتكنولوجيا والضمان.</p></div>
+          <div className="feature-card"><strong>مقارنة موثقة</strong><p>المنتجات تُقارن بالمواصفات والتكنولوجيا والضمان.</p></div>
           <div className="feature-card"><strong>توصية ذكية</strong><p>مستندة إلى بيانات products + sources + verification.</p></div>
         </div>
       </section>
@@ -321,21 +337,76 @@ function HomePage() {
 }
 
 function NeedAssessmentPage() {
-  const [profile, setProfile] = useState<NeedProfile>({ category: 'ac', budget: 20000, occupants: 3, climate: 'متوسط' });
+  const [profile, setProfile] = useState<NeedProfile>({ category: 'ac', occupants: 3, climate: 'متوسط' });
   const { products: recommendations, explanations } = advisorService.recommend(profile);
   return (
     <div className="container page-block">
-      <div className="page-heading"><span className="eyebrow">خطوة قبل الاختيار</span><h1>تقييم الاحتياج</h1><p>أدخل احتياجك لنطبق قواعد المطابقة على المنتجات الموثقة وأسعارها الحديثة فقط. النتيجة ليست بديلاً عن مراجعة التفاصيل والمصدر.</p></div>
+      <div className="page-heading"><span className="eyebrow">خطوة قبل الاختيار</span><h1>تقييم الاحتياج</h1><p>أدخل احتياجك لنحدد المنتجات المناسبة وفق الفئة واحتياجات الاستخدام. للاستعلام عن السعر تواصل مع خدمة العملاء.</p></div>
       <form className="panel-form assessment-form" onSubmit={(event) => event.preventDefault()}>
         <label>فئة الجهاز<select value={profile.category} onChange={(e) => setProfile({ ...profile, category: e.target.value })}><option value="all">كل الفئات</option>{categoryList.map((category) => <option key={category.id} value={category.id}>{category.label}</option>)}</select></label>
-        <label>الميزانية القصوى بالجنيه<input type="number" min="0" value={profile.budget ?? 0} onChange={(e) => setProfile({ ...profile, budget: Math.max(0, Number(e.target.value) || 0) })} /></label>
-        <label>عدد المستخدمين<input type="number" min="1" max="30" value={profile.occupants ?? 1} onChange={(e) => setProfile({ ...profile, occupants: Math.max(1, Number(e.target.value) || 1) })} /></label>
+                <label>عدد المستخدمين<input type="number" min="1" max="30" value={profile.occupants ?? 1} onChange={(e) => setProfile({ ...profile, occupants: Math.max(1, Number(e.target.value) || 1) })} /></label>
         <label>طبيعة المكان<select value={profile.climate ?? 'متوسط'} onChange={(e) => setProfile({ ...profile, climate: e.target.value })}><option>متوسط</option><option>حار</option><option>رطب</option><option>معتدل</option></select></label>
       </form>
-      <section className="section-block"><h2>نتيجة المطابقة الحالية</h2><div className="result-box"><ul>{explanations.map((item) => <li key={item}>{item}</li>)}</ul><p>تم تسجيل عدد المستخدمين وطبيعة المكان في نموذج الاحتياج؛ محرك المطابقة الحالي يستخدم الفئة والميزانية فقط، ولا يدّعي أنه نموذج ذكاء اصطناعي أو حساب هندسي.</p></div>
-        {recommendations.length ? <div className="cards-grid">{recommendations.map((product) => <ProductCard key={product.id} product={product} />)}</div> : <div className="result-box" role="status"><strong>لا توجد مطابقة موثقة بهذه الشروط الآن.</strong><p>لم نستخدم منتجات غير موثقة أو أسعاراً قديمة لإجبار نتيجة. يمكن طلب مساعدة بشرية للتحقق من الموديلات والتوفر.</p><Link to="/support" className="primary-button small">اطلب مساعدة الحازم</Link></div>}
+      <section className="section-block"><h2>نتيجة المطابقة الحالية</h2><div className="result-box"><ul>{explanations.map((item) => <li key={item}>{item}</li>)}</ul><p>تم تسجيل عدد المستخدمين وطبيعة المكان؛ المطابقة الحالية تعتمد على الفئة وبيانات الاستخدام المتاحة، ولا تدّعي أنها نموذج ذكاء اصطناعي أو حساب هندسي.</p></div>
+        {recommendations.length ? <div className="cards-grid">{recommendations.map((product) => <ProductCard key={product.id} product={product} />)}</div> : <div className="result-box" role="status"><strong>لا توجد مطابقة موثقة بهذه الشروط الآن.</strong><p>لم نستخدم منتجات غير موثقة لإجبار نتيجة. يمكن طلب مساعدة بشرية للتحقق من الموديلات والتوفر والاستعلام عن السعر.</p><Link to="/support" className="primary-button small">اطلب مساعدة الحازم</Link></div>}
       </section>
     </div>
+  );
+}
+
+function PriceQuestionSearch() {
+  const [query, setQuery] = useState('');
+  const [matches, setMatches] = useState<Product[]>([]);
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const productTerms = query
+      .replace(/(?:سعر|السعر|بكام|بكم|كم|الثمن|تكلفه|تكلفة|عايز|عاوزه|اريد|أريد|اعرف|أعرف|من فضلك|لو سمحت)/g, ' ')
+      .trim();
+    setMatches(productTerms ? searchService.searchForPriceInquiry({ term: productTerms }).slice(0, 6) : []);
+    setSubmitted(true);
+  };
+
+  return (
+    <section className="price-question-panel" aria-labelledby="price-question-title">
+      <div>
+        <span className="eyebrow">استعلام مباشر</span>
+        <h2 id="price-question-title">اسأل عن سعر أي منتج</h2>
+        <p>اكتب اسم المنتج أو الماركة أو الموديل، مثل: «سعر غسالة سامسونج 9 كيلو». لن يظهر أي مبلغ إلا إذا كان موثقًا وحديثًا وله مصدر واضح.</p>
+      </div>
+      <form className="price-question-form" onSubmit={handleSubmit}>
+        <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="اكتب اسم المنتج أو الموديل..." aria-label="اكتب اسم المنتج للاستعلام عن السعر" />
+        <button type="submit" className="primary-button" disabled={!query.trim()}>استعلم عن السعر</button>
+      </form>
+      {submitted ? (
+        matches.length ? (
+          <div className="price-question-results" aria-live="polite">
+            {matches.map((product) => {
+              const answer = priceService.getInquiryResponse(product.id);
+              return (
+                <article className="price-question-result" key={product.id}>
+                  <div><strong>{product.name}</strong><small>الموديل: {product.model}</small></div>
+                  <div className="result-box" role="status">
+                    <strong>{answer.message}</strong>
+                    {answer.status === 'verified' ? (
+                      <p>{answer.amount} · المصدر: {answer.source} · تاريخ التحقق: {answer.date} · <a href={answer.sourceUrl} target="_blank" rel="noreferrer">عرض المصدر</a></p>
+                    ) : null}
+                  </div>
+                  <Link to={`/product/${product.slug}`}>تفاصيل المنتج</Link>
+                </article>
+              );
+            })}
+          </div>
+        ) : (
+          <div className="result-box" role="status">
+            <strong>لم نعثر على منتج موثق يطابق العبارة.</strong>
+            <p>جرّب كتابة الماركة أو رقم الموديل، أو اطلب من خدمة العملاء التحقق من المنتج يدويًا.</p>
+            <Link to="/support" className="primary-button small">التواصل مع الحازم</Link>
+          </div>
+        )
+      ) : null}
+    </section>
   );
 }
 
@@ -348,6 +419,7 @@ function SmartSearchPage() {
   return (
     <div className="container page-block">
       <div className="page-heading"><span className="eyebrow">ابحث وافهم الاختيارات</span><h1>البحث في المنتجات الموثقة</h1><p>يدعم البحث الحالي مطابقة كلمات عربية وموديلات وماركات مسجلة، مع فلترة حسب الفئة. البحث الدلالي الكامل ما زال ضمن مراحل التطوير.</p></div>
+      <PriceQuestionSearch />
       <div className="search-toolbar"><div className="search-box search-large"><input value={term} onChange={(e) => setTerm(e.target.value)} placeholder="مثال: غسالة سامسونج 9 كيلو أو مكيف AUX" aria-label="ابحث عن منتج أو ماركة أو موديل" /></div><label>الفئة<select value={category} onChange={(e) => setCategory(e.target.value)}><option value="all">كل الفئات</option>{categoryList.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}</select></label></div>
       <div className="search-result-heading"><strong>{results.length} نتيجة موثقة</strong><span>السجلات غير الموثقة محفوظة في مركز الكتالوج للمراجعة ولا تدخل نتائج الشراء.</span></div>
       <div className="cards-grid">{results.length ? results.map((product) => <ProductCard key={product.id} product={product} />) : <div className="feature-card" role="status">لا توجد منتجات موثقة تطابق البحث والفئة المحددة حالياً. يمكنك مراجعة السجلات قيد التحقق أو طلب مساعدة بشرية للتحقق من الموديل والتوفر.<p><Link to="/catalog-center">مركز الكتالوج</Link> · <Link to="/support">خدمة العملاء</Link></p></div>}</div>
@@ -377,8 +449,9 @@ function ProductDetailPage() {
           <li>الضمان: {product.warranty || 'غير متوفر في المصدر الموثق'}</li>
           <li>التوفر المسجل: {product.availability || 'غير محدد — يرجى التأكيد'}</li>
           <li>السعر: <PriceDisplay productId={product.id} /></li>
-          <li>حالة التحقق: {product.verificationStatus} — راجع المصدر قبل الشراء</li>
+                    <li>حالة التحقق: {product.verificationStatus} — راجع المصدر قبل الشراء</li>
         </ul>
+        <PriceInquiry productId={product.id} />
         <section className="specifications-block">
           <h2>المواصفات المسجلة</h2>
           {Object.keys(product.specifications).length ? (
@@ -416,22 +489,22 @@ function ComparePage() {
         {productA && productB ? <div className="comparison-scroll"><table className="compare-table"><thead><tr><th>المعيار</th><th>{productA.name}</th><th>{productB.name}</th></tr></thead><tbody>
           <tr><th>الماركة</th><td>{brands.find((b) => b.id === productA.brandId)?.name || 'غير محدد'}</td><td>{brands.find((b) => b.id === productB.brandId)?.name || 'غير محدد'}</td></tr>
           <tr><th>الموديل</th><td>{productA.model}</td><td>{productB.model}</td></tr>
-          <tr><th>السعر وحالة التوثيق</th><td><PriceDisplay productId={productA.id} /></td><td><PriceDisplay productId={productB.id} /></td></tr>
-          <tr><th>السعة</th><td>{productA.capacity || 'غير متوفر في البيانات الموثقة'}</td><td>{productB.capacity || 'غير متوفر في البيانات الموثقة'}</td></tr>
+          <tr><th>السعر الاسترشادي المسجل</th><td><PriceDisplay productId={productA.id} /></td><td><PriceDisplay productId={productB.id} /></td></tr>
+                    <tr><th>السعة</th><td>{productA.capacity || 'غير متوفر في البيانات الموثقة'}</td><td>{productB.capacity || 'غير متوفر في البيانات الموثقة'}</td></tr>
           <tr><th>الأبعاد</th><td>{productA.dimensions || 'غير متوفر في البيانات الموثقة'}</td><td>{productB.dimensions || 'غير متوفر في البيانات الموثقة'}</td></tr>
           <tr><th>استهلاك الطاقة</th><td>{productA.energyInformation || 'غير متوفر في البيانات الموثقة'}</td><td>{productB.energyInformation || 'غير متوفر في البيانات الموثقة'}</td></tr>
           <tr><th>الضمان</th><td>{productA.warranty || 'غير متوفر في البيانات الموثقة'}</td><td>{productB.warranty || 'غير متوفر في البيانات الموثقة'}</td></tr>
           <tr><th>التوفر</th><td>{productA.availability}</td><td>{productB.availability}</td></tr>
           {specKeys.map((key) => <tr key={key}><th>{key}</th><td>{value(productA,key)}</td><td>{value(productB,key)}</td></tr>)}
         </tbody></table></div> : null}
-        <div className="result-box comparison-note"><strong>طريقة قراءة المقارنة</strong><p>البيانات غير المتاحة لا تعني أن المنتج أقل جودة. افحص احتياجك والضمان المحلي والخدمة وقطع الغيار، ثم راجع المصادر وتاريخ السعر قبل القرار.</p></div>
+        <div className="result-box comparison-note"><strong>طريقة قراءة المقارنة</strong><p>البيانات غير المتاحة لا تعني أن المنتج أقل جودة. افحص احتياجك والضمان المحلي والخدمة وقطع الغيار، ثم تواصل مع خدمة العملاء للاستعلام عن السعر الحالي قبل القرار.</p></div>
       </>}
     </div>
   );
 }
 
 function SmartAdvisorPage() {
-  const [profile, setProfile] = useState<NeedProfile>({ category: 'ac', budget: 22000, occupants: 4 });
+  const [profile, setProfile] = useState<NeedProfile>({ category: 'ac', occupants: 4 });
   const { products: recommendations, explanations } = advisorService.recommend(profile);
 
   return (
@@ -447,10 +520,6 @@ function SmartAdvisorPage() {
             ))}
           </select>
         </label>
-        <label>
-          الميزانية
-          <input type="number" value={profile.budget ?? 0} onChange={(e) => setProfile({ ...profile, budget: Number(e.target.value) })} />
-        </label>
       </div>
 
       <div className="result-box">
@@ -462,7 +531,7 @@ function SmartAdvisorPage() {
 
       {recommendations.length === 0 ? (
         <div className="result-box" role="status">
-          <strong>لا توجد مطابقة بسعر حديث موثق ضمن هذه الميزانية حالياً.</strong>
+          <strong>لا توجد منتجات مطابقة موثقة لهذه الفئة حالياً.</strong>
           <p>هذا لا يعني عدم توفر المنتج في المعرض؛ تواصل مع خدمة العملاء للحصول على سعر محدث قبل اتخاذ قرار الشراء.</p>
           <Link to="/support" className="primary-button small">تواصل مع الحازم</Link>
         </div>
@@ -606,6 +675,7 @@ function CatalogCenterPage() {
             <div className="catalog-monitor-body"><span className="badge">{categoryNames[product.categoryId] || product.categoryId}</span><h3>{product.name}</h3><p className="catalog-model" dir="ltr">{product.model || product.sku || 'الموديل غير مسجل'}</p><p>{brands.find((b) => b.id === product.brandId)?.name || product.brandId}</p><div className="meta-row"><strong>السعر:</strong><PriceDisplay productId={product.id} /></div><small>الحالة: {product.verificationStatus} — قيد التحقق</small>
               <details className="monitoring-details"><summary>تفاصيل السجل والمواصفات</summary><p>{product.description || 'لا يوجد وصف مسجل'}</p><dl className="monitoring-specs"><div><dt>التوفر</dt><dd>{product.availability || 'غير محدد'}</dd></div>{product.warranty ? <div><dt>الضمان</dt><dd>{product.warranty}</dd></div> : null}{Object.entries(product.specifications ?? {}).map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl></details>
               <div className="catalog-source-links">{product.sourceUrl ? <a href={product.sourceUrl} target="_blank" rel="noreferrer">مصدر المنتج</a> : <span>مصدر غير مكتمل</span>}{product.imageSourceUrl ? <a href={product.imageSourceUrl} target="_blank" rel="noreferrer">مصدر الصورة</a> : null}</div>
+               <PriceInquiry productId={product.id} />
             </div>
           </article>
         ))}</div> : <div className="result-box">لا توجد نتائج مطابقة. غيّر عبارة البحث أو اختر كل الأقسام.</div>}
@@ -719,17 +789,14 @@ function AdminPage() {
         <div className="feature-card"><strong>مصادر غير متوفرة</strong><p>{summary.missingSources}</p></div>
         <div className="feature-card"><strong>مواصفات غير مكتملة</strong><p>{summary.missingSpecs}</p></div>
         <div className="feature-card"><strong>ضمان غير متوفر</strong><p>{summary.missingWarranty}</p></div>
-        <div className="feature-card"><strong>أسعار غير مسجلة</strong><p>{summary.missingPrices}</p></div>
-        <div className="feature-card"><strong>أسعار قديمة</strong><p>{summary.stalePrices}</p></div>
-        <div className="feature-card"><strong>أسعار غير موثقة بالكامل</strong><p>{summary.unverifiedPrices}</p></div>
-      </div>
+              </div>
       <section className="section-block">
         <h2>قائمة العمل حسب المنتج ({audit.products.length})</h2>
         <p>كل صف يعرض الفجوات المسجلة للمنتج حتى يمكن إغلاقها واحدة تلو الأخرى. ظهور المنتج هنا لا يعني اعتماده، ولا تُرفع حالة التوثيق تلقائياً.</p>
         <div className="monitoring-table-wrap">
           <table className="monitoring-table">
             <thead>
-              <tr><th>معرّف المنتج</th><th>المنتج / الموديل</th><th>حالة التوثيق</th><th>حالة السعر</th><th>الفجوات المطلوب إغلاقها</th><th>المصادر</th></tr>
+              <tr><th>معرّف المنتج</th><th>المنتج / الموديل</th><th>حالة التوثيق</th><th>الفجوات المطلوب إغلاقها</th><th>مصدر المنتج</th></tr>
             </thead>
             <tbody>
               {audit.products.map((product) => (
@@ -737,9 +804,8 @@ function AdminPage() {
                   <td dir="ltr">{product.id}</td>
                   <td><strong>{product.name}</strong><small dir="ltr">{product.model}</small></td>
                   <td>{product.verificationStatus}</td>
-                  <td>{product.priceState}{product.latestPriceDate ? <small>{product.latestPriceDate}</small> : null}</td>
                   <td>{product.issues.length ? product.issues.map((issue) => <small key={issue}>• {issue}<br /></small>) : 'لا توجد فجوات مسجلة في الفحص الآلي؛ يلزم استمرار المراجعة المصدرية.'}</td>
-                  <td>{product.sourceUrl ? <a href={product.sourceUrl} target="_blank" rel="noreferrer">مصدر المنتج</a> : 'مصدر غير مسجل'}{product.latestPriceSourceUrl ? <><br /><a href={product.latestPriceSourceUrl} target="_blank" rel="noreferrer">مصدر السعر</a></> : null}</td>
+                  <td>{product.sourceUrl ? <a href={product.sourceUrl} target="_blank" rel="noreferrer">مصدر المنتج</a> : 'مصدر غير مسجل'}</td>
                 </tr>
               ))}
             </tbody>
@@ -773,7 +839,7 @@ function AcademyPage() {
     { id: 'need', title: 'ابدأ بتحديد الاحتياج', level: 'أساسيات', summary: 'حوّل رغبتك في الشراء إلى مواصفات قابلة للمقارنة.', points: ['حدد الاستخدام الأساسي وعدد المستخدمين.', 'قِس المكان وتحقق من الأبعاد ومسارات الحركة.', 'ضع ميزانية تشمل التركيب والتشغيل والصيانة.', 'اكتب الخصائص الضرورية وافصلها عن الخصائص الإضافية.'] },
     { id: 'model', title: 'افهم رقم الموديل والنسخة', level: 'أساسيات', summary: 'تعلم لماذا لا يكفي تشابه الاسم التجاري لمطابقة جهازين.', points: ['اقرأ رقم الموديل كاملاً بما في ذلك اللاحقة.', 'طابق النسخة الإقليمية والسوق المستهدف.', 'راجع لوحة بيانات الجهاز ورقم المنتج عند الشراء.', 'لا تنقل مواصفات نسخة أجنبية إلى نسخة محلية دون دليل.'] },
     { id: 'energy', title: 'اقرأ بطاقة الطاقة والتشغيل', level: 'تقييم', summary: 'افهم بيانات الاستهلاك وفق البطاقة الرسمية الخاصة بالموديل.', points: ['تحقق من معيار القياس والفترة التي يغطيها.', 'قارن أجهزة من الفئة والسعة نفسيهما.', 'احسب تكلفة التشغيل وفق تعريفة الكهرباء واستخدامك الفعلي.', 'لا تعتمد على وصف تسويقي مثل موفر للطاقة دون أرقام موثقة.'] },
-    { id: 'compare', title: 'قارن دون الانخداع بالمواصفات', level: 'تقييم', summary: 'وازن بين السعر والملاءمة والخدمة والضمان وما لا نعرفه.', points: ['قارن السعر بتاريخ ومصدر واضحين.', 'افصل بين الضمان المحلي وضمان الأسواق الأخرى.', 'اسأل عن توافر قطع الغيار ومراكز الخدمة.', 'سجل المعلومات الناقصة ولا تعتبرها صفراً أو ميزة.'] },
+    { id: 'compare', title: 'قارن دون الانخداع بالمواصفات', level: 'تقييم', summary: 'وازن بين الملاءمة والخدمة والضمان وما لا نعرفه.', points: ['استعلم عن السعر الحالي مباشرة من خدمة العملاء.', 'افصل بين الضمان المحلي وضمان الأسواق الأخرى.', 'اسأل عن توافر قطع الغيار ومراكز الخدمة.', 'سجل المعلومات الناقصة ولا تعتبرها صفراً أو ميزة.'] },
     { id: 'source', title: 'تحقق من البائع والمصدر', level: 'ثقة', summary: 'ميّز بين صفحة الشركة ومصدر البيع المباشر.', points: ['افتح رابط المنتج وتأكد من أنه للموديل نفسه.', 'تحقق من هوية البائع وسياسة الاستبدال والاسترجاع.', 'اطلب عرض سعر مكتوباً يوضح الضرائب والتركيب.', 'احتفظ بالفاتورة والضمان ورقم الموديل.'] },
     { id: 'after', title: 'ما بعد الشراء', level: 'ثقة', summary: 'جهّز مستنداتك وتابع التركيب والتشغيل والصيانة.', points: ['راجع الجهاز عند الاستلام وسجل أي تلف ظاهر.', 'طابق بيانات الفاتورة مع لوحة الجهاز.', 'احتفظ بإثبات التركيب والضمان.', 'سجل الملاحظات والتجربة الفعلية بعد الاستخدام.'] },
   ];
@@ -818,7 +884,7 @@ function TransparencyPage() {
         </article>
         <article className="feature-card">
           <strong>الأسعار</strong>
-          <p>كل سعر يظهر بعبارة «تقريباً» بجوار المبلغ حتى عند التحقق من صفحة البائع؛ تاريخ التحقق يوضح وقت الرصد فقط ولا يضمن السعر النهائي. السعر الحديث غير المؤكد يظل موسوماً «السعر التقريبي»، والسعر القديم أو التاريخي لا يُعرض كسعر حالي. تأكد من السعر النهائي لدى البائع قبل الشراء.</p>
+          <p>قد تعرض بطاقات المنتجات أسعاراً تقريبية استرشادية عند توفر سجل حديث، وهي ليست عرض سعر نهائياً. عند الاستعلام المباشر عن السعر، لا يظهر إلا السعر الموثق وفق شروط التحقق والحداثة والمصدر؛ وإلا توضح المنصة أن السعر غير موثق.</p>
         </article>
         <article className="feature-card">
           <strong>سجل الأحداث</strong>

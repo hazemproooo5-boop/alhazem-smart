@@ -1,6 +1,6 @@
 import { Product } from '../types';
 import { brands } from '../data/seed';
-import { catalogProducts } from './catalogService';
+import { catalogMonitoringProducts, catalogProducts } from './catalogService';
 
 const normalize = (value: string): string =>
   value
@@ -51,15 +51,23 @@ const searchableText = (product: Product): string => {
   ].join(' '));
 };
 
-export const searchService = {
-  search: ({ term = '' }: { term?: string } = {}) => {
-    const normalized = normalize(term);
-    if (!normalized) return catalogProducts;
+const searchProducts = (products: Product[], term: string): Product[] => {
+  const normalized = normalize(term);
+  if (!normalized) return products;
 
-    const terms = normalized.split(/\s+/).filter(Boolean);
-    return catalogProducts.filter((product) => {
-      const haystack = searchableText(product);
-      return terms.every((word) => haystack.includes(word));
-    });
-  },
+  const terms = normalized.split(/\s+/).filter(Boolean);
+  return products.filter((product) => {
+    const haystack = searchableText(product);
+    return terms.every((word) => haystack.includes(word));
+  });
+};
+
+export const searchService = {
+  // Public discovery remains restricted to catalog-ready products.
+  search: ({ term = '' }: { term?: string } = {}) => searchProducts(catalogProducts, term),
+
+  // Price inquiries may match monitoring records too, so the customer can
+  // receive an explicit unverified/missing-price response without publishing them.
+  searchForPriceInquiry: ({ term = '' }: { term?: string } = {}) =>
+    searchProducts([...catalogProducts, ...catalogMonitoringProducts], term),
 };
