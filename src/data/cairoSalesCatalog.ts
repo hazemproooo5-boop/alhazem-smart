@@ -694,7 +694,7 @@ export const cairoSalesProducts: Product[] = [
     "sku": "75QNED72B6T",
     "description": "تلفزيون LG QNED AI QNED72 Mini LED مقاس 75 بوصة، موديل 75QNED72B6T. تمت مطابقة الموديل مع صفحة LG Egypt الرسمية. السعر والتوفر المحلي يحتاجان تحققاً مستقلاً قبل الاعتماد.",
     "specifications": {"نوع الشاشة":"QNED Mini LED","المقاس":"75 بوصة","الدقة":"4K Ultra HD (3840 × 2160)","النظام":"webOS 26","المصدر الفني":"صفحة LG Egypt الرسمية"},
-    "availability": "صفحة Sharaf DG تعرض Add to Cart؛ فُحصت 2026-12-02، ويظل تأكيد الطلب النهائي خاضعاً لإتمام الشراء.",
+    "availability": "صفحة Sharaf DG المباشرة تعرض Add to Cart؛ فُحصت 2026-12-23، وتعرض توصيلاً تقديرياً 24 ديسمبر إلى الجيزة/6 أكتوبر. تأكيد المخزون والتنفيذ النهائي يظل خاضعاً لإتمام الطلب.",
     "officialProductUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/75qned72b6t/",
     "sourceUrl": "https://www.lg.com/eg_ar/tv-soundbars/qned/75qned72b6t/",
     "sourceType": "Official",
@@ -7096,5 +7096,44 @@ export const cairoSalesSmallAppliancePrices: PriceRecord[] = [
     "verificationStatus": "Verified",
     "isHistorical": false,
     "createdAt": "2026-12-05T16:00:00+02:00"
+  },
+  {
+    "id": "cs-price-299",
+    "productId": "cs-005",
+    "price": 48990,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Sharaf DG direct product page — exact LG 75QNED72B6T; EGP 48,990 inclusive of VAT; Add to Cart displayed; seller Sharaf DG; free 1-year brand warranty included; delivery estimate 24 Dec for Giza, 6th of October City; checked 2026-12-07. Stock and fulfilment remain subject to checkout confirmation.",
+    "sourceUrl": "https://egypt.sharafdg.com/product/lg-75inch-qned-ai-mini-led-qned72b-4k-smart-tv-magic-remote-hdr10-webos26-2026-75qned72b6t/",
+    "priceDate": "2026-12-07",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-07T16:00:00+02:00"
+  },
+  {
+    "id": "cs-price-300",
+    "productId": "cs-088",
+    "price": 899,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Carrefour Egypt direct product page — exact Mienta HB111938A; EGP 899 including VAT; Carrefour seller; Add to cart displayed; delivery slot Wednesday 12 PM–4 PM; warranty not stated; checked 2026-12-09. Price observation only.",
+    "sourceUrl": "https://www.carrefouregypt.com/mafegy/en/blender/mienta-hand-blender-hb111938a-450w/p/674730",
+    "priceDate": "2026-12-09",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-09T16:00:00+02:00"
+  },
+  {
+    "id": "cs-price-301",
+    "productId": "cs-005",
+    "price": 48990,
+    "currency": "EGP",
+    "priceType": "Official Price",
+    "source": "Sharaf DG direct product page — exact LG 75QNED72B6T; EGP 48,990 inclusive of VAT; seller Sharaf DG; free 1-year brand warranty included; Add to Cart displayed; delivery estimate 24 Dec for Giza, 6th of October City; checked 2026-12-23. Price observation only; checkout and final fulfilment remain unconfirmed. Product verification status remains Partially Verified.",
+    "sourceUrl": "https://egypt.sharafdg.com/ar/product/lg-75inch-qned-ai-mini-led-qned72b-4k-smart-tv-magic-remote-hdr10-webos26-2026-75qned72b6t/?promo=197068",
+    "priceDate": "2026-12-23",
+    "verificationStatus": "Verified",
+    "isHistorical": false,
+    "createdAt": "2026-12-23T16:00:00+02:00"
   }
 ];
