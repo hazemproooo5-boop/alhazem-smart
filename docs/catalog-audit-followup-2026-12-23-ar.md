@@ -64,3 +64,10 @@
 - لم تُحذف سجلات منتجات أو أسعار.
 - الأسعار القديمة التي ثبت نفادها أو تغيّرها لا تُعرض كأسعار حالية.
 - لا يزال إكمال مراجعة كل المنتجات الـ109، وصور AUX/Bosch، وضمانات بقية المنتجات، ومراجع/شعارات بقية العلامات النشطة، وحسم تكرار Cookin، ومراجعة بقية Cairo Sales غير المنتهية مطلوباً.
+
+
+## تحديث Cairo Sales إضافي — 23 ديسمبر 2026
+- `cs-price-303` / المنتج `cs-069`: حلة Aboud ستانلس، EAN 6223005010117، EGP 2,999، خصم 8% من سعر مرجعي EGP 3,260، تحذير آخر قطع بالمخزون. تعارض المقاس مستمر: عنوان/أبعاد الصفحة 38 سم وجدول المواصفات 35 سم؛ لذلك Partially Verified فقط. VAT والضمان غير مذكورين.
+  https://cairosales.com/en/cookware-tableware/aboud-stainless-steel-pot-size-38cm-6223005010117.html
+- `cs-price-304` / المنتج `cs-072`: SAFLON Powerline S-6649، 26 سم، أسود مربع، EGP 2,779، خصم 13% من سعر مرجعي EGP 3,194، تحذير آخر قطع بالمخزون. VAT والضمان غير مذكورين؛ الحالة Partially Verified.
+  https://cairosales.com/en/cookware-tableware/saflon-powerline-granite-pot-26-cm-square-shape-black-s-6649.html
