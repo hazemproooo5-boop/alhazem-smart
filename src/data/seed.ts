@@ -1,6 +1,7 @@
 import { Brand, NewsItem, PriceRecord, Product, SiteSettings, Supplier, Tip } from '../types';
 import { cairoSalesBrands, cairoSalesProducts, cairoSalesPrices, cairoSalesCookwareProducts, cairoSalesCookwarePrices, cairoSalesSmallApplianceProducts, cairoSalesSmallAppliancePrices } from './cairoSalesCatalog';
 import { brandDirectoryNames } from './brandDirectory';
+import { officialManufacturerProducts } from './officialManufacturerProducts';
 
 const existingBrandKeys = new Set(['samsung', 'lg', 'bosch', 'beko', 'aux', ...cairoSalesBrands.map((brand) => brand.name.toLocaleLowerCase())]);
 const additionalDirectoryBrands: Brand[] = brandDirectoryNames
@@ -199,6 +200,7 @@ export const products: Product[] = [
   ...cairoSalesProducts,
   ...cairoSalesCookwareProducts,
   ...cairoSalesSmallApplianceProducts,
+  ...officialManufacturerProducts,
 ];
 
 export const prices: PriceRecord[] = [
