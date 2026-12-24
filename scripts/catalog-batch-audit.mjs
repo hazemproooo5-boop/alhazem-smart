@@ -151,8 +151,8 @@ rows.push(...officialProductBlocks.map(block => ({
   imageCandidateSourceUrls: readSeedArray(block, 'imageCandidateSourceUrls'),
   imageCandidateNotes: readSeedArray(block, 'imageCandidateNotes'),
   availability: readSeed(block, 'availability'),
-  published: /published:\\s*true/.test(block),
-  hasSpecifications: /specifications:\\s*\\{\\s*['"]/.test(block),
+  published: /published:\s*true/.test(block),
+  hasSpecifications: /specifications:\s*\{\s*['"]/.test(block),
 })));
 const productIds = rows.map(row => row.id).filter(Boolean);
 const duplicateProductIds = [...new Set(productIds.filter((id, index) => productIds.indexOf(id) !== index))];
@@ -170,7 +170,7 @@ const importedBrandIds = [...brandIdSection[1].matchAll(/"id"\s*:\s*"([^"]+)"/g)
 const coreBrandSection = seedSource.match(/const brandRecords: Brand\[\] = \[([\s\S]*?)\n  \.\.\.cairoSalesBrands/);
 if (!coreBrandSection) throw new Error('core brand records declaration not found');
 const coreBrandIds = [...coreBrandSection[1].matchAll(/\bid:\s*'([^']+)'/g)].map(match => match[1]);
-const directoryBrandIds = [...brandSource.matchAll(/^\\s*\"([^\"]+)\",?\\s*$/gm)].map(match => match[1].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
+const directoryBrandIds = [...brandSource.matchAll(/^\s*"([^"]+)",?\s*$/gm)].map(match => match[1].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
 const knownBrandIds = new Set([...coreBrandIds, ...importedBrandIds, ...directoryBrandIds]);
 const missingBrandReferences = rows
   .filter(row => !row.brandId || !knownBrandIds.has(row.brandId))
