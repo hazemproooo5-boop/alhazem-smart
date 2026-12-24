@@ -5,6 +5,7 @@ const catalog = fs.readFileSync('src/data/cairoSalesCatalog.ts', 'utf8');
 const brandSource = fs.readFileSync('src/data/brandDirectory.ts', 'utf8');
 const companySource = fs.readFileSync('src/data/companyDirectory.ts', 'utf8');
 const seedSource = fs.readFileSync('src/data/seed.ts', 'utf8');
+const officialProductSource = fs.readFileSync('src/data/officialManufacturerProducts.ts', 'utf8');
 const appSource = fs.readFileSync('src/App.tsx', 'utf8');
 
 const declarations = [...catalog.matchAll(/export const (\w+)\s*:\s*[^=]+=/g)];
@@ -74,6 +75,7 @@ const readSeed = (block, key) => {
 };
 const readArray = (block, key) => { const match = block.match(new RegExp('"' + key + '"\\s*:\\s*\\[([\\s\\S]*?)\\]')); return match ? [...match[1].matchAll(/"([^"\\]*(?:\\.[^"\\]*)*)"/g)].map(m => m[1]) : []; };
 const readSeedArray = (block, key) => { const match = block.match(new RegExp('\\b' + key + '\\s*:\\s*\\[([\\s\\S]*?)\\]')); return match ? [...match[1].matchAll(/'([^']*)'|"([^"\\]*(?:\\.[^"\\]*)*)"/g)].map(m => m[1] ?? m[2]) : []; };
+const officialProductBlocks = parseObjects(officialProductSource);
 const catalogPriceBlocks = priceSections.flatMap(section => parseObjects(section.source));
 const seedPriceSection = seedSource.match(/export const prices: PriceRecord\[\] = \[([\s\S]*?)\n\];/);
 if (!seedPriceSection) throw new Error('seed prices declaration not found');
@@ -130,6 +132,28 @@ const rows = [
   hasSpecifications: /"specifications"\s*:\s*\{\s*"/.test(block),
   })),
 ];
+rows.push(...officialProductBlocks.map(block => ({
+  id: readSeed(block, 'id'),
+  name: readSeed(block, 'name'),
+  brandId: readSeed(block, 'brandId'),
+  categoryId: readSeed(block, 'categoryId'),
+  model: readSeed(block, 'model') || readSeed(block, 'sku'),
+  verificationStatus: readSeed(block, 'verificationStatus') || 'Missing',
+  sourceUrl: readSeed(block, 'sourceUrl'),
+  officialProductUrl: readSeed(block, 'officialProductUrl'),
+  verifiedDate: readSeed(block, 'verifiedDate'),
+  imageUrl: readSeed(block, 'imageUrl'),
+  imageSourceUrl: readSeed(block, 'imageSourceUrl'),
+  imageVerifiedDate: readSeed(block, 'imageVerifiedDate'),
+  imageCandidateUrl: readSeed(block, 'imageCandidateUrl'),
+  imageCandidateSourceUrl: readSeed(block, 'imageCandidateSourceUrl'),
+  imageCandidateUrls: readSeedArray(block, 'imageCandidateUrls'),
+  imageCandidateSourceUrls: readSeedArray(block, 'imageCandidateSourceUrls'),
+  imageCandidateNotes: readSeedArray(block, 'imageCandidateNotes'),
+  availability: readSeed(block, 'availability'),
+  published: /published:\s*true/.test(block),
+  hasSpecifications: /specifications:\s*\{\s*['"]/.test(block),
+})));
 const productIds = rows.map(row => row.id).filter(Boolean);
 const duplicateProductIds = [...new Set(productIds.filter((id, index) => productIds.indexOf(id) !== index))];
 const priceProductIds = [
@@ -146,7 +170,8 @@ const importedBrandIds = [...brandIdSection[1].matchAll(/"id"\s*:\s*"([^"]+)"/g)
 const coreBrandSection = seedSource.match(/const brandRecords: Brand\[\] = \[([\s\S]*?)\n  \.\.\.cairoSalesBrands/);
 if (!coreBrandSection) throw new Error('core brand records declaration not found');
 const coreBrandIds = [...coreBrandSection[1].matchAll(/\bid:\s*'([^']+)'/g)].map(match => match[1]);
-const knownBrandIds = new Set([...coreBrandIds, ...importedBrandIds]);
+const directoryBrandIds = [...brandSource.matchAll(/^\s*"([^"]+)",?\s*$/gm)].map(match => match[1].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
+const knownBrandIds = new Set([...coreBrandIds, ...importedBrandIds, ...directoryBrandIds]);
 const missingBrandReferences = rows
   .filter(row => !row.brandId || !knownBrandIds.has(row.brandId))
   .map(({ id, name, brandId }) => ({ id, name, brandId }));
@@ -328,6 +353,7 @@ const summary = {
   productSections: [
     { name: 'seed.products', records: seedProductBlocks.length },
     ...productSections.map(section => ({ name: section.name, records: parseObjects(section.source).length })),
+    { name: 'officialManufacturerProducts', records: officialProductBlocks.length },
   ],
   priceSections: [
     { name: 'seed.prices', records: seedPriceBlocks.length },
