@@ -693,10 +693,13 @@ function VirtualKitchenPage() {
   const items = [{ name: 'ثلاجة', w: 0.8 }, { name: 'فرن', w: 0.6 }, { name: 'بوتاجاز', w: 0.6 }, { name: 'حوض', w: 0.8 }, { name: 'غسالة أطباق', w: 0.6 }, { name: 'غسالة ملابس', w: 0.65 }, { name: 'وحدة تخزين', w: 0.9 }, { name: 'ميكروويف', w: 0.55 }];
   const selectedItems = items.filter((item) => selected.includes(item.name));
   const used = selectedItems.reduce((sum, item) => sum + item.w, 0);
-  const run = layout === 'U' ? width + depth * 2 : layout === 'L' ? width + depth : width;
-  const over = used > run;
+  // The selected items are currently rendered on the main wall, so validate them against that wall only.
+  // Side-wall lengths contribute to the layout footprint, not to the capacity of the main-wall row.
+  const mainWallCapacity = width;
+  const totalLayoutRun = layout === 'U' ? width + depth * 2 : layout === 'L' ? width + depth : width;
+  const over = used > mainWallCapacity;
   const [notes, setNotes] = useState('');
-  const summaryText = 'تخطيط مطبخ مبدئي\\nالأبعاد: ' + width + ' × ' + depth + ' م\\nالشكل: ' + layout + '\\nالعناصر: ' + selected.join('، ') + '\\nعرض العناصر: ' + used.toFixed(2) + ' م\\nالطول التقديري المتاح: ' + run.toFixed(2) + ' م\\nالملاحظات: ' + notes;
+  const summaryText = 'تخطيط مطبخ مبدئي\\nالأبعاد: ' + width + ' × ' + depth + ' م\\nالشكل: ' + layout + '\\nالعناصر: ' + selected.join('، ') + '\\nعرض العناصر: ' + used.toFixed(2) + ' م\\nالطول الإجمالي لمسارات التوزيع: ' + totalLayoutRun.toFixed(2) + ' م\\nالسعة المتاحة على الجدار الرئيسي: ' + mainWallCapacity.toFixed(2) + ' م\\nالملاحظات: ' + notes;
   return (
     <div className="container page-block">
       <div className="page-heading"><span className="eyebrow">أداة تخطيط أولية</span><h1>المطبخ الافتراضي</h1><p>خطط توزيعاً مبدئياً للأجهزة والوحدات وفق أبعاد مطبخك. هذا تصور تخطيطي وليس رسماً هندسياً تنفيذياً.</p></div>
@@ -710,7 +713,7 @@ function VirtualKitchenPage() {
         </section>
         <section className="kitchen-preview"><h2>معاينة التوزيع</h2>
           <div className={'kitchen-plan layout-' + layout}><div className="kitchen-run"><span>الجدار الرئيسي · {width.toFixed(1)} م</span>{selected.map((name) => <b key={name}>{name}</b>)}</div>{layout !== 'I' ? <div className="kitchen-run side-run"><span>الجدار الجانبي · {depth.toFixed(1)} م</span><b>سطح عمل</b><b>وحدات تخزين</b></div> : null}{layout === 'U' ? <div className="kitchen-run third-run"><span>الضلع المقابل</span><b>سطح تحضير</b></div> : null}</div>
-          {over ? <div className="result-box" role="alert">مجموع عروض العناصر المختارة ({used.toFixed(2)} م) أكبر من عرض الجدار الرئيسي ({width.toFixed(2)} م). عدّل الاختيار أو الأبعاد. هذه الحسابات تقريبية.</div> : null}<div className="kitchen-stats"><div><strong>{(width * depth).toFixed(1)} م²</strong><span>مساحة الأرضية التقديرية</span></div><div><strong>{used.toFixed(2)} م</strong><span>عرض العناصر المختارة</span></div><div><strong>{Math.max(0, run - used).toFixed(2)} م</strong><span>طول توزيع متبقٍ تقديري</span></div></div>
+          {over ? <div className="result-box" role="alert">مجموع عروض العناصر المختارة ({used.toFixed(2)} م) أكبر من سعة الجدار الرئيسي ({mainWallCapacity.toFixed(2)} م). الجداران الجانبيان لا يضيفان سعة إلى صف الجدار الرئيسي. عدّل الاختيار أو الأبعاد. هذه الحسابات تقريبية.</div> : null}<div className="kitchen-stats"><div><strong>{(width * depth).toFixed(1)} م²</strong><span>مساحة الأرضية التقديرية</span></div><div><strong>{used.toFixed(2)} م</strong><span>عرض العناصر المختارة</span></div><div><strong>{Math.max(0, mainWallCapacity - used).toFixed(2)} م</strong><span>طول توزيع متبقٍ تقديري</span></div></div>
           <label className="kitchen-notes">ملاحظات إضافية<textarea value={notes} onChange={(e) => setNotes(e.target.value)} placeholder="النوافذ، الأعمدة، نقاط المياه والكهرباء، اتجاه فتح الأبواب..." /></label><button type="button" className="secondary-button" onClick={() => navigator.clipboard.writeText(summaryText)}>نسخ ملخص المخطط</button><p className="kitchen-note">يجب مراجعة الأبعاد الفعلية وفتحات الأبواب والتهوية والكهرباء والمياه والصرف مع فني مختص قبل التنفيذ.</p>
           <Link to="/support" className="primary-button">اطلب مساعدة في تخطيط مطبخك</Link>
         </section>
