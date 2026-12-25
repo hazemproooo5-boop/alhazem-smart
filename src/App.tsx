@@ -691,8 +691,9 @@ function VirtualKitchenPage() {
   const [layout, setLayout] = useState('L');
   const [selected, setSelected] = useState<string[]>(['ثلاجة', 'فرن', 'حوض', 'بوتاجاز']);
   const items = [{ name: 'ثلاجة', w: 0.8 }, { name: 'فرن', w: 0.6 }, { name: 'بوتاجاز', w: 0.6 }, { name: 'حوض', w: 0.8 }, { name: 'غسالة أطباق', w: 0.6 }, { name: 'غسالة ملابس', w: 0.65 }, { name: 'وحدة تخزين', w: 0.9 }, { name: 'ميكروويف', w: 0.55 }];
+  const [itemWidths, setItemWidths] = useState<Record<string, number>>(() => Object.fromEntries(items.map((item) => [item.name, item.w])));
   const selectedItems = items.filter((item) => selected.includes(item.name));
-  const used = selectedItems.reduce((sum, item) => sum + item.w, 0);
+  const used = selectedItems.reduce((sum, item) => sum + (itemWidths[item.name] ?? item.w), 0);
   // The selected items are currently rendered on the main wall, so validate them against that wall only.
   // Side-wall lengths contribute to the layout footprint, not to the capacity of the main-wall row.
   const mainWallCapacity = width;
@@ -709,7 +710,7 @@ function VirtualKitchenPage() {
           <label>طول الجدار الجانبي بالمتر<input type="number" min="1" max="20" step="0.1" value={depth} onChange={(e) => setDepth(Math.max(1, Number(e.target.value) || 1))} /></label>
           <label>شكل المطبخ<select value={layout} onChange={(e) => setLayout(e.target.value)}><option value="I">خطي</option><option value="L">حرف L</option><option value="U">حرف U</option></select></label>
           <h3>الأجهزة والوحدات</h3><p>اختر العناصر لتقدير مجموع عروضها.</p>
-          {items.map((item) => <label className="kitchen-option" key={item.name}><input type="checkbox" checked={selected.includes(item.name)} onChange={(e) => setSelected((prev) => e.target.checked ? [...prev, item.name] : prev.filter((name) => name !== item.name))} />{item.name}<small>{item.w.toFixed(2)} م</small></label>)}
+          <p className="kitchen-note">العروض التالية قيم افتراضية للتخطيط الأولي وليست مواصفات موديلات بعينها. عدّل عرض كل عنصر وفق بطاقة الجهاز أو القياس الفعلي.</p>{items.map((item) => <label className="kitchen-option" key={item.name}><input type="checkbox" checked={selected.includes(item.name)} onChange={(e) => setSelected((prev) => e.target.checked ? [...prev, item.name] : prev.filter((name) => name !== item.name))} />{item.name}<input aria-label={'عرض ' + item.name + ' بالمتر'} type="number" min="0.1" max="5" step="0.05" value={itemWidths[item.name] ?? item.w} onChange={(e) => setItemWidths((prev) => ({ ...prev, [item.name]: Math.max(0.1, Number(e.target.value) || 0.1) }))} /><small>متر</small></label>)}
         </section>
         <section className="kitchen-preview"><h2>معاينة التوزيع</h2>
           <div className={'kitchen-plan layout-' + layout}><div className="kitchen-run"><span>الجدار الرئيسي · {width.toFixed(1)} م</span>{selected.map((name) => <b key={name}>{name}</b>)}</div>{layout !== 'I' ? <div className="kitchen-run side-run"><span>الجدار الجانبي · {depth.toFixed(1)} م</span><b>سطح عمل</b><b>وحدات تخزين</b></div> : null}{layout === 'U' ? <div className="kitchen-run third-run"><span>الضلع المقابل</span><b>سطح تحضير</b></div> : null}</div>
@@ -718,6 +719,16 @@ function VirtualKitchenPage() {
           <Link to="/support" className="primary-button">اطلب مساعدة في تخطيط مطبخك</Link>
         </section>
       </div>
+      <section className="section-block">
+        <h2>منتجات المطبخ الموثقة في الكتالوج</h2>
+        <p>هذه المنتجات اجتازت شروط النشر والتوثيق في الكتالوج. لا تُستخدم عروضها كقياسات تركيب؛ أدخل القياس الفعلي لكل جهاز في المخطط.</p>
+        <div className="cards-grid">
+          {catalogProducts.filter((product) => ['kitchen', 'small-appliances', 'air-fryers', 'cookware'].includes(product.categoryId)).map((product) => <article className="feature-card" key={product.id}>
+            <strong>{product.name}</strong><p dir="ltr">{product.model}</p><small>{product.categoryId}</small><div className="card-actions"><Link className="primary-button small" to={'/product/' + product.slug}>عرض تفاصيل المنتج</Link></div>
+          </article>)}
+        </div>
+        {catalogProducts.filter((product) => ['kitchen', 'small-appliances', 'air-fryers', 'cookware'].includes(product.categoryId)).length === 0 ? <div className="result-box" role="status">لا توجد حالياً منتجات مطبخ مستوفية لشروط التوثيق والنشر. لم نعرض منتجات غير مؤكدة على أنها موثقة. راجع الكتالوج بعد استكمال مطابقة الموديلات والمصادر والصور.</div> : null}
+      </section>
     </div>
   );
 }
