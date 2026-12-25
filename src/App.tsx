@@ -15,7 +15,7 @@ const categoryLabels: Record<string, string> = {
   lighting: 'الإضاءة', home: 'الأدوات المنزلية', cookware: 'أواني الطهي', 'small-appliances': 'الأجهزة المنزلية الصغيرة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ', 'dining-sets': 'أطقم السفرة',
   tv: 'التلفزيونات', audio: 'الصوتيات', water: 'تنقية المياه', heating: 'التدفئة',
 };
-const categoryIds = Array.from(new Set([...catalogProducts, ...catalogMonitoringProducts].map((product) => product.categoryId).concat(['home', 'cookware', 'kitchen-tools', 'plastics', 'kitchen-racks', 'dining-sets']))).sort();
+const categoryIds = Array.from(new Set([...catalogProducts, ...catalogMonitoringProducts].map((product) => product.categoryId).concat(['household', 'home', 'cookware', 'kitchen-tools', 'plastics', 'kitchen-racks', 'dining-sets']))).sort();
 const categoryList = categoryIds.map((id) => ({ id, label: categoryLabels[id] || id }));
 
 
