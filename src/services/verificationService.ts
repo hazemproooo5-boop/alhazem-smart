@@ -34,6 +34,9 @@ export const verificationService = {
         issues.push('حالة التوفر تحتاج تحققاً حديثاً');
       }
       if (!hasText(product.imageUrl)) issues.push('صورة المنتج غير مسجلة');
+      if (!hasText(product.imageSourceUrl)) issues.push('رابط مصدر الصورة غير مسجل');
+      if (!hasText(product.imageVerifiedDate)) issues.push('تاريخ التحقق من الصورة غير مسجل');
+      if (!hasText(product.verifiedDate)) issues.push('تاريخ توثيق بيانات المنتج غير مسجل');
       if (!hasText(product.sourceUrl)) issues.push('مصدر المنتج غير مسجل');
       if (
         Object.entries(product.specifications).length === 0
@@ -106,6 +109,9 @@ export const verificationService = {
           isPlaceholder(product.availability, /يحتاج تأكيد|غير محدد|غير متاح|غير متوفر|غير مؤكد/i),
         ),
         missingImages: countIssues((product) => !hasText(product.imageUrl)),
+        missingImageSources: countIssues((product) => !hasText(product.imageSourceUrl)),
+        missingImageVerificationDates: countIssues((product) => !hasText(product.imageVerifiedDate)),
+        missingProductVerificationDates: countIssues((product) => !hasText(product.verifiedDate)),
         missingSources: countIssues((product) => !hasText(product.sourceUrl)),
         missingSpecs: countIssues((product) =>
           Object.entries(product.specifications).length === 0

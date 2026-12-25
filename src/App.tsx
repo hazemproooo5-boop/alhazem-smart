@@ -788,6 +788,9 @@ function AdminPage() {
         <div className="feature-card"><strong>موديلات تحتاج استكمالاً</strong><p>{summary.missingModels}</p></div>
         <div className="feature-card"><strong>حالة توفر تحتاج تأكيداً</strong><p>{summary.missingAvailability}</p></div>
         <div className="feature-card"><strong>صور غير متوفرة</strong><p>{summary.missingImages}</p></div>
+        <div className="feature-card"><strong>مصادر الصور غير متوفرة</strong><p>{summary.missingImageSources}</p></div>
+        <div className="feature-card"><strong>تواريخ تحقق الصور غير متوفرة</strong><p>{summary.missingImageVerificationDates}</p></div>
+        <div className="feature-card"><strong>تواريخ توثيق المنتجات غير متوفرة</strong><p>{summary.missingProductVerificationDates}</p></div>
         <div className="feature-card"><strong>مصادر غير متوفرة</strong><p>{summary.missingSources}</p></div>
         <div className="feature-card"><strong>مواصفات غير مكتملة</strong><p>{summary.missingSpecs}</p></div>
         <div className="feature-card"><strong>ضمان غير متوفر</strong><p>{summary.missingWarranty}</p></div>
