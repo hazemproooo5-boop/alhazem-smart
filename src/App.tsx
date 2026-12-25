@@ -11,11 +11,11 @@ import { catalogMonitoringProducts, catalogProducts } from './services/catalogSe
 import { priceService } from './services/priceService';
 
 const categoryLabels: Record<string, string> = {
-  ac: 'التكييف', appliances: 'الأجهزة المنزلية', kitchen: 'أجهزة المطبخ', household: 'أجهزة المنزل',
-  lighting: 'الإضاءة', home: 'الأدوات المنزلية', cookware: 'أواني الطهي', 'small-appliances': 'الأجهزة المنزلية الصغيرة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ',
+  ac: 'التكييف', appliances: 'الأجهزة المنزلية', kitchen: 'أجهزة المطبخ', household: 'أدوات المنزل',
+  lighting: 'الإضاءة', home: 'الأدوات المنزلية', cookware: 'أواني الطهي', 'small-appliances': 'الأجهزة المنزلية الصغيرة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ', 'dining-sets': 'أطقم السفرة',
   tv: 'التلفزيونات', audio: 'الصوتيات', water: 'تنقية المياه', heating: 'التدفئة',
 };
-const categoryIds = Array.from(new Set([...catalogProducts, ...catalogMonitoringProducts].map((product) => product.categoryId))).sort();
+const categoryIds = Array.from(new Set([...catalogProducts, ...catalogMonitoringProducts].map((product) => product.categoryId).concat(['household', 'home', 'cookware', 'kitchen-tools', 'plastics', 'kitchen-racks', 'dining-sets']))).sort();
 const categoryList = categoryIds.map((id) => ({ id, label: categoryLabels[id] || id }));
 
 
@@ -640,8 +640,8 @@ function CatalogCenterPage() {
   const [term, setTerm] = useState('');
   const [catalogParams] = useSearchParams();
   const [category, setCategory] = useState(catalogParams.get('category') ?? 'all');
-  const categoryNames: Record<string, string> = { ac: 'التكييف', tv: 'التلفزيونات', audio: 'الصوتيات', cookware: 'أواني الطهي', kitchen: 'أجهزة المطبخ', home: 'المنزل', appliances: 'الأجهزة المنزلية', 'small-appliances': 'الأجهزة الصغيرة', lighting: 'الإضاءة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ' };
-  const categories = Array.from(new Set([...catalogMonitoringProducts, ...catalogProducts].map((p) => p.categoryId))).sort();
+  const categoryNames: Record<string, string> = { ac: 'التكييف', tv: 'التلفزيونات', audio: 'الصوتيات', cookware: 'أواني الطهي', kitchen: 'أجهزة المطبخ', home: 'المنزل', appliances: 'الأجهزة المنزلية', 'small-appliances': 'الأجهزة الصغيرة', lighting: 'الإضاءة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ', 'dining-sets': 'أطقم السفرة' };
+  const categories = Array.from(new Set([...catalogMonitoringProducts, ...catalogProducts].map((p) => p.categoryId).concat(['home', 'cookware', 'kitchen-tools', 'plastics', 'kitchen-racks', 'dining-sets']))).sort();
   const normalizedQuery = normalizeCatalogTerm(term);
   const queryTerms = normalizedQuery.split(/\\s+/).filter(Boolean);
   const matchesProduct = (p: Product) => {
@@ -659,9 +659,8 @@ function CatalogCenterPage() {
   return (
     <div className="container page-block">
       <div className="page-heading"><span className="eyebrow">دليل الحازم</span><h1>كتالوج الأجهزة والأصناف</h1><p>تصفح منظم حسب القسم، وابحث بالاسم أو الماركة أو رقم الموديل. السجلات غير المكتملة محفوظة بوضوح كبيانات قيد التحقق.</p></div>
-      <section className="category-tiles" aria-label="أقسام الأجهزة">
-        {categories.map((id) => <button type="button" key={id} className={category === id ? 'category-tile active' : 'category-tile'} onClick={() => setCategory(category === id ? 'all' : id)}><strong>{categoryNames[id] || id}</strong><span>{[...catalogMonitoringProducts, ...catalogProducts].filter((p) => p.categoryId === id).length} صنف</span></button>)}
-      </section>
+      <section className="section-block" aria-label="الأجهزة الكهربائية"><h2>الأجهزة الكهربائية والإلكترونية</h2><div className="category-tiles">{categories.filter((id) => ['ac', 'appliances', 'kitchen', 'small-appliances', 'air-fryers', 'tv', 'audio', 'water', 'heating', 'lighting'].includes(id)).map((id) => <button type="button" key={id} className={category === id ? 'category-tile active' : 'category-tile'} onClick={() => setCategory(category === id ? 'all' : id)}><strong>{categoryNames[id] || id}</strong><span>{[...catalogMonitoringProducts, ...catalogProducts].filter((p) => p.categoryId === id).length} صنف</span></button>)}</div></section>
+      <section className="section-block" aria-label="المنزل وأدوات المعيشة"><h2>المنزل وأدوات المعيشة</h2><p>قسم مستقل لأدوات المنزل والطهي والتقديم والتخزين والتنظيم، منفصل عن الأجهزة الكهربائية.</p><div className="category-tiles">{categories.filter((id) => ['household', 'home', 'cookware', 'kitchen-tools', 'plastics', 'kitchen-racks', 'dining-sets'].includes(id)).map((id) => <button type="button" key={id} className={category === id ? 'category-tile active' : 'category-tile'} onClick={() => setCategory(category === id ? 'all' : id)}><strong>{categoryNames[id] || id}</strong><span>{[...catalogMonitoringProducts, ...catalogProducts].filter((p) => p.categoryId === id).length} صنف</span></button>)}</div></section>
       <section className="catalog-toolbar">
         <label className="catalog-search"><span>بحث في جميع الأصناف</span><input value={term} onChange={(e) => setTerm(e.target.value)} placeholder="اسم الجهاز، الماركة، أو رقم الموديل..." /></label>
         <label className="catalog-filter"><span>القسم</span><select value={category} onChange={(e) => setCategory(e.target.value)}><option value="all">كل الأقسام</option>{categories.map((id) => <option key={id} value={id}>{categoryNames[id] || id}</option>)}</select></label>
