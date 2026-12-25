@@ -11,7 +11,7 @@ import { catalogMonitoringProducts, catalogProducts } from './services/catalogSe
 import { priceService } from './services/priceService';
 
 const categoryLabels: Record<string, string> = {
-  ac: 'التكييف', appliances: 'الأجهزة المنزلية', kitchen: 'أجهزة المطبخ', household: 'أجهزة المنزل',
+  ac: 'التكييف', appliances: 'الأجهزة المنزلية', kitchen: 'أجهزة المطبخ', household: 'أدوات المنزل',
   lighting: 'الإضاءة', home: 'الأدوات المنزلية', cookware: 'أواني الطهي', 'small-appliances': 'الأجهزة المنزلية الصغيرة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ', 'dining-sets': 'أطقم السفرة',
   tv: 'التلفزيونات', audio: 'الصوتيات', water: 'تنقية المياه', heating: 'التدفئة',
 };
