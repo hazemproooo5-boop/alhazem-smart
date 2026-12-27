@@ -688,34 +688,83 @@ function CatalogCenterPage() {
 function VirtualKitchenPage() {
   const [width, setWidth] = useState(3.6);
   const [depth, setDepth] = useState(2.4);
-  const [layout, setLayout] = useState('L');
+  const [layout, setLayout] = useState<'I' | 'L' | 'U'>('L');
   const [selected, setSelected] = useState<string[]>(['ثلاجة', 'فرن', 'حوض', 'بوتاجاز']);
-  const items = [{ name: 'ثلاجة', w: 0.8 }, { name: 'فرن', w: 0.6 }, { name: 'بوتاجاز', w: 0.6 }, { name: 'حوض', w: 0.8 }, { name: 'غسالة أطباق', w: 0.6 }, { name: 'غسالة ملابس', w: 0.65 }, { name: 'وحدة تخزين', w: 0.9 }, { name: 'ميكروويف', w: 0.55 }];
+  const items = [
+    { name: 'ثلاجة', w: 0.8, wall: 'main' },
+    { name: 'فرن', w: 0.6, wall: 'main' },
+    { name: 'بوتاجاز', w: 0.6, wall: 'main' },
+    { name: 'حوض', w: 0.8, wall: 'side' },
+    { name: 'غسالة أطباق', w: 0.6, wall: 'side' },
+    { name: 'غسالة ملابس', w: 0.65, wall: 'side' },
+    { name: 'وحدة تخزين', w: 0.9, wall: 'main' },
+    { name: 'ميكروويف', w: 0.55, wall: 'main' },
+  ];
   const [itemWidths, setItemWidths] = useState<Record<string, number>>(() => Object.fromEntries(items.map((item) => [item.name, item.w])));
+  const [placements, setPlacements] = useState<Record<string, 'main' | 'side' | 'third'>>(() => Object.fromEntries(items.map((item) => [item.name, item.wall])) as Record<string, 'main' | 'side' | 'third'>);
   const selectedItems = items.filter((item) => selected.includes(item.name));
+  const wallFor = (name: string) => {
+    const value = placements[name] ?? 'main';
+    if (layout === 'I') return 'main';
+    if (layout === 'L' && value === 'third') return 'side';
+    return value;
+  };
+  const usedByWall = {
+    main: selectedItems.filter((item) => wallFor(item.name) === 'main').reduce((sum, item) => sum + (itemWidths[item.name] ?? item.w), 0),
+    side: layout !== 'I' ? selectedItems.filter((item) => wallFor(item.name) === 'side').reduce((sum, item) => sum + (itemWidths[item.name] ?? item.w), 0) : 0,
+    third: layout === 'U' ? selectedItems.filter((item) => wallFor(item.name) === 'third').reduce((sum, item) => sum + (itemWidths[item.name] ?? item.w), 0) : 0,
+  };
+  const capacityByWall = { main: width, side: depth, third: width };
+  const overWalls = (['main', 'side', 'third'] as const).filter((wall) => usedByWall[wall] > capacityByWall[wall] && (wall === 'main' || (wall === 'side' && layout !== 'I') || (wall === 'third' && layout === 'U')));
   const used = selectedItems.reduce((sum, item) => sum + (itemWidths[item.name] ?? item.w), 0);
-  // The selected items are currently rendered on the main wall, so validate them against that wall only.
-  // Side-wall lengths contribute to the layout footprint, not to the capacity of the main-wall row.
-  const mainWallCapacity = width;
   const totalLayoutRun = layout === 'U' ? width + depth * 2 : layout === 'L' ? width + depth : width;
-  const over = used > mainWallCapacity;
   const [notes, setNotes] = useState('');
-  const summaryText = 'تخطيط مطبخ مبدئي\\nالأبعاد: ' + width + ' × ' + depth + ' م\\nالشكل: ' + layout + '\\nالعناصر: ' + selected.join('، ') + '\\nعرض العناصر: ' + used.toFixed(2) + ' م\\nالطول الإجمالي لمسارات التوزيع: ' + totalLayoutRun.toFixed(2) + ' م\\nالسعة المتاحة على الجدار الرئيسي: ' + mainWallCapacity.toFixed(2) + ' م\\nالملاحظات: ' + notes;
+  const summaryText = 'تخطيط مطبخ مبدئي\\nالأبعاد: ' + width + ' × ' + depth + ' م\\nالشكل: ' + layout + '\\nالعناصر: ' + selectedItems.map((item) => item.name + ' (' + wallFor(item.name) + ': ' + (itemWidths[item.name] ?? item.w).toFixed(2) + ' م)').join('، ') + '\\nالمستخدم/المتاح: رئيسي ' + usedByWall.main.toFixed(2) + '/' + width.toFixed(2) + ' م، جانبي ' + usedByWall.side.toFixed(2) + '/' + depth.toFixed(2) + ' م، مقابل ' + usedByWall.third.toFixed(2) + '/' + width.toFixed(2) + ' م\\nإجمالي مسارات التوزيع: ' + totalLayoutRun.toFixed(2) + ' م\\nالملاحظات: ' + notes;
+  const wallItems = (wall: 'main' | 'side' | 'third') => selectedItems.filter((item) => wallFor(item.name) === wall);
+  const renderWall = (wall: 'main' | 'side' | 'third', label: string, capacity: number) => (
+    <div className={'kitchen-run ' + (wall === 'side' ? 'side-run' : wall === 'third' ? 'third-run' : '')} key={wall}>
+      <span>{label} · {capacity.toFixed(1)} م · مستخدم {usedByWall[wall].toFixed(2)} م</span>
+      {wallItems(wall).map((item) => <b key={item.name}>{item.name} · {(itemWidths[item.name] ?? item.w).toFixed(2)} م</b>)}
+      {wallItems(wall).length === 0 ? <small>لا توجد عناصر موزعة على هذا الجدار</small> : null}
+    </div>
+  );
   return (
     <div className="container page-block">
-      <div className="page-heading"><span className="eyebrow">أداة تخطيط أولية</span><h1>المطبخ الافتراضي</h1><p>خطط توزيعاً مبدئياً للأجهزة والوحدات وفق أبعاد مطبخك. هذا تصور تخطيطي وليس رسماً هندسياً تنفيذياً.</p></div>
+      <div className="page-heading"><span className="eyebrow">أداة تخطيط أولية</span><h1>المطبخ الافتراضي</h1><p>وزّع الأجهزة والوحدات على الجدران، وعدّل عروضها وقارن كل جدار بسعته بصورة مستقلة. هذا تصور تخطيطي وليس رسماً هندسياً تنفيذياً.</p></div>
       <div className="kitchen-planner">
         <section className="kitchen-controls"><h2>الأبعاد والتوزيع</h2>
           <label>عرض الجدار الرئيسي بالمتر<input type="number" min="1" max="20" step="0.1" value={width} onChange={(e) => setWidth(Math.max(1, Number(e.target.value) || 1))} /></label>
           <label>طول الجدار الجانبي بالمتر<input type="number" min="1" max="20" step="0.1" value={depth} onChange={(e) => setDepth(Math.max(1, Number(e.target.value) || 1))} /></label>
-          <label>شكل المطبخ<select value={layout} onChange={(e) => setLayout(e.target.value)}><option value="I">خطي</option><option value="L">حرف L</option><option value="U">حرف U</option></select></label>
-          <h3>الأجهزة والوحدات</h3><p>اختر العناصر لتقدير مجموع عروضها.</p>
-          <p className="kitchen-note">العروض التالية قيم افتراضية للتخطيط الأولي وليست مواصفات موديلات بعينها. عدّل عرض كل عنصر وفق بطاقة الجهاز أو القياس الفعلي.</p>{items.map((item) => <label className="kitchen-option" key={item.name}><input type="checkbox" checked={selected.includes(item.name)} onChange={(e) => setSelected((prev) => e.target.checked ? [...prev, item.name] : prev.filter((name) => name !== item.name))} />{item.name}<input aria-label={'عرض ' + item.name + ' بالمتر'} type="number" min="0.1" max="5" step="0.05" value={itemWidths[item.name] ?? item.w} onChange={(e) => setItemWidths((prev) => ({ ...prev, [item.name]: Math.max(0.1, Number(e.target.value) || 0.1) }))} /><small>متر</small></label>)}
+          <label>شكل المطبخ<select value={layout} onChange={(e) => setLayout(e.target.value as 'I' | 'L' | 'U')}><option value="I">خطي</option><option value="L">حرف L</option><option value="U">حرف U</option></select></label>
+          <h3>الأجهزة والوحدات</h3><p>اختر العناصر، ثم حدد الجدار الذي ستشغله واضبط عرضها التقديري.</p>
+          <p className="kitchen-note">العروض الافتراضية تقديرية وليست مواصفات موديلات بعينها. لا تعتمد قياساً قبل مطابقته مع بطاقة المنتج أو القياس الفعلي.</p>
+          {items.map((item) => <div className="kitchen-option" key={item.name}>
+            <label><input type="checkbox" checked={selected.includes(item.name)} onChange={(e) => setSelected((prev) => e.target.checked ? [...prev, item.name] : prev.filter((name) => name !== item.name))} />{item.name}</label>
+            {selected.includes(item.name) ? <div className="kitchen-item-settings">
+              <select aria-label={'جدار ' + item.name} value={wallFor(item.name)} onChange={(e) => setPlacements((prev) => ({ ...prev, [item.name]: e.target.value as 'main' | 'side' | 'third' }))}>
+                <option value="main">الجدار الرئيسي</option>
+                {layout !== 'I' ? <option value="side">الجدار الجانبي</option> : null}
+                {layout === 'U' ? <option value="third">الجدار المقابل</option> : null}
+              </select>
+              <input aria-label={'عرض ' + item.name + ' بالمتر'} type="number" min="0.1" max="5" step="0.05" value={itemWidths[item.name] ?? item.w} onChange={(e) => setItemWidths((prev) => ({ ...prev, [item.name]: Math.max(0.1, Number(e.target.value) || 0.1) }))} />
+              <small>متر</small>
+            </div> : null}
+          </div>)}
         </section>
         <section className="kitchen-preview"><h2>معاينة التوزيع</h2>
-          <div className={'kitchen-plan layout-' + layout}><div className="kitchen-run"><span>الجدار الرئيسي · {width.toFixed(1)} م</span>{selected.map((name) => <b key={name}>{name} · {(itemWidths[name] ?? 0).toFixed(2)} م</b>)}</div>{layout !== 'I' ? <div className="kitchen-run side-run"><span>الجدار الجانبي · {depth.toFixed(1)} م</span><b>سطح عمل</b><b>وحدات تخزين</b></div> : null}{layout === 'U' ? <div className="kitchen-run third-run"><span>الضلع المقابل</span><b>سطح تحضير</b></div> : null}</div>
-          {over ? <div className="result-box" role="alert">مجموع عروض العناصر المختارة ({used.toFixed(2)} م) أكبر من سعة الجدار الرئيسي ({mainWallCapacity.toFixed(2)} م). الجداران الجانبيان لا يضيفان سعة إلى صف الجدار الرئيسي. عدّل الاختيار أو الأبعاد. هذه الحسابات تقريبية.</div> : null}<div className="kitchen-stats"><div><strong>{(width * depth).toFixed(1)} م²</strong><span>مساحة الأرضية التقديرية</span></div><div><strong>{used.toFixed(2)} م</strong><span>عرض العناصر المختارة</span></div><div><strong>{Math.max(0, mainWallCapacity - used).toFixed(2)} م</strong><span>طول توزيع متبقٍ تقديري</span></div></div>
-          <label className="kitchen-notes">ملاحظات إضافية<textarea value={notes} onChange={(e) => setNotes(e.target.value)} placeholder="النوافذ، الأعمدة، نقاط المياه والكهرباء، اتجاه فتح الأبواب..." /></label><button type="button" className="secondary-button" onClick={() => navigator.clipboard.writeText(summaryText)}>نسخ ملخص المخطط</button><p className="kitchen-note">يجب مراجعة الأبعاد الفعلية وفتحات الأبواب والتهوية والكهرباء والمياه والصرف مع فني مختص قبل التنفيذ.</p>
+          <div className={'kitchen-plan layout-' + layout}>
+            {renderWall('main', 'الجدار الرئيسي', width)}
+            {layout !== 'I' ? renderWall('side', 'الجدار الجانبي', depth) : null}
+            {layout === 'U' ? renderWall('third', 'الجدار المقابل', width) : null}
+          </div>
+          {overWalls.length ? <div className="result-box" role="alert">تجاوزت العناصر سعة {overWalls.map((wall) => wall === 'main' ? 'الجدار الرئيسي' : wall === 'side' ? 'الجدار الجانبي' : 'الجدار المقابل').join(' و')}. راجع عرض العناصر أو أبعاد الجدار المعني؛ لا تُنقل السعة بين الجدران تلقائياً.</div> : null}
+          <div className="kitchen-stats"><div><strong>{(width * depth).toFixed(1)} م²</strong><span>مساحة مستطيل الغرفة التقديرية</span></div><div><strong>{used.toFixed(2)} م</strong><span>إجمالي عروض العناصر المختارة</span></div><div><strong>{Math.max(0, totalLayoutRun - used).toFixed(2)} م</strong><span>فرق إجمالي المسارات والعناصر (ليس خلوص تركيب)</span></div></div>
+          <div className="kitchen-wall-summary">
+            <p>الرئيسي: {usedByWall.main.toFixed(2)} / {width.toFixed(2)} م</p>
+            {layout !== 'I' ? <p>الجانبي: {usedByWall.side.toFixed(2)} / {depth.toFixed(2)} م</p> : null}
+            {layout === 'U' ? <p>المقابل: {usedByWall.third.toFixed(2)} / {width.toFixed(2)} م</p> : null}
+          </div>
+          <label className="kitchen-notes">ملاحظات إضافية<textarea value={notes} onChange={(e) => setNotes(e.target.value)} placeholder="النوافذ، الأعمدة، نقاط المياه والكهرباء، اتجاه فتح الأبواب..." /></label><button type="button" className="secondary-button" onClick={() => navigator.clipboard.writeText(summaryText)}>نسخ ملخص المخطط</button><p className="kitchen-note">راجع الأبعاد الفعلية، الخلوصات، فتحات الأبواب، التهوية، الكهرباء، المياه والصرف مع فني مختص قبل التنفيذ.</p>
           <Link to="/support" className="primary-button">اطلب مساعدة في تخطيط مطبخك</Link>
         </section>
       </div>
