@@ -15,8 +15,13 @@ const categoryLabels: Record<string, string> = {
   lighting: 'الإضاءة', home: 'الأدوات المنزلية', cookware: 'أواني الطهي', 'small-appliances': 'الأجهزة المنزلية الصغيرة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ', 'dining-sets': 'أطقم السفرة',
   tv: 'التلفزيونات', audio: 'الصوتيات', water: 'تنقية المياه', heating: 'التدفئة',
 };
-const categoryIds = Array.from(new Set([...catalogProducts, ...catalogMonitoringProducts].map((product) => product.categoryId).concat(['household', 'home', 'cookware', 'kitchen-tools', 'plastics', 'kitchen-racks', 'dining-sets']))).sort();
+const configuredCategoryIds = ['ac', 'appliances', 'kitchen', 'small-appliances', 'air-fryers', 'tv', 'audio', 'water', 'heating', 'lighting', 'household', 'home', 'cookware', 'kitchen-tools', 'plastics', 'kitchen-racks', 'dining-sets'];
+const categoryIds = Array.from(new Set([...configuredCategoryIds, ...catalogProducts, ...catalogMonitoringProducts].map((item) => typeof item === 'string' ? item : item.categoryId))).sort();
 const categoryList = categoryIds.map((id) => ({ id, label: categoryLabels[id] || id }));
+const catalogDepartments = [
+  { id: 'electrical', title: 'الأجهزة الكهربائية والإلكترونية', description: 'الأجهزة الرئيسية والتكييف والصوت والصورة وأجهزة المطبخ.', categories: ['ac', 'appliances', 'kitchen', 'small-appliances', 'air-fryers', 'tv', 'audio', 'water', 'heating', 'lighting'] },
+  { id: 'home-living', title: 'المنزل وأدوات المعيشة', description: 'أواني الطهي وأدوات التحضير والتخزين والتنظيم والتقديم.', categories: ['household', 'home', 'cookware', 'kitchen-tools', 'plastics', 'kitchen-racks', 'dining-sets'] },
+];
 
 
 function ImageWithFallback({ src, alt, className }: { src?: string; alt: string; className: string }) {
@@ -225,24 +230,57 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="section-block">
-        <h2>مركز الماركات</h2>
-        <div className="brand-grid">
-          {brands.map((brand) => (
-            <Link key={brand.id} to={`/brand/${brand.slug}`} className="brand-card">
-              <ImageWithFallback src={brand.logo} alt={brand.name} className="brand-logo-image" />
-              <strong>{brand.name}</strong>
-              <small>{brand.country}</small>
-            </Link>
+      <section className="section-block homepage-catalog" aria-label="تصفح الأقسام والماركات">
+        <div className="section-heading-row">
+          <div><span className="eyebrow">دليل المنتجات</span><h2>تصفح الأقسام والماركات</h2><p>كل جهاز وماركته داخل القسم المناسب. تظهر المنتجات المسجلة وحالة الصور والأسعار بوضوح.</p></div>
+          <Link to="/catalog-center" className="secondary-button small">فتح الكتالوج بالكامل</Link>
+        </div>
+        <div className="department-switcher">
+          {catalogDepartments.map((department) => (
+            <a key={department.id} href={`#department-${department.id}`} className="department-jump">{department.title}</a>
           ))}
         </div>
-      </section>
-
-      <section className="section-block">
-        <div className="section-heading-row"><div><h2>تصفح حسب القسم</h2><p>اختر فئة الجهاز للوصول إلى الأصناف والمنتجات المتاحة.</p></div><Link to="/catalog-center" className="secondary-button small">كل الأصناف</Link></div>
-        <div className="home-category-grid">
-          {categoryList.map((category) => <Link key={category.id} to={`/catalog-center?category=${category.id}`} className="home-category-card"><strong>{({ac:'التكييف',appliances:'الأجهزة المنزلية',kitchen:'أجهزة المطبخ',household:'أجهزة المنزل',lighting:'الإضاءة'} as Record<string,string>)[category.id] || category.label}</strong><span>{catalogMonitoringProducts.filter((p) => p.categoryId === category.id).length + catalogProducts.filter((p) => p.categoryId === category.id).length} سجل في قاعدة الكتالوج</span></Link>)}
-        </div>
+        {catalogDepartments.map((department) => (
+          <section className="department-block" id={`department-${department.id}`} key={department.id}>
+            <div className="department-heading"><div><h3>{department.title}</h3><p>{department.description}</p></div><span>{department.categories.reduce((sum, id) => sum + catalogProducts.concat(catalogMonitoringProducts).filter((product) => product.categoryId === id).length, 0)} منتج/سجل</span></div>
+            <div className="department-category-list">
+              {department.categories.map((categoryId) => {
+                const categoryProducts = [...catalogProducts, ...catalogMonitoringProducts].filter((product) => product.categoryId === categoryId);
+                const categoryBrands = brands.filter((brand) => categoryProducts.some((product) => product.brandId === brand.id));
+                const productsWithImages = categoryProducts.filter((product) => Boolean(product.imageUrl?.trim())).length;
+                const productsWithRecentPrices = categoryProducts.filter((product) => {
+                  const price = priceService.getCurrent(product.id);
+                  const estimate = priceService.getLatest(product.id);
+                  return Boolean(price || (estimate && !estimate.isHistorical));
+                }).length;
+                return (
+                  <article className="department-category" key={categoryId}>
+                    <div className="department-category-heading">
+                      <div><h4>{categoryLabels[categoryId] || categoryId}</h4><small>{categoryProducts.length} جهاز/سجل · {productsWithImages} صورة · {productsWithRecentPrices} سعر حديث</small></div>
+                      <Link to={`/catalog-center?category=${categoryId}`} className="text-link">عرض القسم</Link>
+                    </div>
+                    {categoryBrands.length ? (
+                      <div className="category-brand-list" aria-label={`ماركات قسم ${categoryLabels[categoryId] || categoryId}`}>
+                        {categoryBrands.map((brand) => <Link key={brand.id} to={`/brand/${brand.slug}`} className="category-brand-chip">{brand.name}</Link>)}
+                      </div>
+                    ) : <p className="category-empty-note">لا توجد ماركات مرتبطة بمنتجات مسجلة في هذا القسم حتى الآن.</p>}
+                    {categoryProducts.length ? (
+                      <div className="category-product-preview">
+                        {categoryProducts.slice(0, 3).map((product) => <ProductCard key={product.id} product={product} />)}
+                      </div>
+                    ) : (
+                      <div className="category-empty-state">
+                        <strong>القسم جاهز لاستقبال المنتجات</strong>
+                        <p>لا توجد موديلات مسجلة لهذا القسم حاليًا؛ لذلك لا توجد صور أو أسعار يمكن عرضها دون اختلاق بيانات.</p>
+                        <Link to={`/catalog-center?category=${categoryId}`} className="secondary-button small">استعرض القسم واطلب إضافة موديل</Link>
+                      </div>
+                    )}
+                  </article>
+                );
+              })}
+            </div>
+          </section>
+        ))}
       </section>
       <section className="section-block">
         <div className="section-heading-row"><h2>منتجات اجتازت التوثيق</h2><Link to="/catalog-center" className="secondary-button small">استكشف الكتالوج</Link></div>
