@@ -2,6 +2,7 @@ import { Brand, NewsItem, PriceRecord, Product, SiteSettings, Supplier, Tip } fr
 import { cairoSalesBrands, cairoSalesProducts, cairoSalesPrices, cairoSalesCookwareProducts, cairoSalesCookwarePrices, cairoSalesSmallApplianceProducts, cairoSalesSmallAppliancePrices } from './cairoSalesCatalog';
 import { brandDirectoryNames } from './brandDirectory';
 import { officialManufacturerProducts } from './officialManufacturerProducts';
+import { retailCatalogProducts } from './retailCatalogProducts';
 
 const existingBrandKeys = new Set(['samsung', 'lg', 'bosch', 'beko', 'aux', ...cairoSalesBrands.map((brand) => brand.name.toLocaleLowerCase())]);
 const additionalDirectoryBrands: Brand[] = brandDirectoryNames
@@ -201,6 +202,7 @@ export const products: Product[] = [
   ...cairoSalesCookwareProducts,
   ...cairoSalesSmallApplianceProducts,
   ...officialManufacturerProducts,
+  ...retailCatalogProducts,
 ];
 
 export const prices: PriceRecord[] = [
@@ -242,6 +244,45 @@ export const prices: PriceRecord[] = [
     verificationStatus: 'Unverified',
     isHistorical: true,
     createdAt: '2026-05-14T00:00:00Z',
+  },
+  {
+    id: 'price-candidate-fresh-psm-210',
+    productId: 'candidate-fresh-psm-210',
+    price: 1956.15,
+    currency: 'EGP',
+    priceType: 'Unverified Market Price',
+    source: 'Fresh Egypt official product page — displayed price; recheck checkout and availability',
+    sourceUrl: 'https://fresh.com.eg/ar/products/fresh-heater-2100-watt-quratez-psm-210',
+    priceDate: '2026-12-27',
+    verificationStatus: 'Partially Verified',
+    isHistorical: false,
+    createdAt: '2026-12-27T00:00:00Z',
+  },
+  {
+    id: 'price-candidate-admiral-dinner-set-47',
+    productId: 'candidate-admiral-dinner-set-47',
+    price: 3599,
+    currency: 'EGP',
+    priceType: 'Unverified Market Price',
+    source: 'Home Centre Egypt product listing — recheck final price and availability',
+    sourceUrl: 'https://www.homecentre.com/eg/en/buy-admiral-47-piece-dinner-set/p/162805069-HC150920',
+    priceDate: '2026-12-27',
+    verificationStatus: 'Partially Verified',
+    isHistorical: false,
+    createdAt: '2026-12-27T00:00:00Z',
+  },
+  {
+    id: 'price-candidate-alcor-stackable-organiser',
+    productId: 'candidate-alcor-stackable-organiser',
+    price: 799,
+    currency: 'EGP',
+    priceType: 'Unverified Market Price',
+    source: 'Home Centre Egypt product listing — recheck final price and availability',
+    sourceUrl: 'https://www.homecentre.com/eg/en/buy-alcor-stackable-organiser/p/168860128-HC15012026',
+    priceDate: '2026-12-27',
+    verificationStatus: 'Partially Verified',
+    isHistorical: false,
+    createdAt: '2026-12-27T00:00:00Z',
   },
   ...cairoSalesPrices,
   ...cairoSalesCookwarePrices,
