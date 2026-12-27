@@ -563,18 +563,42 @@ function SmartAdvisorPage() {
 }
 
 function BrandsPage() {
+  const categoryNames: Record<string, string> = {
+    ac: 'التكييف والتبريد', appliances: 'الأجهزة المنزلية', tv: 'التلفزيونات والشاشات',
+    audio: 'الصوتيات والسماعات', mobile: 'الهواتف والأجهزة الذكية', computing: 'الحاسب والطباعة',
+    networking: 'الشبكات والاتصالات', kitchen: 'أجهزة وتجهيزات المطبخ',
+    'small-appliances': 'الأجهزة الكهربائية الصغيرة', cookware: 'أواني الطهي',
+    'kitchen-tools': 'أدوات المطبخ', household: 'الأدوات المنزلية', plastics: 'البلاستيكات المنزلية',
+    'kitchen-racks': 'رفوف وتنظيم المطبخ', 'dining-sets': 'أطقم السفرة والتقديم',
+    lighting: 'الإضاءة', water: 'فلاتر ومضخات المياه', heating: 'التدفئة والسخانات',
+    tools: 'الأدوات والمعدات', 'personal-care': 'العناية الشخصية', fitness: 'الرياضة واللياقة',
+    baby: 'منتجات الأطفال', outdoor: 'الرحلات والحدائق', 'home-automation': 'المنزل الذكي',
+    'fashion-accessories': 'الإكسسوارات والساعات', 'office-supplies': 'مستلزمات المكتب',
+    other: 'ماركات أخرى — تحتاج تحديد القسم'
+  };
+  const groups = Object.keys(categoryNames).map((id) => ({
+    id, title: categoryNames[id],
+    items: brands.filter((brand) => brand.categories.includes(id))
+      .sort((a, b) => a.name.localeCompare(b.name, 'ar'))
+  })).filter((group) => group.items.length);
   return (
     <div className="container page-block">
       <h1>مركز الماركات</h1>
-      <div className="brand-grid">
-        {brands.map((brand) => (
-          <Link to={`/brand/${brand.slug}`} key={brand.id} className="brand-card">
-            <ImageWithFallback src={brand.logo} alt={brand.name} className="brand-logo-image" />
-            <strong>{brand.name}</strong>
-            <small>{brand.country}</small>
-          </Link>
-        ))}
-      </div>
+      <p className="section-description">تم تنظيم دليل الماركات حسب طبيعة المنتجات والأقسام المرتبطة بها. قد تظهر الماركة في أكثر من قسم إذا كان لها منتجات متعددة الفئات.</p>
+      {groups.map((group) => (
+        <section className="section-block" key={group.id}>
+          <h2>{group.title} <small>({group.items.length})</small></h2>
+          <div className="brand-grid">
+            {group.items.map((brand) => (
+              <Link to={`/brand/${brand.slug}`} key={`${group.id}-${brand.id}`} className="brand-card">
+                <ImageWithFallback src={brand.logo} alt={brand.name} className="brand-logo-image" />
+                <strong>{brand.name}</strong>
+                <small>{brand.country}</small>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ))}
     </div>
   );
 }
