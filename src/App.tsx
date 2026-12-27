@@ -283,26 +283,6 @@ function HomePage() {
         ))}
       </section>
       <section className="section-block">
-        <div className="section-heading-row"><h2>منتجات اجتازت التوثيق</h2><Link to="/catalog-center" className="secondary-button small">استكشف الكتالوج</Link></div>
-        <div className="cards-grid">{catalogProducts.filter((product) => product.published).slice(0, 6).map((product) => <ProductCard key={product.id} product={product} />)}</div>
-        {catalogProducts.filter((product) => product.published).length === 0 ? <div className="result-box" role="status">لا توجد منتجات اجتازت التوثيق الكامل حتى الآن. نحتفظ بالسجلات الناقصة للمراجعة ولا نعرضها كمنتجات موثقة.</div> : null}
-      </section>
-      <section className="section-block">
-        <h2>التكييف</h2>
-        <div className="cards-grid">
-          {catalogProducts.filter((p) => p.categoryId === 'ac').map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
-        {catalogProducts.every((product) => product.categoryId !== 'ac') ? (
-          <div className="result-box" role="status">
-            لا توجد أجهزة تكييف اجتازت شروط التوثيق حالياً. يمكنك طلب استشارة أو التحقق من موديل وتوفر جهاز معين دون عرض بيانات غير مؤكدة.
-            {' '}<Link to="/ac">تفاصيل قسم التكييف</Link> أو <Link to="/support">تواصل مع خدمة العملاء</Link>.
-          </div>
-        ) : null}
-      </section>
-
-      <section className="section-block">
         <h2>العروض</h2>
         <p>العروض المسجلة أدناه بيانات أولية؛ يرجى التأكد من سريان العرض وتفاصيله مع خدمة العملاء قبل الاعتماد عليه.</p>
         <div className="cards-grid">
