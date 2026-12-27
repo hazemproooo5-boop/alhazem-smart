@@ -175,8 +175,8 @@ rows.push(...retailProductBlocks.map(block => ({
   imageCandidateSourceUrls: readSeedArray(block, 'imageCandidateSourceUrls'),
   imageCandidateNotes: readSeedArray(block, 'imageCandidateNotes'),
   availability: readSeed(block, 'availability'),
-  published: /published:\\s*true/.test(block),
-  hasSpecifications: /specifications:\\s*\\{\\s*['"]/.test(block),
+  published: /published:\s*true/.test(block),
+  hasSpecifications: /specifications:\s*\{\s*['"]/.test(block),
 })));
 const productIds = rows.map(row => row.id).filter(Boolean);
 const duplicateProductIds = [...new Set(productIds.filter((id, index) => productIds.indexOf(id) !== index))];
