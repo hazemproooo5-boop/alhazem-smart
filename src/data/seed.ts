@@ -3,6 +3,17 @@ import { cairoSalesBrands, cairoSalesProducts, cairoSalesPrices, cairoSalesCookw
 import { brandDirectoryNames } from './brandDirectory';
 import { officialManufacturerProducts } from './officialManufacturerProducts';
 import { retailCatalogProducts } from './retailCatalogProducts';
+import { brandCategoryAssignments } from './brandCategoryAssignments';
+
+const catalogProductsForBrandCategories = [...cairoSalesProducts, ...cairoSalesCookwareProducts, ...cairoSalesSmallApplianceProducts, ...officialManufacturerProducts, ...retailCatalogProducts];
+const productCategoriesByBrand = new Map<string, string[]>();
+for (const product of catalogProductsForBrandCategories) {
+  if (!product.brandId || !product.categoryId) continue;
+  const categories = productCategoriesByBrand.get(product.brandId) ?? [];
+  if (!categories.includes(product.categoryId)) categories.push(product.categoryId);
+  productCategoriesByBrand.set(product.brandId, categories);
+}
+const categoriesForBrand = (brandId: string): string[] => productCategoriesByBrand.get(brandId) ?? brandCategoryAssignments[brandId] ?? ['other'];
 
 const existingBrandKeys = new Set(['samsung', 'lg', 'bosch', 'beko', 'aux', ...cairoSalesBrands.map((brand) => brand.name.toLocaleLowerCase())]);
 const additionalDirectoryBrands: Brand[] = brandDirectoryNames
@@ -14,7 +25,7 @@ const additionalDirectoryBrands: Brand[] = brandDirectoryNames
     country: 'غير محدد',
     description: 'ماركة مدرجة في دليل الماركات المقدم. بلد المنشأ والاعتماد والتوفر والبيانات الفنية تحتاج إلى توثيق مستقل.',
     technology: 'غير محدد',
-    categories: ['غير مصنف'],
+    categories: categoriesForBrand(name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')),
     officialUrl: '',
     logo: '',
     sourceStatus: 'Monitoring',
@@ -118,9 +129,9 @@ const brandRecords: Brand[] = [
 
 // Keep one canonical record per brand ID. Earlier core records take precedence
 // over imported directory rows with the same ID, preserving their verified metadata.
-export const brands: Brand[] = brandRecords.filter(
-  (brand, index, all) => all.findIndex((candidate) => candidate.id === brand.id) === index,
-);
+export const brands: Brand[] = brandRecords
+  .map((brand) => ({ ...brand, categories: categoriesForBrand(brand.id) }))
+  .filter((brand, index, all) => all.findIndex((candidate) => candidate.id === brand.id) === index);
 
 export const products: Product[] = [
   {
