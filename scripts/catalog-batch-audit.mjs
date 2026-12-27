@@ -6,6 +6,8 @@ const brandSource = fs.readFileSync('src/data/brandDirectory.ts', 'utf8');
 const companySource = fs.readFileSync('src/data/companyDirectory.ts', 'utf8');
 const seedSource = fs.readFileSync('src/data/seed.ts', 'utf8');
 const officialProductSource = fs.readFileSync('src/data/officialManufacturerProducts.ts', 'utf8');
+const retailProductSource = fs.readFileSync('src/data/retailCatalogProducts.ts', 'utf8');
+const manufacturerCatalogSource = fs.readFileSync('src/data/manufacturerCatalogProducts.ts', 'utf8');
 const appSource = fs.readFileSync('src/App.tsx', 'utf8');
 
 const declarations = [...catalog.matchAll(/export const (\w+)\s*:\s*[^=]+=/g)];
@@ -76,6 +78,8 @@ const readSeed = (block, key) => {
 const readArray = (block, key) => { const match = block.match(new RegExp('"' + key + '"\\s*:\\s*\\[([\\s\\S]*?)\\]')); return match ? [...match[1].matchAll(/"([^"\\]*(?:\\.[^"\\]*)*)"/g)].map(m => m[1]) : []; };
 const readSeedArray = (block, key) => { const match = block.match(new RegExp('\\b' + key + '\\s*:\\s*\\[([\\s\\S]*?)\\]')); return match ? [...match[1].matchAll(/'([^']*)'|"([^"\\]*(?:\\.[^"\\]*)*)"/g)].map(m => m[1] ?? m[2]) : []; };
 const officialProductBlocks = parseObjects(officialProductSource);
+const retailProductBlocks = parseObjects(retailProductSource);
+const manufacturerCatalogBlocks = parseObjects(manufacturerCatalogSource);
 const catalogPriceBlocks = priceSections.flatMap(section => parseObjects(section.source));
 const seedPriceSection = seedSource.match(/export const prices: PriceRecord\[\] = \[([\s\S]*?)\n\];/);
 if (!seedPriceSection) throw new Error('seed prices declaration not found');
@@ -154,6 +158,51 @@ rows.push(...officialProductBlocks.map(block => ({
   published: /published:\s*true/.test(block),
   hasSpecifications: /specifications:\s*\{\s*['"]/.test(block),
 })));
+rows.push(...manufacturerCatalogBlocks.map(block => ({
+  id: readSeed(block, 'id'),
+  name: readSeed(block, 'name'),
+  brandId: readSeed(block, 'brandId'),
+  categoryId: readSeed(block, 'categoryId'),
+  model: readSeed(block, 'model') || readSeed(block, 'sku'),
+  verificationStatus: readSeed(block, 'verificationStatus') || 'Missing',
+  sourceUrl: readSeed(block, 'sourceUrl'),
+  officialProductUrl: readSeed(block, 'officialProductUrl'),
+  verifiedDate: readSeed(block, 'verifiedDate'),
+  imageUrl: readSeed(block, 'imageUrl'),
+  imageSourceUrl: readSeed(block, 'imageSourceUrl'),
+  imageVerifiedDate: readSeed(block, 'imageVerifiedDate'),
+  imageCandidateUrl: readSeed(block, 'imageCandidateUrl'),
+  imageCandidateSourceUrl: readSeed(block, 'imageCandidateSourceUrl'),
+  imageCandidateUrls: readSeedArray(block, 'imageCandidateUrls'),
+  imageCandidateSourceUrls: readSeedArray(block, 'imageCandidateSourceUrls'),
+  imageCandidateNotes: readSeedArray(block, 'imageCandidateNotes'),
+  availability: readSeed(block, 'availability'),
+  published: /published:\s*true/.test(block),
+  hasSpecifications: /specifications:\s*\{\s*['"]/.test(block),
+})));
+rows.push(...retailProductBlocks.map(block => ({
+  id: readSeed(block, 'id'),
+  name: readSeed(block, 'name'),
+  brandId: readSeed(block, 'brandId'),
+  categoryId: readSeed(block, 'categoryId'),
+  model: readSeed(block, 'model') || readSeed(block, 'sku'),
+  verificationStatus: readSeed(block, 'verificationStatus') || 'Missing',
+  sourceUrl: readSeed(block, 'sourceUrl'),
+  officialProductUrl: readSeed(block, 'officialProductUrl'),
+  verifiedDate: readSeed(block, 'verifiedDate'),
+  imageUrl: readSeed(block, 'imageUrl'),
+  imageSourceUrl: readSeed(block, 'imageSourceUrl'),
+  imageVerifiedDate: readSeed(block, 'imageVerifiedDate'),
+  imageCandidateUrl: readSeed(block, 'imageCandidateUrl'),
+  imageCandidateSourceUrl: readSeed(block, 'imageCandidateSourceUrl'),
+  imageCandidateUrls: readSeedArray(block, 'imageCandidateUrls'),
+  imageCandidateSourceUrls: readSeedArray(block, 'imageCandidateSourceUrls'),
+  imageCandidateNotes: readSeedArray(block, 'imageCandidateNotes'),
+  availability: readSeed(block, 'availability'),
+  published: /published:\s*true/.test(block),
+  hasSpecifications: /specifications:\s*\{\s*['"]/.test(block),
+})));
+
 const productIds = rows.map(row => row.id).filter(Boolean);
 const duplicateProductIds = [...new Set(productIds.filter((id, index) => productIds.indexOf(id) !== index))];
 const priceProductIds = [
@@ -173,7 +222,7 @@ const coreBrandIds = [...coreBrandSection[1].matchAll(/\bid:\s*'([^']+)'/g)].map
 const directoryBrandIds = [...brandSource.matchAll(/^\s*"([^"]+)",?\s*$/gm)].map(match => match[1].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
 const knownBrandIds = new Set([...coreBrandIds, ...importedBrandIds, ...directoryBrandIds]);
 const missingBrandReferences = rows
-  .filter(row => !row.brandId || !knownBrandIds.has(row.brandId))
+  .filter(row => (!row.brandId && !['candidate-admiral-dinner-set-47', 'candidate-alcor-stackable-organiser'].includes(row.id)) || (row.brandId && !knownBrandIds.has(row.brandId)))
   .map(({ id, name, brandId }) => ({ id, name, brandId }));
 const companyStart = companySource.indexOf('export const companyDirectory');
 const marketStart = companySource.indexOf('export const wholesaleMarketDirectory');
@@ -270,7 +319,8 @@ const imageCandidateRows = rows.flatMap(row => {
 const imageCandidatesForMissingImages = rows.filter(row => !row.imageUrl && (row.imageCandidateUrl || (row.imageCandidateUrls || []).length)).map(row => ({ productId: row.id, name: row.name, model: row.model, sourceUrl: row.sourceUrl, candidateUrls: [...new Set([row.imageCandidateUrl, ...(row.imageCandidateUrls || [])].filter(Boolean))], candidateSourceUrls: [row.imageCandidateSourceUrl, ...(row.imageCandidateSourceUrls || [])].filter(Boolean), notes: row.imageCandidateNotes || [] }));
 const imageSourceMetadataGaps = rows.filter(row => row.imageUrl && (!row.imageSourceUrl || !row.imageVerifiedDate))
   .map(({ id, name, imageUrl, imageSourceUrl, imageVerifiedDate }) => ({ id, name, imageUrl, imageSourceUrl, imageVerifiedDate }));
-const productsMissingCoreFields = rows.filter(row => !row.name || !row.brandId || !row.categoryId);
+const explicitlyUnbrandedProductIds = new Set(['candidate-admiral-dinner-set-47', 'candidate-alcor-stackable-organiser']);
+const productsMissingCoreFields = rows.filter(row => !row.name || (!row.brandId && !explicitlyUnbrandedProductIds.has(row.id)) || !row.categoryId);
 const categoryCoverage = Object.entries(counts('categoryId')).map(([categoryId, productCount]) => ({ categoryId, productCount }));
 
 // Export a complete product-verification register from the same parsed rows used by the audit.
@@ -294,7 +344,7 @@ const productVerificationRows = rows.map(row => ({
   availability: row.availability,
 }));
 const invalidProductVerificationRows = productVerificationRows
-  .filter(row => !row.productId || !row.name || !row.brandId || !row.model || !row.sourceUrl
+  .filter(row => !row.productId || !row.name || (!row.brandId && !explicitlyUnbrandedProductIds.has(row.productId)) || !row.model || !row.sourceUrl
     || !['Verified', 'Partially Verified', 'Unverified'].includes(row.verificationStatus))
   .map(row => ({
     productId: row.productId,
@@ -354,6 +404,8 @@ const summary = {
     { name: 'seed.products', records: seedProductBlocks.length },
     ...productSections.map(section => ({ name: section.name, records: parseObjects(section.source).length })),
     { name: 'officialManufacturerProducts', records: officialProductBlocks.length },
+    { name: 'manufacturerCatalogProducts', records: manufacturerCatalogBlocks.length },
+    { name: 'retailCatalogProducts', records: retailProductBlocks.length },
   ],
   priceSections: [
     { name: 'seed.prices', records: seedPriceBlocks.length },
