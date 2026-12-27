@@ -26,7 +26,24 @@ const groupedBrandIds: Record<string, string[]> = {
   outdoor: ['campingaz','coleman','intex','weber'],
   'home-automation': ['home-automation','yale','tp-link','schneider-electric','apc','lumi'],
   'fashion-accessories': ['hugo-boss','zippo','varta','coral-high','casio','g-shock','citizen','kieslect','valerio','armadillo','case-mate','araree','cardoo','iconz','teva'],
-  'office-supplies': ['brother','pantum','deli','bigben-interactive']
+  'office-supplies': ['brother','pantum','deli','bigben-interactive'],
+  kitchen: ['acropol','cemsan','ch-be','cico','flyon','fulgor','glem-gas','jet-air','kajito','kitchen-line','ma-vib','manilotti','meneghetti','norshire','royal-gas','salter','smash','uni-hamberg','tec-vera'],
+  ac: ['atlantic','bradford','ecomatic','ideal','koldair','wellsun'],
+  appliances: ['aksa','amir','aura','benz','boman','bomann','maxel','levon','must-team','pluto','tesla-sha','ultra','zinox'],
+  'small-appliances': ['bexel','bissell','ferrari','galanz','hoover','momenta','neoklein','pluto','sokany','sonai','taurus','maxel'],
+  household: ['ariika','armadillo','bergen','black-white','eldahan','hans','ido','must-team','sandway','zinnia','valerio','wellsun'],
+  'personal-care': ['beurer','oral-b','remington','wahl'],
+  mobile: ['araree','case-mate','insta'],
+  'fashion-accessories': ['citizen','coral-high','g-shock','hugo-boss','teva','valerio'],
+  outdoor: ['bergen','titan'],
+  'home-automation': ['armadillo','yale'],
+  heating: ['atlantic','ecomatic','ideal','koldair'],
+  cookware: ['ch-be','cemsan','kajito','manilotti','smash','tec-vera','uni-hamberg'],
+  'kitchen-tools': ['kitchen-line','passap','sandway'],
+  tv: ['tesla-sha','ultra'],
+  audio: ['sonai'],
+  fitness: ['entercise'],
+  tools: ['zinox','titan']
 };
 export const brandCategoryAssignments: Record<string, string[]> = {};
 for (const [category, ids] of Object.entries(groupedBrandIds)) {
