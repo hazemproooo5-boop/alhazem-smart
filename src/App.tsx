@@ -658,7 +658,7 @@ function CatalogCenterPage() {
   const [term, setTerm] = useState('');
   const [catalogParams] = useSearchParams();
   const [category, setCategory] = useState(catalogParams.get('category') ?? 'all');
-  const categoryNames: Record<string, string> = { ac: 'التكييف', tv: 'التلفزيونات', audio: 'الصوتيات', cookware: 'أواني الطهي', kitchen: 'أجهزة المطبخ', home: 'المنزل', appliances: 'الأجهزة المنزلية', 'small-appliances': 'الأجهزة الصغيرة', lighting: 'الإضاءة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ', 'dining-sets': 'أطقم السفرة' };
+  const categoryNames: Record<string, string> = { ac: 'التكييف', tv: 'التلفزيونات', audio: 'الصوتيات', cookware: 'أواني الطهي', kitchen: 'أجهزة المطبخ', home: 'المنزل', household: 'أدوات المنزل', appliances: 'الأجهزة المنزلية', heating: 'التدفئة', 'small-appliances': 'الأجهزة الصغيرة', lighting: 'الإضاءة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ', 'dining-sets': 'أطقم السفرة' };
   const categories = Array.from(new Set([...catalogMonitoringProducts, ...catalogProducts].map((p) => p.categoryId).concat(['home', 'cookware', 'kitchen-tools', 'plastics', 'kitchen-racks', 'dining-sets']))).sort();
   const normalizedQuery = normalizeCatalogTerm(term);
   const queryTerms = normalizedQuery.split(/\\s+/).filter(Boolean);
