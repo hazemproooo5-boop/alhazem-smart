@@ -16,9 +16,12 @@ export const manufacturerCatalogProductsBatch2: Product[] = [
     specifications: {
       'السعة': '6.2 لتر',
       'السلسلة': '2000 Series',
+      'القدرة': '1700 وات',
+      'تقنية الطهي': 'RapidAir',
+      'برامج الطهي': '13 طريقة طهي',
       'المزايا المعروضة': 'نافذة للطهي؛ سهلة الاستخدام؛ توفير الوقت والطاقة؛ طهي بزيت أقل'
     },
-    officialProductUrl: 'https://www.philips.com.eg/c-p/NA230_00/2000-series-airfryer-2000-series-62l/support',
+    officialProductUrl: 'https://www.philips.com.eg/ar/c-p/NA230_00/2000-series-airfryer-2000-series-62l',
     sourceUrl: 'https://www.philips.com.eg/c-m-ho/cooking/airfryer/all',
     imageUrl: 'https://images.philips.com/is/image/philipsconsumer/vrs_536e0afe_873c_4a55_8a626fbb9ec80921?%24png%24=&fit=constrain&hei=370&wid=370',
     imageSourceUrl: 'https://www.philips.com.eg/c-p/NA230_00/2000-series-airfryer-2000-series-62l/support',
@@ -51,7 +54,7 @@ export const manufacturerCatalogProductsBatch2: Product[] = [
       'الأبعاد الصافية': '434 × 329 × 241 مم'
     },
     warranty: 'ضمان شامل سنتان وضمان الماجنترون 10 سنوات كما تعرض صفحة Midea Egypt؛ تطبق الشروط المحلية.',
-    officialProductUrl: 'https://www.midea.com/eg/microwaves/microwave--solo1.mm7p012lv-b',
+    officialProductUrl: 'https://www.midea.com/eg/microwaves/microwave--solo1.mm720c2vr',
     sourceUrl: 'https://www.midea.com/eg/microwaves/microwave--solo1.mm7p012lv-b',
     imageUrl: 'https://web-res.midea.com/content/dam/midea-aem/eg/df/MM720C2VR.png/jcr%3Acontent/renditions/MM720C2VR.webp',
     imageSourceUrl: 'https://www.midea.com/eg/microwaves/microwave--solo1.mm7p012lv-b',
