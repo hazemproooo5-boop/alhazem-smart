@@ -231,57 +231,58 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="section-block homepage-catalog" aria-label="تصفح الأقسام والماركات">
-        <div className="section-heading-row">
-          <div><span className="eyebrow">دليل المنتجات</span><h2>تصفح الأقسام والماركات</h2><p>كل جهاز وماركته داخل القسم المناسب. تظهر المنتجات المسجلة وحالة الصور والأسعار بوضوح.</p></div>
-          <Link to="/catalog-center" className="secondary-button small">فتح الكتالوج بالكامل</Link>
-        </div>
-        <div className="department-switcher">
-          {catalogDepartments.map((department) => (
-            <a key={department.id} href={`#department-${department.id}`} className="department-jump">{department.title}</a>
-          ))}
-        </div>
-        {catalogDepartments.map((department) => (
-          <section className="department-block" id={`department-${department.id}`} key={department.id}>
-            <div className="department-heading"><div><h3>{department.title}</h3><p>{department.description}</p></div><span>{department.categories.reduce((sum, id) => sum + catalogProducts.concat(catalogMonitoringProducts).filter((product) => product.categoryId === id).length, 0)} منتج/سجل</span></div>
-            <div className="department-category-list">
-              {department.categories.map((categoryId) => {
-                const categoryProducts = [...catalogProducts, ...catalogMonitoringProducts].filter((product) => product.categoryId === categoryId);
-                const categoryBrands = brands.filter((brand) => categoryProducts.some((product) => product.brandId === brand.id));
-                const productsWithImages = categoryProducts.filter((product) => Boolean(product.imageUrl?.trim())).length;
-                const productsWithRecentPrices = categoryProducts.filter((product) => {
-                  const price = priceService.getCurrent(product.id);
-                  const estimate = priceService.getLatest(product.id);
-                  return Boolean(price || (estimate && !estimate.isHistorical));
-                }).length;
-                return (
-                  <article className="department-category" key={categoryId}>
-                    <div className="department-category-heading">
-                      <div><h4>{categoryLabels[categoryId] || categoryId}</h4><small>{categoryProducts.length} جهاز/سجل · {productsWithImages} صورة · {productsWithRecentPrices} سعر حديث</small></div>
-                      <Link to={`/catalog-center?category=${categoryId}`} className="text-link">عرض القسم</Link>
-                    </div>
-                    {categoryBrands.length ? (
-                      <div className="category-brand-list" aria-label={`ماركات قسم ${categoryLabels[categoryId] || categoryId}`}>
-                        {categoryBrands.map((brand) => <Link key={brand.id} to={`/brand/${brand.slug}`} className="category-brand-chip">{brand.name}</Link>)}
-                      </div>
-                    ) : <p className="category-empty-note">لا توجد ماركات مرتبطة بمنتجات مسجلة في هذا القسم حتى الآن.</p>}
-                    {categoryProducts.length ? (
-                      <div className="category-product-preview">
-                        {categoryProducts.slice(0, 3).map((product) => <ProductCard key={product.id} product={product} />)}
-                      </div>
-                    ) : (
-                      <div className="category-empty-state">
-                        <strong>القسم جاهز لاستقبال المنتجات</strong>
-                        <p>لا توجد موديلات مسجلة لهذا القسم حاليًا؛ لذلك لا توجد صور أو أسعار يمكن عرضها دون اختلاق بيانات.</p>
-                        <Link to={`/catalog-center?category=${categoryId}`} className="secondary-button small">استعرض القسم واطلب إضافة موديل</Link>
-                      </div>
-                    )}
-                  </article>
-                );
-              })}
-            </div>
-          </section>
-        ))}
+      <section className="section-block homepage-catalog" aria-label="تصفح الأجهزة حسب نوع الصنف">
+        {(() => {
+          const allHomeProducts = [...catalogProducts, ...catalogMonitoringProducts];
+          const typed = allHomeProducts.map((product) => ({ product, type: classifyProductType(product) }));
+          const groups = Array.from(new Map(typed.map(({ type }) => [type.id, type])).values())
+            .sort((a, b) => a.label.localeCompare(b.label, 'ar'))
+            .map((type) => {
+              const products = typed.filter((entry) => entry.type.id === type.id).map((entry) => entry.product);
+              const brandGroups = Array.from(new Map(products.map((product) => {
+                const brand = brands.find((item) => item.id === product.brandId);
+                const id = product.brandId || 'unbranded';
+                return [id, { id, name: brand?.name || (product.brandId || 'ماركة غير محددة') }];
+              })).values()).map((brand) => ({
+                ...brand,
+                products: products.filter((product) => (product.brandId || 'unbranded') === brand.id),
+              })).sort((a, b) => a.name.localeCompare(b.name, 'ar'));
+              return { ...type, products, brandGroups };
+            });
+          const electrical = groups.filter((group) => group.department === 'electrical');
+          const home = groups.filter((group) => group.department === 'home');
+          const renderGroups = (items: typeof groups) => items.map((group) => (
+            <article className="home-appliance-category" key={group.id}>
+              <div className="home-appliance-heading">
+                <div><span className="eyebrow">قسم مستقل</span><h3>{group.label}</h3><p>{group.products.length} منتج وموديل · {group.brandGroups.length} ماركة</p></div>
+                <Link to={`/catalog-center?type=${group.id}`} className="primary-button small">عرض جميع الموديلات</Link>
+              </div>
+              <div className="home-appliance-brands">
+                {group.brandGroups.map((brand) => (
+                  <div className="home-appliance-brand" key={brand.id}>
+                    <div className="home-appliance-brand-heading"><strong>{brand.name}</strong><span>{brand.products.length} موديل</span></div>
+                    <ul>{brand.products.slice(0, 4).map((product) => <li key={product.id}><span>{product.name}</span><small dir="ltr">{product.model || product.sku || 'الموديل غير مسجل'}</small></li>)}</ul>
+                    {brand.products.length > 4 ? <small className="home-more-models">و{brand.products.length - 4} موديل آخر داخل القسم</small> : null}
+                  </div>
+                ))}
+              </div>
+            </article>
+          ));
+          return (
+            <>
+              <div className="section-heading-row">
+                <div><span className="eyebrow">دليل المنتجات</span><h2>اختر نوع الجهاز أولاً</h2><p>كل نوع جهاز له قسم مستقل، وداخله تتجمع جميع الماركات وموديلاتها. قد تظهر الماركة في أكثر من قسم بحسب منتجاتها.</p></div>
+                <Link to="/catalog-center" className="secondary-button small">فتح الكتالوج بالكامل</Link>
+              </div>
+              <div className="home-category-grid home-type-shortcuts">
+                {groups.map((group) => <Link key={group.id} to={`/catalog-center?type=${group.id}`} className="home-category-card"><strong>{group.label}</strong><span>{group.products.length} منتج وموديل</span><small>{group.brandGroups.length} ماركة</small></Link>)}
+              </div>
+              {electrical.length ? <section className="home-type-department"><div className="home-type-department-heading"><h2>الأجهزة الكهربائية والإلكترونية</h2><span>{electrical.reduce((sum, group) => sum + group.products.length, 0)} منتج</span></div>{renderGroups(electrical)}</section> : null}
+              {home.length ? <section className="home-type-department"><div className="home-type-department-heading"><h2>أدوات المنزل والمطبخ والمعيشة</h2><span>{home.reduce((sum, group) => sum + group.products.length, 0)} صنف</span></div>{renderGroups(home)}</section> : null}
+              <p className="home-catalog-note">تُعرض المنتجات المسجلة وقيد التحقق مع الحفاظ على حالة التوثيق ومصادرها. الأسعار الاسترشادية لا تتحول إلى أسعار موثقة إلا بعد استيفاء شروط التحقق.</p>
+            </>
+          );
+        })()}
       </section>
       <section className="section-block">
         <h2>العروض</h2>
