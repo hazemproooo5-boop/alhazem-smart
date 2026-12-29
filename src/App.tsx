@@ -9,6 +9,7 @@ import { verificationService } from './services/verificationService';
 import { searchService } from './services/searchService';
 import { catalogMonitoringProducts, catalogProducts } from './services/catalogService';
 import { priceService } from './services/priceService';
+import { classifyProductType } from './services/productTaxonomy';
 
 const categoryLabels: Record<string, string> = {
   ac: 'التكييف', appliances: 'الأجهزة المنزلية', kitchen: 'أجهزة المطبخ', household: 'أدوات المنزل',
@@ -657,51 +658,100 @@ const normalizeCatalogTerm = (value: string): string => value
 function CatalogCenterPage() {
   const [term, setTerm] = useState('');
   const [catalogParams] = useSearchParams();
-  const [category, setCategory] = useState(catalogParams.get('category') ?? 'all');
-  const categoryNames: Record<string, string> = { ac: 'التكييف', tv: 'التلفزيونات', audio: 'الصوتيات', networking: 'الشبكات والراوترات', cookware: 'أواني الطهي', kitchen: 'أجهزة المطبخ', home: 'المنزل', household: 'أدوات المنزل', appliances: 'الأجهزة المنزلية', heating: 'التدفئة', 'small-appliances': 'الأجهزة الصغيرة', lighting: 'الإضاءة', 'air-fryers': 'القلايات الهوائية', 'kitchen-tools': 'أدوات المطبخ', plastics: 'البلاستيكات المنزلية', 'kitchen-racks': 'رفوف وتنظيم المطبخ', 'dining-sets': 'أطقم السفرة' };
-  const categories = Array.from(new Set([...catalogMonitoringProducts, ...catalogProducts].map((p) => p.categoryId).concat(['home', 'cookware', 'kitchen-tools', 'plastics', 'kitchen-racks', 'dining-sets']))).sort();
+  const [selectedType, setSelectedType] = useState(catalogParams.get('type') ?? 'all');
+  const allProducts = [...catalogMonitoringProducts, ...catalogProducts];
   const normalizedQuery = normalizeCatalogTerm(term);
   const queryTerms = normalizedQuery.split(/\\s+/).filter(Boolean);
-  const matchesProduct = (p: Product) => {
-    const matchesCategory = category === 'all' || p.categoryId === category;
-    const brand = brands.find((b) => b.id === p.brandId);
-    const searchableText = normalizeCatalogTerm([
-      p.name, p.model, p.sku, p.description, p.categoryId, p.brandId,
-      p.manufacturerId, brand?.name ?? '',
-    ].join(' '));
-    const matchesTerm = queryTerms.length === 0 || queryTerms.every((word) => searchableText.includes(word));
-    return matchesCategory && matchesTerm;
+  const typedProducts = allProducts.map((product) => ({ product, type: classifyProductType(product) }));
+  const availableTypes = Array.from(new Map(typedProducts.map(({ type }) => [type.id, type])).values())
+    .sort((a, b) => a.label.localeCompare(b.label, 'ar'));
+  const matches = typedProducts.filter(({ product, type }) => {
+    const brand = brands.find((item) => item.id === product.brandId);
+    const searchable = normalizeCatalogTerm([product.name, product.model, product.sku, product.description, product.categoryId, type.label, brand?.name ?? ''].join(' '));
+    return (selectedType === 'all' || type.id === selectedType)
+      && (queryTerms.length === 0 || queryTerms.every((word) => searchable.includes(word)));
+  });
+  const electricalTypes = availableTypes.filter((type) => type.department === 'electrical');
+  const homeTypes = availableTypes.filter((type) => type.department === 'home');
+  const groupedByType = (types: typeof availableTypes) => types.map((type) => {
+    const entries = matches.filter((entry) => entry.type.id === type.id);
+    const brandGroups = Array.from(new Map(entries.map(({ product }) => {
+      const brand = brands.find((item) => item.id === product.brandId);
+      const key = product.brandId || 'unbranded';
+      return [key, { id: key, name: brand?.name || (product.brandId ? product.brandId : 'ماركة غير محددة') }];
+    })).values()).map((brand) => ({
+      ...brand,
+      products: entries.filter(({ product }) => (product.brandId || 'unbranded') === brand.id).map(({ product }) => product),
+    })).sort((a, b) => a.name.localeCompare(b.name, 'ar'));
+    return { ...type, products: entries.map((entry) => entry.product), brandGroups };
+  });
+  const renderTypeSection = (type: ReturnType<typeof classifyProductType>) => {
+    const group = groupedByType([type])[0];
+    if (!group || !group.products.length) return null;
+    return (
+      <section className="section-block" key={type.id} id={`product-type-${type.id}`}>
+        <div className="catalog-results-heading"><div><span className="eyebrow">نوع الجهاز</span><h2>{type.label}</h2></div><strong>{group.products.length} موديل</strong></div>
+        {group.brandGroups.map((brand) => (
+          <section className="department-category" key={brand.id}>
+            <div className="department-category-heading"><h3>{brand.name}</h3><small>{brand.products.length} موديل</small></div>
+            <div className="catalog-product-grid">
+              {brand.products.map((product) => {
+                const isVerified = catalogProducts.some((item) => item.id === product.id);
+                return isVerified ? <ProductCard key={product.id} product={product} /> : (
+                  <article className="catalog-monitor-card" key={product.id}>
+                    <ImageWithFallback src={product.imageUrl} alt={product.name} className="catalog-monitor-image" />
+                    <div className="catalog-monitor-body">
+                      <span className="badge">قيد التحقق</span>
+                      <h3>{product.name}</h3>
+                      <p className="catalog-model" dir="ltr">{product.model || product.sku || 'الموديل غير مسجل'}</p>
+                      <div className="meta-row"><strong>السعر:</strong><PriceDisplay productId={product.id} /></div>
+                      <small>حالة البيانات: {product.verificationStatus} — لا يعني إدراج السجل اعتماد المنتج للشراء.</small>
+                      <details className="monitoring-details"><summary>المواصفات ومصادر المنتج</summary>
+                        <p>{product.description || 'لا يوجد وصف مسجل'}</p>
+                        <dl className="monitoring-specs">
+                          {product.availability ? <div><dt>التوفر</dt><dd>{product.availability}</dd></div> : null}
+                          {product.warranty ? <div><dt>الضمان</dt><dd>{product.warranty}</dd></div> : null}
+                          {Object.entries(product.specifications ?? {}).map(([key, value]) => <div key={key}><dt>{key}</dt><dd>{value}</dd></div>)}
+                        </dl>
+                        <div className="catalog-source-links">{product.sourceUrl ? <a href={product.sourceUrl} target="_blank" rel="noreferrer">مصدر المنتج</a> : null}{product.imageSourceUrl ? <a href={product.imageSourceUrl} target="_blank" rel="noreferrer">مصدر الصورة</a> : null}</div>
+                      </details>
+                      <PriceInquiry productId={product.id} />
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          </section>
+        ))}
+      </section>
+    );
   };
-  const filtered = catalogMonitoringProducts.filter(matchesProduct);
-  const verifiedFiltered = catalogProducts.filter(matchesProduct);
+  const typesToRender = selectedType === 'all' ? availableTypes : availableTypes.filter((type) => type.id === selectedType);
+  const electricalSections = typesToRender.filter((type) => type.department === 'electrical');
+  const homeSections = typesToRender.filter((type) => type.department === 'home');
+  const noResults = matches.length === 0;
   return (
     <div className="container page-block">
-      <div className="page-heading"><span className="eyebrow">دليل الحازم</span><h1>كتالوج الأجهزة والأصناف</h1><p>تصفح منظم حسب القسم، وابحث بالاسم أو الماركة أو رقم الموديل. السجلات غير المكتملة محفوظة بوضوح كبيانات قيد التحقق.</p></div>
-      <section className="section-block" aria-label="الأجهزة الكهربائية"><h2>الأجهزة الكهربائية والإلكترونية</h2><div className="category-tiles">{categories.filter((id) => ['ac', 'appliances', 'kitchen', 'small-appliances', 'air-fryers', 'tv', 'audio', 'water', 'heating', 'lighting', 'networking'].includes(id)).map((id) => <button type="button" key={id} className={category === id ? 'category-tile active' : 'category-tile'} onClick={() => setCategory(category === id ? 'all' : id)}><strong>{categoryNames[id] || id}</strong><span>{[...catalogMonitoringProducts, ...catalogProducts].filter((p) => p.categoryId === id).length} صنف</span></button>)}</div></section>
-      <section className="section-block" aria-label="المنزل وأدوات المعيشة"><h2>المنزل وأدوات المعيشة</h2><p>قسم مستقل لأدوات المنزل والطهي والتقديم والتخزين والتنظيم، منفصل عن الأجهزة الكهربائية.</p><div className="category-tiles">{categories.filter((id) => ['household', 'home', 'cookware', 'kitchen-tools', 'plastics', 'kitchen-racks', 'dining-sets'].includes(id)).map((id) => <button type="button" key={id} className={category === id ? 'category-tile active' : 'category-tile'} onClick={() => setCategory(category === id ? 'all' : id)}><strong>{categoryNames[id] || id}</strong><span>{[...catalogMonitoringProducts, ...catalogProducts].filter((p) => p.categoryId === id).length} صنف</span></button>)}</div></section>
+      <div className="page-heading"><span className="eyebrow">دليل الحازم</span><h1>كتالوج الأجهزة والأصناف</h1><p>ابدأ بنوع الجهاز، ثم اختر الماركة، وبعدها تصفح جميع موديلاتها. تظهر السجلات الموثقة وقيد التحقق مع توضيح حالتها دون حذف أي بيانات.</p></div>
       <section className="catalog-toolbar">
-        <label className="catalog-search"><span>بحث في جميع الأصناف</span><input value={term} onChange={(e) => setTerm(e.target.value)} placeholder="اسم الجهاز، الماركة، أو رقم الموديل..." /></label>
-        <label className="catalog-filter"><span>القسم</span><select value={category} onChange={(e) => setCategory(e.target.value)}><option value="all">كل الأقسام</option>{categories.map((id) => <option key={id} value={id}>{categoryNames[id] || id}</option>)}</select></label>
+        <label className="catalog-search"><span>بحث في كل الموديلات</span><input value={term} onChange={(event) => setTerm(event.target.value)} placeholder="ابحث باسم الجهاز أو الماركة أو رقم الموديل..." /></label>
+        <label className="catalog-filter"><span>نوع الصنف</span><select value={selectedType} onChange={(event) => setSelectedType(event.target.value)}><option value="all">جميع أنواع الأصناف</option>{availableTypes.map((type) => <option key={type.id} value={type.id}>{type.label}</option>)}</select></label>
       </section>
       <section className="section-block">
-        <div className="catalog-results-heading"><h2>الأصناف قيد المراجعة</h2><strong>{filtered.length} صنف</strong></div>
-        <div className="result-box monitoring-notice" role="note"><strong>شفافية التوثيق:</strong><p>هذه السجلات ليست عروضاً مؤكدة ولا منتجات موثقة بالكامل. لا يتم اختلاق سعر أو صورة أو مواصفة ناقصة، ولا تتحول إلى توصية شراء قبل استيفاء شروط النشر.</p></div>
-        {filtered.length ? <div className="catalog-product-grid">{filtered.map((product) => (
-          <article className="catalog-monitor-card" key={product.id}>
-            <ImageWithFallback src={product.imageUrl} alt={product.name} className="catalog-monitor-image" />
-            <div className="catalog-monitor-body"><span className="badge">{categoryNames[product.categoryId] || product.categoryId}</span><h3>{product.name}</h3><p className="catalog-model" dir="ltr">{product.model || product.sku || 'الموديل غير مسجل'}</p><p>{brands.find((b) => b.id === product.brandId)?.name || product.brandId}</p><div className="meta-row"><strong>السعر:</strong><PriceDisplay productId={product.id} /></div><small>الحالة: {product.verificationStatus} — قيد التحقق</small>
-              <details className="monitoring-details"><summary>تفاصيل السجل والمواصفات</summary><p>{product.description || 'لا يوجد وصف مسجل'}</p><dl className="monitoring-specs"><div><dt>التوفر</dt><dd>{product.availability || 'غير محدد'}</dd></div>{product.warranty ? <div><dt>الضمان</dt><dd>{product.warranty}</dd></div> : null}{Object.entries(product.specifications ?? {}).map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl></details>
-              <div className="catalog-source-links">{product.sourceUrl ? <a href={product.sourceUrl} target="_blank" rel="noreferrer">مصدر المنتج</a> : <span>مصدر غير مكتمل</span>}{product.imageSourceUrl ? <a href={product.imageSourceUrl} target="_blank" rel="noreferrer">مصدر الصورة</a> : null}</div>
-               <PriceInquiry productId={product.id} />
-            </div>
-          </article>
-        ))}</div> : <div className="result-box">لا توجد نتائج مطابقة. غيّر عبارة البحث أو اختر كل الأقسام.</div>}
+        <div className="catalog-results-heading"><h2>الأجهزة الكهربائية والإلكترونية</h2><strong>{matches.filter(({type}) => type.department === 'electrical').length} موديل</strong></div>
+        <div className="category-tiles">{electricalTypes.map((type) => <button type="button" key={type.id} className={selectedType === type.id ? 'category-tile active' : 'category-tile'} onClick={() => setSelectedType(selectedType === type.id ? 'all' : type.id)}><strong>{type.label}</strong><span>{typedProducts.filter(({type: itemType}) => itemType.id === type.id).length} موديل</span></button>)}</div>
       </section>
-      <section className="section-block"><h2>المنتجات المستوفية لشروط التوثيق ({verifiedFiltered.length})</h2>{verifiedFiltered.length ? <div className="cards-grid">{verifiedFiltered.map((p) => <ProductCard key={p.id} product={p} />)}</div> : <div className="result-box">لا توجد منتجات موثقة تطابق البحث والقسم الحالي.</div>}</section>
+      <section className="section-block">
+        <div className="catalog-results-heading"><h2>أدوات المنزل والمطبخ والمعيشة</h2><strong>{matches.filter(({type}) => type.department === 'home').length} صنف</strong></div>
+        <div className="category-tiles">{homeTypes.map((type) => <button type="button" key={type.id} className={selectedType === type.id ? 'category-tile active' : 'category-tile'} onClick={() => setSelectedType(selectedType === type.id ? 'all' : type.id)}><strong>{type.label}</strong><span>{typedProducts.filter(({type: itemType}) => itemType.id === type.id).length} صنف</span></button>)}</div>
+      </section>
+      <div className="result-box monitoring-notice" role="note"><strong>ترتيب الكتالوج:</strong><p>التصنيف حسب نوع الجهاز أولاً، ثم الماركة، ثم الموديل. يمكن أن تظهر الماركة في أكثر من نوع إذا كانت تصنع أكثر من فئة. المنتجات قيد التحقق محفوظة ولا تُعرض كمنتجات معتمدة.</p></div>
+      {noResults ? <div className="result-box">لا توجد نتائج مطابقة. جرّب نوعًا آخر أو امسح البحث.</div> : null}
+      {electricalSections.length ? <><h2>الأجهزة الكهربائية والإلكترونية</h2>{electricalSections.map(renderTypeSection)}</> : null}
+      {homeSections.length ? <><h2>أدوات المنزل والمطبخ والمعيشة</h2>{homeSections.map(renderTypeSection)}</> : null}
     </div>
   );
 }
-
 
 function VirtualKitchenPage() {
   const [width, setWidth] = useState(3.6);
