@@ -660,3 +660,34 @@ img {
   .category-product-preview { grid-template-columns:1fr; }
   .category-empty-state { align-items:flex-start; }
 }
+
+
+/* Homepage appliance taxonomy: category first, then brand and models */
+.home-type-shortcuts { margin: 18px 0 30px; }
+.home-type-shortcuts .home-category-card { min-height: 118px; align-content: start; }
+.home-type-shortcuts .home-category-card strong { font-size: 1.05rem; line-height: 1.7; }
+.home-type-shortcuts .home-category-card small { color: var(--gold); font-weight: 700; }
+.home-type-department { margin-top: 34px; }
+.home-type-department-heading { display:flex; align-items:center; justify-content:space-between; gap:14px; margin: 0 0 16px; padding-bottom:12px; border-bottom:2px solid var(--gold); }
+.home-type-department-heading h2 { margin:0; }
+.home-type-department-heading span { color:var(--muted); font-weight:700; white-space:nowrap; }
+.home-appliance-category { margin: 18px 0; padding: 20px; border:1px solid var(--border); border-radius:18px; background:#fff; box-shadow:0 8px 22px var(--shadow); }
+.home-appliance-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:14px; border-bottom:1px solid var(--border); }
+.home-appliance-heading h3 { margin:2px 0 0; color:var(--navy); font-size:1.25rem; }
+.home-appliance-heading p { margin:4px 0 0; color:var(--muted); font-size:.88rem; }
+.home-appliance-brands { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; padding-top:14px; }
+.home-appliance-brand { min-width:0; padding:14px; border-radius:12px; background:var(--warm-white); }
+.home-appliance-brand-heading { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.home-appliance-brand-heading strong { color:var(--navy); }
+.home-appliance-brand-heading span,.home-more-models { color:var(--muted); font-size:.8rem; }
+.home-appliance-brand ul { list-style:none; padding:8px 0 0; margin:0; display:grid; gap:8px; }
+.home-appliance-brand li { display:flex; flex-direction:column; gap:2px; padding-top:8px; border-top:1px solid var(--border); font-size:.88rem; line-height:1.6; }
+.home-appliance-brand li small { color:var(--muted); overflow-wrap:anywhere; }
+.home-more-models { display:block; margin-top:8px; }
+.home-catalog-note { margin-top:18px; padding:14px 16px; border-radius:12px; background:var(--warm-white); color:var(--muted); line-height:1.8; }
+@media(max-width:650px) {
+ .home-appliance-heading { align-items:flex-start; flex-direction:column; }
+ .home-appliance-heading .primary-button { width:100%; text-align:center; }
+ .home-appliance-category { padding:14px; }
+ .home-type-department-heading { align-items:flex-start; flex-direction:column; }
+}
