@@ -58,22 +58,27 @@ function Layout({ children }: { children: ReactNode }) {
 
           <nav className={`nav ${menuOpen ? 'open' : ''}`}>
             <NavLink onClick={() => setMenuOpen(false)} to="/">الرئيسية</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/need-assessment">تقييم الاحتياج</NavLink>
+            <NavLink onClick={() => setMenuOpen(false)} to="/catalog-center">الكتالوج والأقسام</NavLink>
             <NavLink onClick={() => setMenuOpen(false)} to="/smart-search">البحث الذكي</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/compare">المقارنة</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/brands">مركز الماركات</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/companies">الشركات والمصانع</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/catalog-center">كتالوج المنتجات</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/ac">التكييف</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/smart-advisor">المستشار الذكي</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/offers">العروض</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/academy">أكاديمية الحازم</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/virtual-kitchen">المطبخ الافتراضي</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/articles">المقالات</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/transparency">مركز الشفافية</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/support">خدمة العملاء</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/suppliers">الموردون</NavLink>
-            <NavLink onClick={() => setMenuOpen(false)} to="/admin">الإدارة</NavLink>
+            <NavLink onClick={() => setMenuOpen(false)} to="/compare">مقارنة المنتجات</NavLink>
+            <NavLink onClick={() => setMenuOpen(false)} to="/brands">الماركات</NavLink>
+            <details className="nav-more">
+              <summary>المزيد</summary>
+              <div className="nav-more-menu">
+                <NavLink onClick={() => setMenuOpen(false)} to="/need-assessment">تقييم الاحتياج</NavLink>
+                <NavLink onClick={() => setMenuOpen(false)} to="/companies">الشركات والمصانع</NavLink>
+                <NavLink onClick={() => setMenuOpen(false)} to="/ac">التكييف</NavLink>
+                <NavLink onClick={() => setMenuOpen(false)} to="/smart-advisor">المستشار الذكي</NavLink>
+                <NavLink onClick={() => setMenuOpen(false)} to="/offers">العروض</NavLink>
+                <NavLink onClick={() => setMenuOpen(false)} to="/academy">أكاديمية الحازم</NavLink>
+                <NavLink onClick={() => setMenuOpen(false)} to="/virtual-kitchen">المطبخ الافتراضي</NavLink>
+                <NavLink onClick={() => setMenuOpen(false)} to="/articles">المقالات</NavLink>
+                <NavLink onClick={() => setMenuOpen(false)} to="/transparency">مركز الشفافية</NavLink>
+                <NavLink onClick={() => setMenuOpen(false)} to="/support">خدمة العملاء</NavLink>
+                <NavLink onClick={() => setMenuOpen(false)} to="/suppliers">الموردون</NavLink>
+                <NavLink onClick={() => setMenuOpen(false)} to="/admin">الإدارة</NavLink>
+              </div>
+            </details>
           </nav>
         </div>
       </header>
