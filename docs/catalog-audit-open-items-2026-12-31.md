@@ -413,3 +413,43 @@ https://media3.bosch-home.com/Documents/MCDOC03052149_201902Bosch-brochure-s-021
 - لم تتغير حقول المنتجات أو الأسعار أو تاريخ الأسعار أو حالة النشر أو دليل الماركات في هذه الجولة؛ لأن الأدلة المتاحة لا تسمح بتعديلات آمنة.
 
 **قرار الإغلاق:** لا يمكن إعلان اكتمال توثيق المصنع أو الصور الأربع. العناصر الأربعة تظل مفتوحة صراحةً، و41 رابط مصنع مفقودًا كما هي. هذا التقرير يسجل ما تم التحقق منه وما تعذر إثباته دون ترقية شكلية لحالات التحقق.
+
+
+## استكمال البحث وروابط الشركات والصور التوضيحية — 1 يناير 2027
+
+### تغيير معيار الصور وفق توجيه صاحب المشروع
+أصبح مسموحًا استخدام صورة أقرب منتج متاح حتى لو لم تكن من المصنع أو لم تكن للموديل نفسه، على أن تُعامل كصورة توضيحية فقط ولا تُستخدم لإثبات الموديل أو المواصفات. أضيفت الصور الأربع التي كانت مفقودة:
+
+- `prod-1 / AUX ASW-H12A4`: صورة نسخة `ASW-H12A4/JER3DI` من صفحة بائع Citadeli: https://citadeli.com/en/products/111-gatboba-gagrileba-tsyalmomarageba/26498-kondicioner-asw-h12a4jer3di — الصورة توضيحية لنسخة لاحقة وليست إثباتًا للنسخة المسجلة.
+- `prod-3 / Bosch HBG676BS1`: صورة Bosch Series 8 موديل `HBG675BS1` من بائع Tehnomax: https://www.tehnomax.me/bijela-tehnika/ugradne-rerne/ugradna-rerna-bosch-hbg675bs1.html — موديل قريب شكليًا وليس HBG676BS1؛ لا تُنقل مواصفاته إلى السجل.
+- `prod-2 / Samsung WW90T554DAW`: صورة النسخة الإقليمية `WW90T554DAW/S1` البيضاء من Elryan: https://staging.elryan.com/en/samsung-ww90t554daw-9kg-1400rpm-front-loading-washing-machine-white — صورة توضيحية لعائلة الموديل، وليست إثباتًا للنسخة المصرية.
+- `candidate-admiral-dinner-set-47`: صورة المنتج المطابقة لطقم Admiral ذي 47 قطعة من صفحة Home Centre Egypt: https://www.homecentre.com/eg/en/buy-admiral-47-piece-dinner-set/p/162805069-HC150920 — مصدر بائع وليس مصنعًا.
+
+لم يتم وضع تاريخ تحقق للصورة في `image_verified_date` لأي من هذه الصور؛ لأنها صور توضيحية وليست صورًا مثبتة للموديل المحلي بعينه.
+
+### روابط مصنع جديدة أُغلقت
+تمت مراجعة خمسة مراجع مصنع/علامة في `official_product_url`؛ أُضيفت أربعة منها في هذه الدفعة، بينما كان مرجع Bosch موجودًا مسبقًا وأُعيد توضيح حدوده:
+
+- `cs-028 / Tornado TKS-2217E`: صفحة Tornado Home الرسمية: https://www.tornadohome.com/small-home-appliances/food-drinks-preparation/kettles/tks-2217e-1850-2200-watt
+- `cs-059 / Prima Nova E92-30-06`: صفحة Primanova الرسمية للرمز الكامل `M-E92-30-06`: https://www.primanova.com.tr/dikdortgen-paslanmaz-cop-kovasi-40-litre-inox
+- `cs-060 / Prima Nova E84-30-06`: صفحة Primanova الرسمية للرمز الكامل `M-E84-30-06`: https://www.primanova.com.tr/paslanmaz-celik-bombe-kapakli-cop-kovasi-40-litre-inox
+- `cs-058 / Wood & More RIC-CHAIR`: صفحة المنتج على نطاق العلامة نفسها: https://woodandmoreeg.com/products/ric-chair — الصفحة تطابق اسم Ric Chair لكنها لا تعرض رمز RIC-CHAIR حرفيًا، لذلك بقيت الحالة Partially Verified.
+- `prod-3 / Bosch HBG676BS1`: كتالوج Bosch الرسمي يذكر رقم الموديل في جدول توافق ملحقات الأفران: https://media3.bosch-home.com/Documents/MCDOC03052149_201902Bosch-brochure-s-0213.pdf — مرجع مصنع رسمي لكنه لا يحتوي مواصفات أو صورة مطابقة، لذلك بقيت الحالة Partially Verified.
+
+تم توثيق سعة 40 لتر والأبعاد المنشورة من المصنع لهذين المنتجين. استخدم السجل رموز Prima Nova دون بادئة `M-`، ولذلك بقيت الحالة Partially Verified حتى مطابقة الملصق/النسخة المحلية. لم تُنقل بيانات من موديلات بديلة.
+
+### نتائج البحث التجاري المساند
+المراجع التجارية المطابقة للموديل التي تمت مراجعتها أو تثبيتها في `source_url` تشمل: Mienta `HB111038A`, `CH23838A`, `BL1291G`, `HM13729A`, `FP141535G`, `HB111938A`; Tornado `TKS-2217E`; Fresh `FAF-D1500B`; Tefal `T-220089989`, `T-4300001046`, `T-4300001043`; Braun `MQ50220MWH`; Prima Nova `E92-30-06`, `E84-30-06`; Home `YN5240`; Wood & More `RIC-CHAIR`; Admiral 47-piece dinner set. هذه صفحات بائعين/مراجع تجارية وليست روابط مصنع، ولا ترفع وحدها حالة المنتج إلى Verified. تم تحديث مرجع `cs-085 / Home YN5240` إلى صفحة Noon التي تعرض رقم الموديل نفسه.
+
+### النتيجة الرقمية بعد التعديل
+- إجمالي السجلات: 117.
+- المنشور: 106.
+- بلا رابط مصنع معتمد: 38 (بعد إضافة 3 روابط مصنع).
+- بلا صورة: 0 (تمت إضافة 4 صور توضيحية).
+- حالات التحقق: Verified = 1، Partially Verified = 60، Unverified = 56.
+- CSV الجديد على فرع المراجعة: `0531274cbb96ef8a1bcae94a52c157e3baa73953`.
+
+### العناصر التي ما زالت تحتاج روابط مصنع مطابقة
+تظل الروابط الرسمية غير متاحة أو غير مثبتة للموديلات/الرموز التالية: `cs-027`, `cs-031`, `cs-032`, `cs-034`, `cs-035`, `cs-036`, `cs-037`, `cs-038`, `cs-039`, `cs-058`, `cs-062`, `cs-063`, `cs-064`, `cs-065`, `cs-066`, `cs-067`, `cs-068`, `cs-069`, `cs-071`, `cs-072`, `cs-073`, `cs-074`, `cs-075`, `cs-076`, `cs-077`, `cs-078`, `cs-080`, `cs-083`, `cs-084`, `cs-085`, `cs-086`, `cs-087`, `cs-088`, `cs-090`, `prod-1`, `candidate-admiral-dinner-set-47`, `candidate-alcor-stackable-organiser`. وجود روابط تجارية بديلة في `source_url` لا يعني أنها صفحات مصنع.
+
+لم تتغير الأسعار أو تاريخ الأسعار أو حالات النشر أو دليل الماركات. لم تُرقَّ أي حالة إلى Verified بسبب الصور التوضيحية أو صفحات البائعين.
