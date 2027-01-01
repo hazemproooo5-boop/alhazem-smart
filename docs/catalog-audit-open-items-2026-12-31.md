@@ -428,7 +428,7 @@ https://media3.bosch-home.com/Documents/MCDOC03052149_201902Bosch-brochure-s-021
 لم يتم وضع تاريخ تحقق للصورة في `image_verified_date` لأي من هذه الصور؛ لأنها صور توضيحية وليست صورًا مثبتة للموديل المحلي بعينه.
 
 ### روابط مصنع جديدة أُغلقت
-تمت إضافة خمسة روابط مصنع/علامة في `official_product_url`:
+تمت مراجعة خمسة مراجع مصنع/علامة في `official_product_url`؛ أُضيفت أربعة منها في هذه الدفعة، بينما كان مرجع Bosch موجودًا مسبقًا وأُعيد توضيح حدوده:
 
 - `cs-028 / Tornado TKS-2217E`: صفحة Tornado Home الرسمية: https://www.tornadohome.com/small-home-appliances/food-drinks-preparation/kettles/tks-2217e-1850-2200-watt
 - `cs-059 / Prima Nova E92-30-06`: صفحة Primanova الرسمية للرمز الكامل `M-E92-30-06`: https://www.primanova.com.tr/dikdortgen-paslanmaz-cop-kovasi-40-litre-inox
