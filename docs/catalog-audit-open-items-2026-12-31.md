@@ -428,12 +428,13 @@ https://media3.bosch-home.com/Documents/MCDOC03052149_201902Bosch-brochure-s-021
 لم يتم وضع تاريخ تحقق للصورة في `image_verified_date` لأي من هذه الصور؛ لأنها صور توضيحية وليست صورًا مثبتة للموديل المحلي بعينه.
 
 ### روابط مصنع جديدة أُغلقت
-تمت إضافة أربعة روابط في `official_product_url`:
+تمت إضافة خمسة روابط مصنع/علامة في `official_product_url`:
 
 - `cs-028 / Tornado TKS-2217E`: صفحة Tornado Home الرسمية: https://www.tornadohome.com/small-home-appliances/food-drinks-preparation/kettles/tks-2217e-1850-2200-watt
 - `cs-059 / Prima Nova E92-30-06`: صفحة Primanova الرسمية للرمز الكامل `M-E92-30-06`: https://www.primanova.com.tr/dikdortgen-paslanmaz-cop-kovasi-40-litre-inox
 - `cs-060 / Prima Nova E84-30-06`: صفحة Primanova الرسمية للرمز الكامل `M-E84-30-06`: https://www.primanova.com.tr/paslanmaz-celik-bombe-kapakli-cop-kovasi-40-litre-inox
 - `cs-058 / Wood & More RIC-CHAIR`: صفحة المنتج على نطاق العلامة نفسها: https://woodandmoreeg.com/products/ric-chair — الصفحة تطابق اسم Ric Chair لكنها لا تعرض رمز RIC-CHAIR حرفيًا، لذلك بقيت الحالة Partially Verified.
+- `prod-3 / Bosch HBG676BS1`: كتالوج Bosch الرسمي يذكر رقم الموديل في جدول توافق ملحقات الأفران: https://media3.bosch-home.com/Documents/MCDOC03052149_201902Bosch-brochure-s-0213.pdf — مرجع مصنع رسمي لكنه لا يحتوي مواصفات أو صورة مطابقة، لذلك بقيت الحالة Partially Verified.
 
 تم توثيق سعة 40 لتر والأبعاد المنشورة من المصنع لهذين المنتجين. استخدم السجل رموز Prima Nova دون بادئة `M-`، ولذلك بقيت الحالة Partially Verified حتى مطابقة الملصق/النسخة المحلية. لم تُنقل بيانات من موديلات بديلة.
 
