@@ -209,6 +209,21 @@ export const products: Product[] = [
 
 export const prices: PriceRecord[] = [
   {
+    id: 'cs-price-304',
+    productId: 'official-fresh-fnt-bs370-bbc-fld',
+    price: 21622.95,
+    currency: 'EGP',
+    priceType: 'Official Price',
+    source: 'Fresh official online store — displayed cash price; total may change by payment method; tax treatment not stated; one unit left at check 2027-01-02',
+    sourceUrl: 'https://fresh.com.eg/en/products/fresh-refrigerator-329-liters-flat-door-black-fnt-bs370-bbc-fld',
+    priceDate: '2027-01-02',
+    verificationStatus: 'Partially Verified',
+    isHistorical: false,
+    createdAt: '2027-01-02T00:00:00Z',
+  },
+
+
+  {
     id: 'price-1',
     productId: 'prod-1',
     price: 18900,
