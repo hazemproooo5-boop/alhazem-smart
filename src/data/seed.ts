@@ -4,6 +4,7 @@ import { brandDirectoryNames } from './brandDirectory';
 import { officialManufacturerProducts } from './officialManufacturerProducts';
 import { retailCatalogProducts } from './retailCatalogProducts';
 import { manufacturerCatalogProducts } from './manufacturerCatalogProducts';
+import { manufacturerCatalogProductsBatch2 } from './manufacturerCatalogProductsBatch2';
 
 const existingBrandKeys = new Set(['samsung', 'lg', 'bosch', 'beko', 'aux', ...cairoSalesBrands.map((brand) => brand.name.toLocaleLowerCase())]);
 const additionalDirectoryBrands: Brand[] = brandDirectoryNames
@@ -205,6 +206,7 @@ export const products: Product[] = [
   ...officialManufacturerProducts,
   ...retailCatalogProducts,
   ...manufacturerCatalogProducts,
+  ...manufacturerCatalogProductsBatch2,
 ];
 
 export const prices: PriceRecord[] = [

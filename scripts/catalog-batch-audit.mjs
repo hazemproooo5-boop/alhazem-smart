@@ -8,6 +8,7 @@ const seedSource = fs.readFileSync('src/data/seed.ts', 'utf8');
 const officialProductSource = fs.readFileSync('src/data/officialManufacturerProducts.ts', 'utf8');
 const retailProductSource = fs.readFileSync('src/data/retailCatalogProducts.ts', 'utf8');
 const manufacturerCatalogSource = fs.readFileSync('src/data/manufacturerCatalogProducts.ts', 'utf8');
+const manufacturerCatalogBatch2Source = fs.readFileSync('src/data/manufacturerCatalogProductsBatch2.ts', 'utf8');
 const appSource = fs.readFileSync('src/App.tsx', 'utf8');
 
 const declarations = [...catalog.matchAll(/export const (\w+)\s*:\s*[^=]+=/g)];
@@ -80,6 +81,7 @@ const readSeedArray = (block, key) => { const match = block.match(new RegExp('\\
 const officialProductBlocks = parseObjects(officialProductSource);
 const retailProductBlocks = parseObjects(retailProductSource);
 const manufacturerCatalogBlocks = parseObjects(manufacturerCatalogSource);
+const manufacturerCatalogBatch2Blocks = parseObjects(manufacturerCatalogBatch2Source);
 const catalogPriceBlocks = priceSections.flatMap(section => parseObjects(section.source));
 const seedPriceSection = seedSource.match(/export const prices: PriceRecord\[\] = \[([\s\S]*?)\n\];/);
 if (!seedPriceSection) throw new Error('seed prices declaration not found');
@@ -179,6 +181,28 @@ rows.push(...manufacturerCatalogBlocks.map(block => ({
   availability: readSeed(block, 'availability'),
   published: /published:\s*true/.test(block),
   hasSpecifications: /specifications:\s*\{\s*['"]/.test(block),
+})));
+rows.push(...manufacturerCatalogBatch2Blocks.map(block => ({
+  id: readSeed(block, 'id'),
+  name: readSeed(block, 'name'),
+  brandId: readSeed(block, 'brandId'),
+  categoryId: readSeed(block, 'categoryId'),
+  model: readSeed(block, 'model') || readSeed(block, 'sku'),
+  verificationStatus: readSeed(block, 'verificationStatus') || 'Missing',
+  sourceUrl: readSeed(block, 'sourceUrl'),
+  officialProductUrl: readSeed(block, 'officialProductUrl'),
+  verifiedDate: readSeed(block, 'verifiedDate'),
+  imageUrl: readSeed(block, 'imageUrl'),
+  imageSourceUrl: readSeed(block, 'imageSourceUrl'),
+  imageVerifiedDate: readSeed(block, 'imageVerifiedDate'),
+  imageCandidateUrl: readSeed(block, 'imageCandidateUrl'),
+  imageCandidateSourceUrl: readSeed(block, 'imageCandidateSourceUrl'),
+  imageCandidateUrls: readSeedArray(block, 'imageCandidateUrls'),
+  imageCandidateSourceUrls: readSeedArray(block, 'imageCandidateSourceUrls'),
+  imageCandidateNotes: readSeedArray(block, 'imageCandidateNotes'),
+  availability: readSeed(block, 'availability'),
+  published: /published:\s*true/.test(block),
+  hasSpecifications: /specifications:\s*\{\s*['\"]/.test(block),
 })));
 rows.push(...retailProductBlocks.map(block => ({
   id: readSeed(block, 'id'),
